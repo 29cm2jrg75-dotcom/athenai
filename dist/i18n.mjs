@@ -34,8 +34,9 @@ export function requestedLocaleFromUrl(value){
  try{const values=new URL(value).searchParams.getAll('lang');return values.length===1&&languageIds.has(values[0])?values[0]:null;}catch{return null;}
 }
 export function publicDocumentHref(kind,language=current){
- if(!['about','guide'].includes(kind))return null;
+ if(!['about','guide','scenarios'].includes(kind))return null;
  const locale=languageIds.has(language)?language:'ru';
+ if(kind==='scenarios')return './'+(locale==='ru'?'':'en/')+'scenarios/';
  return './'+(locale==='ru'?'':locale+'/')+kind+'/';
 }
 export function normalizeAppliedLocaleUrl(value,language){
@@ -51,7 +52,10 @@ export function updatePublicDocumentLinks(root,language=current){
    const currentHref=link.getAttribute('href')||'';
    if(currentHref.startsWith('blob:'))link.setAttribute('href',currentHref.split('#')[0]+'#'+locale+'-'+kind);
   }else link.setAttribute('href',href);
-  link.setAttribute('hreflang',locale==='zh'?'zh-Hans':locale);
+  if(kind==='scenarios'){
+   link.setAttribute('hreflang',locale==='ru'?'ru':'en');
+   link.textContent=locale==='ru'?'Сценарии · примеры и результаты':'Scenarios · examples and results (English)';
+  }else link.setAttribute('hreflang',locale==='zh'?'zh-Hans':locale);
  }
 }
 export function translateText(value,language=current){
@@ -69,6 +73,11 @@ export function formatUiText(template,values=[],language=current){
  const id=UI_SOURCE[template];
  const source=id?(UI_CATALOGS[locale]?.[id]??UI_CATALOGS.ru[id]):template;
  return source.replace(/\{n(\d+)\}/g,(slot,index)=>values[Number(index)]==null?slot:String(values[Number(index)]));
+}
+// Task IDs are opaque display values, not numeric translation templates. Keep
+// every byte of the ID while translating the surrounding interface labels.
+export function formatTaskHeader(taskId,revision,language=current){
+ return formatUiText('{n0} / REVISION {n1} / SYNTHETIC',[taskId,revision],language);
 }
 export function agentLabel(id,language=current){
  const roles={architect:'Архитектор',developer:'Разработчик',guardian:'Страж',compatibility_reviewer:'Проверяющий совместимость',spec_author:'Автор спецификации',local_user:'Локальный пользователь'};
@@ -122,10 +131,11 @@ export function initLocalization(root=document){
   const nodes=new Set();
   for(const record of records){
    if(record.type==='attributes'){if(!record.target.closest(excluded))nodes.add(record.target);continue;}
+   if(record.type==='characterData'){nodes.add(record.target.parentElement);continue;}
    for(const added of record.addedNodes)nodes.add(added.nodeType===1?added:added.parentElement);
   }
   for(const node of nodes)if(node?.isConnected)localizeTree(node);
  });
- observer.observe(root===document?document.body:root,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-label','title','placeholder']});
+ observer.observe(root===document?document.body:root,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','placeholder']});
  return ()=>observer.disconnect();
 }

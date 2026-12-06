@@ -1,0 +1,75 @@
+{
+  "scope": "Measured local verification of a visual refresh. Synthetic fixtures only. Not a real Guardian decision, full accessibility certification or publication receipt.",
+  "date": "2026-12-06",
+  "timezone": "Europe/Samara",
+  "candidate": "design-refresh-20261206",
+  "result": "PASS for the stated local checks",
+  "command": "node --test tests/*.test.mjs",
+  "summary": {
+    "tests": 410,
+    "pass": 410,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "input_files_unchanged_during_full_run": true,
+  "input_files_compared": 144,
+  "file_sha256": {
+    "dist/style.css": "a0abfac70b4d760e23024bbee37c8c6c1640bed685bf8f9872d381f6bd2dbba4",
+    "dist/app.mjs": "3c32f5d9c6653d1f9f91db0399832119a57c5aa2eafce40c943c865f5ddba7d8",
+    "dist/i18n.mjs": "b927cf4f4fd0f5cb7b8763b9081df912d46b9393ef67ffa5912d72eb218fd4dc",
+    "dist/mission-ui.mjs": "6d05a65242c8760482776c292389a578e16b2658c5501b9d78da832e7c889ec0"
+  },
+  "design_changes": [
+    "Graphite background with three distinct surface levels and a selective saturated emerald accent.",
+    "Unified primary, secondary and ghost actions, centered labels, wrapping, hover, active and keyboard-focus states.",
+    "Green allowed-actions and amber blocked-actions panels, with a prominent Guardian-review action.",
+    "Consistent 16px body text and 14px regular controls in the observed desktop window.",
+    "Content-bounded specification preview and clearer interactive card borders."
+  ],
+  "browser_checks": {
+    "environment": "managed desktop preview",
+    "viewport_css_pixels": {
+      "width": 1363,
+      "height": 936
+    },
+    "document_client_width": 1348,
+    "overview_core_and_main_action_visible": true,
+    "role_cards_opened": 3,
+    "central_passport_opened": true,
+    "keyboard_focus_visible": true,
+    "keyboard_focus_outline_px": 2,
+    "markdown_downloaded_and_read": true,
+    "markdown_download_bytes": 70819,
+    "synthetic_ui_tests_passed": 28,
+    "synthetic_ui_tests_total": 28,
+    "recovery_panel_languages_observed": 12,
+    "recovery_state_observed": "valid",
+    "recovery_labels_centered_and_wrapped": true,
+    "arabic_overview_direction": "rtl",
+    "horizontal_overflow_in_observed_views": false,
+    "global_animation_toggle_off_and_on_observed": true,
+    "final_border_followup": "After the initial browser pass, exactly two border colors changed to the existing stronger border token. Overview, role cards and scenario tools were reloaded and visually checked; the twelve-language run was not repeated for this color-only delta."
+  },
+  "design_references": [
+    "https://developers.openai.com/plugins/concepts/ui-guidelines",
+    "https://design.google/library/gemini-ai-visual-design",
+    "https://claude.com/resources/articles/improving-frontend-design-through-skills"
+  ],
+  "limits": [
+    "Desktop observations do not establish mobile/tablet compatibility. A temporary responsive-test route was unavailable and removed before packaging.",
+    "Browser zoom behavior was not verified.",
+    "Twelve language observations cover one valid-backup state; not four backup states by twelve languages. No professional native-speaker review.",
+    "Palette and focus checks are bounded observations, not a complete WCAG conformance audit.",
+    "Runtime modules and synthetic datasets are unchanged from the recovery/localization candidate; CSS is the only changed deployed source file.",
+    "LocalStorage remains non-atomic across keys and tabs.",
+    "No new publication, real Guardian approval, real API activity, external integration, traffic or search indexing is inferred from this report."
+  ],
+  "palette_checks": {
+    "static_pairs_measured": 46,
+    "minimum_selected_text_ratio": 6.38,
+    "minimum_selected_interactive_border_and_focus_ratio": 3.34,
+    "scope": "Explicit opaque sRGB pairs and selected gradient endpoints; not alpha compositing, every pixel or full WCAG certification."
+  }
+}

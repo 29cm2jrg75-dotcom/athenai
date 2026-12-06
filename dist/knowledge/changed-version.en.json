@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "notice": "Synthetic learning exercise · no real agents are run",
+  "id": "changed-version",
+  "revision": "v1",
+  "language": "en",
+  "canonical_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/changed-version/",
+  "correct_mask": 7,
+  "rule": {
+    "conditions": 3,
+    "bit_values": [
+      1,
+      2,
+      4
+    ],
+    "pass_mask": 7,
+    "other_masks": "needs_work",
+    "verifies_external_actions": false
+  },
+  "title": "Review the changed version",
+  "question": "Can a positive review be carried over to a changed task version?",
+  "answer": "A verdict on a specific version applies to the content that was reviewed. After a change, identify the differences and check the affected conditions on the new version. A filename or earlier PASS does not verify the new result; another review does not necessarily require new owner authorization.",
+  "userGoal": "Accept the version actually reviewed and distinguish a past verdict from a current one.",
+  "problem": "The reviewer approved synthetic package demo-package-04a. A later package, demo-package-04b, changes the retry rule after a blocked handoff. The log still shows the old PASS without explaining that it concerns a different version.",
+  "roles": [
+    "The executor identifies the new version and its changes.",
+    "The coordinator binds the task to the exact package version.",
+    "The reviewer checks the affected conditions again and names the reviewed object."
+  ],
+  "input": [
+    "Previous verdict: PASS for demo-package-04a.",
+    "Current package: demo-package-04b.",
+    "Change: another handoff attempt is added after a block.",
+    "The initial fixture contains no fresh review of that change."
+  ],
+  "criteria": [
+    "The verdict identifies the current version demo-package-04b.",
+    "The changed retry rule has been checked on the current version.",
+    "The verdict for demo-package-04a is not represented as a review of demo-package-04b."
+  ],
+  "reasons": [
+    "The current version is not confirmed in the verdict.",
+    "A check of the changed rule on the current version is not marked.",
+    "Separation of the previous and current verdicts is not confirmed."
+  ],
+  "badResult": "“The package passed; there is already a PASS in the log.” A verdict on demo-package-04a is applied to different content.",
+  "correctResult": "“demo-package-04b needs a review of the changed rule. The PASS for demo-package-04a remains part of the history and does not verify the current package. Next, review the new rule within the existing assignment.”",
+  "why": "Binding a verdict to an exact version prevents changed output from being accepted on stale evidence.",
+  "limitations": [
+    "Package identifiers are synthetic labels, not checksums of real reviewed files.",
+    "The exercise does not require new consent for every edit. Continuing authorization and freshness of review are separate questions."
+  ]
+}

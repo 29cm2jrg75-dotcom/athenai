@@ -1,16 +1,20 @@
 {
   "name": "athenos-handoff-lab",
-  "version": "3.0.0",
+  "version": "3.2.1",
   "private": true,
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=24.14.0" },
+  "engines": {
+    "node": ">=24.14.0"
+  },
   "scripts": {
     "dev": "node server/start.mjs",
     "start": "node server/start.mjs",
     "test": "node --test tests/*.test.mjs",
     "locales": "node scripts/build-locales.mjs",
     "package:source": "node scripts/package-source.mjs",
-    "package:portable": "node scripts/package-portable.mjs"
+    "package:portable": "node scripts/package-portable.mjs",
+    "discovery": "node scripts/build-public-discovery.mjs",
+    "indexnow:plan": "node scripts/indexnow.mjs"
   }
 }

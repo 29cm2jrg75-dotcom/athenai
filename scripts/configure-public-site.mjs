@@ -7,6 +7,7 @@ import { configureSharingHtml } from './configure-sharing.mjs';
 import { PUBLIC_LANGUAGES, PUBLIC_PAGES } from './public-pages.mjs';
 import { normalizePublicBase, loadPublicContent, replacePublicSeoBlock, escapeHtml, jsonForHtml } from './build-public-pages.mjs';
 import { inspectPublicTarget, writePublicFiles } from './public-site-files.mjs';
+import { DISCOVERY_URLS } from '../dist/discovery-manifest.mjs';
 
 const pages = Object.freeze(['index.html', ...PUBLIC_PAGES.map(page => page.file)]);
 const publicContent = await loadPublicContent();
@@ -20,7 +21,7 @@ function rootSchema(html, base) {
   return html.slice(0, a) + block + html.slice(b + end.length);
 }
 
-export function planPublicSite(htmlFiles, { publicUrl, githubUrl = '' } = {}) {
+export function planPublicSite(htmlFiles, { publicUrl, githubUrl = '', includeDiscovery = false } = {}) {
   const base = normalizePublicBase(publicUrl), image = new URL('athenos-mark.png', base).href;
   const result = {}, urls = [];
   for (const file of pages) {
@@ -35,6 +36,11 @@ export function planPublicSite(htmlFiles, { publicUrl, githubUrl = '' } = {}) {
     result[file] = html.replace(/[\t ]+$/gm, '');
     urls.push(url);
   }
+  if (includeDiscovery) for (const path of [...DISCOVERY_URLS, 'demos/', 'en/demos/', 'spread/', 'en/spread/']) {
+    if (!/^(?:[a-z0-9-]+\/)+$/.test(path)) throw new Error('discovery_path');
+    const url = new URL(path, base).href;
+    if (!urls.includes(url)) urls.push(url);
+  }
   const sitemap = new URL('sitemap.xml', base).href;
   result['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${sitemap}\n`;
   result['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(url => `  <url><loc>${escapeHtml(url)}</loc></url>`).join('\n') + '\n</urlset>\n';
@@ -42,14 +48,20 @@ export function planPublicSite(htmlFiles, { publicUrl, githubUrl = '' } = {}) {
 }
 
 export async function configurePublicSite(argv, output = value => process.stdout.write(value + '\n')) {
-  const args = { directory: fileURLToPath(new URL('../dist/', import.meta.url)), dryRun: false, githubUrl: '' }, seen = new Set();
+  const args = { directory: fileURLToPath(new URL('../dist/', import.meta.url)), dryRun: false, githubUrl: '', includeDiscovery: false }, seen = new Set();
   for (let i = 0; i < argv.length; i++) {
     const option = argv[i]; if (seen.has(option)) throw new Error('duplicate_option'); seen.add(option);
     if (option === '--dry-run') { args.dryRun = true; continue; }
+    if (option === '--include-discovery') { args.includeDiscovery = true; continue; }
     const key = { '--public-url': 'publicUrl', '--github-url': 'githubUrl', '--directory': 'directory' }[option];
     if (!key || !argv[i + 1] || argv[i + 1].startsWith('--')) throw new Error('arguments'); args[key] = argv[++i];
   }
   args.directory = resolve(args.directory);
+  // Only inventory pages that really exist; a sitemap is not proof of indexing.
+  if (args.includeDiscovery) for (const path of [...DISCOVERY_URLS, 'demos/', 'en/demos/', 'spread/', 'en/spread/']) {
+    const target = await inspectPublicTarget(args.directory, path + 'index.html');
+    if (target.previous === null || !target.previous.includes('<!doctype html>')) throw new Error('discovery_html_required:' + path);
+  }
   const source = {};
   for (const file of pages) {
     const target = await inspectPublicTarget(args.directory, file);

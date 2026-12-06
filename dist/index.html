@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./access.css">
   <link rel="stylesheet" href="./files.css">
+  <link rel="stylesheet" href="./reliability.css">
   <script type="module" src="./app.mjs"></script>
 
 
@@ -46,6 +47,7 @@
       <a class="brand" href="#overview" aria-label="AthenOS Handoff Lab — обзор"><img class="brand-asset" src="./athenos-mark.png" alt="" width="48" height="48"><span><strong>ATHEN<span>OS</span></strong><small>HANDOFF LAB</small></span></a>
       <div class="workspace-label"><span class="live-dot"></span> ИССЛЕДОВАТЕЛЬСКИЙ КОНТУР</div>
       <nav id="navigation" aria-label="Основные разделы"></nav>
+      <a class="nav-item discovery-entry" href="./scenarios/" data-public-doc="scenarios" data-online-only data-no-i18n>Сценарии · примеры и результаты</a>
       <div class="sidebar-bottom">
         <div class="boundary-mark"><span id="shield-icon"></span><span>DESIGN ONLY<small>Реальные системы не подключены</small></span></div>
         <div class="sidebar-meta"><span>HERMES CORE</span><span>ATHENOS PREVIEW</span></div>
@@ -60,8 +62,8 @@
         <div class="top-clock"><span data-clock>—</span><small>Сценарий 2030 · UTC</small></div><div class="top-actions"><label class="language-picker"><span class="sr-only">Язык интерфейса</span><select id="language-select" aria-label="Язык интерфейса" translate="no"><option value="ru">Русский</option></select></label><button class="command-trigger" data-action="command" aria-label="Быстрый поиск, Ctrl K"><span data-icon="search"></span><span>Поиск</span><kbd>⌘ K</kbd></button><span class="mode-tag">DESIGN ONLY</span><button class="icon-button" id="motion-toggle" title="Переключить анимацию" aria-label="Выключить цифровой дождь" aria-pressed="true"></button><button class="button secondary compact" data-action="export-json" aria-label="Экспорт JSON"><span data-icon="download"></span><span class="optional-label">Экспорт JSON</span></button><button class="button primary compact" data-action="new-task" aria-label="Новая задача"><span data-icon="plus"></span><span class="new-task-label">Новая задача</span></button></div>
       </header>
       <div class="storage-strip"><span id="storage-status"><span class="live-dot"></span>Проверка локального хранения…</span><span>Все передачи — симуляция <span class="separator">·</span> Страж: реальная проверка не выполнена</span></div>
-      <main id="main" tabindex="-1"><section class="page-head"><div><h1>Лаборатория передачи задач между ИИ-агентами</h1><p>HaLab помогает исследовать роли, условия передачи и доказательства выполнения на вымышленных примерах. Интерактивный интерфейс загружается с помощью JavaScript.</p><p><a href="./about/" data-public-doc="about">Для чего нужен HaLab</a> · <a href="./guide/" data-public-doc="guide">Как проверить первую передачу задачи</a></p></div></section><noscript><p>JavaScript отключён. Описание и учебное руководство доступны по ссылкам выше без JavaScript.</p></noscript></main>
-      <footer class="footer"><span>ATHENOS <span class="muted">/</span> HANDOFF LAB <span class="muted">·</span> v3.0</span><span>Изменения хранятся в этом браузере. Для переноса используйте JSON.</span><span><a href="./about/" data-public-doc="about">О HaLab</a> · <a href="./guide/" data-public-doc="guide">Руководство</a></span><span>Сценарий 2030 · UTC</span></footer>
+      <main id="main" tabindex="-1"><section class="page-head"><div><h1>Лаборатория передачи задач между ИИ-агентами</h1><p>HaLab помогает исследовать роли, условия передачи и доказательства выполнения на вымышленных примерах. Интерактивный интерфейс загружается с помощью JavaScript.</p><p><a href="./about/" data-public-doc="about">Для чего нужен HaLab</a> · <a href="./guide/" data-public-doc="guide">Как проверить первую передачу задачи</a></p><p><a href="./scenarios/" data-public-doc="scenarios" data-online-only data-no-i18n>Сценарии · примеры и результаты</a></p></div></section><noscript><p>JavaScript отключён. Учебные материалы доступны по ссылкам выше без JavaScript.</p></noscript></main>
+      <footer class="footer"><span>ATHENOS <span class="muted">/</span> HANDOFF LAB <span class="muted">·</span> v3.2</span><span>Изменения хранятся в этом браузере. Для переноса используйте JSON.</span><span><a href="./about/" data-public-doc="about">О HaLab</a> · <a href="./guide/" data-public-doc="guide">Руководство</a></span><span>Сценарий 2030 · UTC</span></footer>
     </div>
   </div>
   <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title"></dialog>

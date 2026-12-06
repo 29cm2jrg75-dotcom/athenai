@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "application_version": "3.2.1",
+  "scope": "local source and native browser preview before publication",
+  "unit_tests": {
+    "passed": 566,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browser": {
+    "viewport_width": 1348,
+    "language_count": 12,
+    "task_cases_per_language": 3,
+    "cases": 36,
+    "observed_text_overflow": 0,
+    "observed_role_logo_collisions": 0,
+    "narrow_viewports_rechecked": false
+  },
+  "downloads": {
+    "markdown_readback": true,
+    "webm_observed_browser": "Cloud Chrome",
+    "webm_bytes": 346314,
+    "webm_width": 960,
+    "webm_height": 540,
+    "webm_codec": "vp9",
+    "webm_decodable_frames": 178,
+    "webm_last_packet_seconds": 11.942
+  },
+  "distribution": {
+    "candidate_sitemap_urls": 61,
+    "spread_languages": [
+      "ru",
+      "en"
+    ],
+    "network_analytics": false,
+    "messages_sent": false
+  },
+  "source_sha256": {
+    "dist/app.mjs": "b544f298d5f730c3f1dca02d34bf70ae9f954378c0e79b3b517f4f187635e903",
+    "dist/style.css": "e338ad48eb4d609361b076538491ac06066c3ef97ea51d155fd38a12b220f1c4",
+    "dist/centerfx.mjs": "f994f28e8b822284f7528be7c03bc822c291e1df6a7f1d7fbe991e35ee6d831f",
+    "dist/discovery.mjs": "f38705c3cbdd2b0bbea9603da9f42ec1c9b1546a4f50c005f9248c666ad97b25",
+    "dist/spread.css": "6e864d0fcabb5e5396a4fe9823201aab55681b52f6beb36aff69d880a08589eb",
+    "scripts/build-spread-kit.mjs": "8c57693728542008bf78ba4d3f1cd5c1eeeef59ca9064fb91e2414bb08b1f637",
+    "dist/athenos-mark.png": "17839cf467436cb92f146d11cf232378fd82709310946b8feed53a92b6637465"
+  },
+  "logo_changed": false,
+  "published": false,
+  "search_index_status": "not_established",
+  "site_wide_audience": "not_measured"
+}

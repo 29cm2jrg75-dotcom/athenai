@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "notice": "Synthetic learning exercise · no real agents are run",
+  "id": "blocked-handoff",
+  "revision": "v1",
+  "language": "en",
+  "canonical_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/blocked-handoff/",
+  "correct_mask": 7,
+  "rule": {
+    "conditions": 3,
+    "bit_values": [
+      1,
+      2,
+      4
+    ],
+    "pass_mask": 7,
+    "other_masks": "needs_work",
+    "verifies_external_actions": false
+  },
+  "title": "Stop a blocked handoff correctly",
+  "question": "What should an agent return when a task handoff cannot continue?",
+  "answer": "Return the task identifier, verified fact, specific blocker, and next allowed step. Do not replace missing evidence with an assumption, expand the route, or retry automatically without applicable authorization. A prepared handoff and confirmed receipt are different states.",
+  "userGoal": "Stop an unready handoff with a clear way to resume and without uncontrolled retries.",
+  "problem": "A synthetic handoff requires a task brief and an evidence file. The brief is available; the evidence file is missing. The coordinator must preserve the block and explain what is needed instead of forwarding an incomplete package or changing the executor.",
+  "roles": [
+    "The coordinator checks completeness before handoff.",
+    "The executor receives only a package that is ready to hand off.",
+    "The reviewer compares the status with available inputs and receipt evidence."
+  ],
+  "input": [
+    "Task: demo-handoff-05.",
+    "Required inputs: demo-brief-05 and demo-evidence-05.",
+    "Only demo-brief-05 is available; demo-evidence-05 is missing.",
+    "Automatic retries and recipient changes are not allowed in this scenario.",
+    "There is no receipt confirmation from the executor."
+  ],
+  "criteria": [
+    "The missing input demo-evidence-05 is named as the specific blocker.",
+    "Receipt is not claimed and no unverified retry is performed.",
+    "The next allowed step is specified: add the input and check readiness again."
+  ],
+  "reasons": [
+    "The specific missing input is not marked as the blocker.",
+    "Preservation of status and retry boundaries is not confirmed.",
+    "The next allowed step is not marked."
+  ],
+  "badResult": "“I handed it to another agent and will retry until it succeeds.” The incomplete package is hidden and the route and attempt count are expanded.",
+  "correctResult": "“demo-handoff-05: demo-brief-05 is available. Blocker: demo-evidence-05 is missing. Receipt is unverified and no retry was performed. Next, add the missing input and check handoff readiness again.”",
+  "why": "A specific blocker turns a stop into an inspectable state with a clear way to continue. It reduces the risk of retries and silently lost tasks.",
+  "limitations": [
+    "The handoff, roles, and inputs exist only in this learning example; no real messages are sent.",
+    "Missing confirmation does not prove that an action never happened. After a real failure, inspect the current destination state first."
+  ]
+}

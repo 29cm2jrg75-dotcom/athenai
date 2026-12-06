@@ -1,0 +1,90 @@
+{
+  "schema": "athenos.public-sharing-kit",
+  "schema_version": 1,
+  "prepared_on": "2026-12-06",
+  "synthetic_exercises": true,
+  "publication_performed": false,
+  "visitor_measurement_enabled": false,
+  "items": [
+    {
+      "scenario_id": "lost-condition",
+      "language": "ru",
+      "title": "Не потерять условие при передаче задачи",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/lost-condition/",
+      "text": "Как сохранить обязательное условие при передаче задачи ИИ-агенту?\n\nВ AthenOS · HaLab есть открытое учебное упражнение: три условия, разбор ошибки и воспроизводимый результат. Проверьте свой вариант и сравните объяснение. Реальные агенты и внешние действия не запускаются.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/lost-condition/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/embed/lost-condition/\" title=\"Учебная проверка передачи задачи в HaLab\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "missing-evidence",
+      "language": "ru",
+      "title": "Не объявлять успех без доказательства",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/missing-evidence/",
+      "text": "Когда результат ИИ-задачи можно считать подтверждённым?\n\nВ AthenOS · HaLab есть открытое учебное упражнение: три условия, разбор ошибки и воспроизводимый результат. Проверьте свой вариант и сравните объяснение. Реальные агенты и внешние действия не запускаются.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/missing-evidence/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/embed/missing-evidence/\" title=\"Учебная проверка передачи задачи в HaLab\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "scope-permissions",
+      "language": "ru",
+      "title": "Сохранить границы разрешений при передаче",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/scope-permissions/",
+      "text": "Может ли агент менять данные, если ему поручили только проверку?\n\nВ AthenOS · HaLab есть открытое учебное упражнение: три условия, разбор ошибки и воспроизводимый результат. Проверьте свой вариант и сравните объяснение. Реальные агенты и внешние действия не запускаются.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/scope-permissions/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/embed/scope-permissions/\" title=\"Учебная проверка передачи задачи в HaLab\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "changed-version",
+      "language": "ru",
+      "title": "Перепроверить изменённую версию",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/",
+      "text": "Можно ли перенести положительную проверку на изменённую версию задачи?\n\nВ AthenOS · HaLab есть открытое учебное упражнение: три условия, разбор ошибки и воспроизводимый результат. Проверьте свой вариант и сравните объяснение. Реальные агенты и внешние действия не запускаются.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/embed/changed-version/\" title=\"Учебная проверка передачи задачи в HaLab\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "blocked-handoff",
+      "language": "ru",
+      "title": "Корректно остановить заблокированную передачу",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/blocked-handoff/",
+      "text": "Что должен вернуть агент, если передачу задачи нельзя продолжить?\n\nВ AthenOS · HaLab есть открытое учебное упражнение: три условия, разбор ошибки и воспроизводимый результат. Проверьте свой вариант и сравните объяснение. Реальные агенты и внешние действия не запускаются.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/blocked-handoff/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/embed/blocked-handoff/\" title=\"Учебная проверка передачи задачи в HaLab\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "lost-condition",
+      "language": "en",
+      "title": "Preserve a condition during a task handoff",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/lost-condition/",
+      "text": "How do you preserve a required condition when handing a task to an AI agent?\n\nAthenOS · HaLab offers an open learning exercise: three conditions, an explanation of the failure, and a reproducible result. Try your own variant and compare the explanation. No real agents or external actions are run.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/lost-condition/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/embed/lost-condition/\" title=\"A HaLab synthetic task handoff exercise\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "missing-evidence",
+      "language": "en",
+      "title": "Do not claim success without evidence",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/missing-evidence/",
+      "text": "When can an AI task result be considered verified?\n\nAthenOS · HaLab offers an open learning exercise: three conditions, an explanation of the failure, and a reproducible result. Try your own variant and compare the explanation. No real agents or external actions are run.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/missing-evidence/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/embed/missing-evidence/\" title=\"A HaLab synthetic task handoff exercise\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "scope-permissions",
+      "language": "en",
+      "title": "Preserve permission boundaries during handoff",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/scope-permissions/",
+      "text": "May an agent change data when it was assigned only a review?\n\nAthenOS · HaLab offers an open learning exercise: three conditions, an explanation of the failure, and a reproducible result. Try your own variant and compare the explanation. No real agents or external actions are run.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/scope-permissions/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/embed/scope-permissions/\" title=\"A HaLab synthetic task handoff exercise\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "changed-version",
+      "language": "en",
+      "title": "Review the changed version",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/changed-version/",
+      "text": "Can a positive review be carried over to a changed task version?\n\nAthenOS · HaLab offers an open learning exercise: three conditions, an explanation of the failure, and a reproducible result. Try your own variant and compare the explanation. No real agents or external actions are run.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/changed-version/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/embed/changed-version/\" title=\"A HaLab synthetic task handoff exercise\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    },
+    {
+      "scenario_id": "blocked-handoff",
+      "language": "en",
+      "title": "Stop a blocked handoff correctly",
+      "url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/blocked-handoff/",
+      "text": "What should an agent return when a task handoff cannot continue?\n\nAthenOS · HaLab offers an open learning exercise: three conditions, an explanation of the failure, and a reproducible result. Try your own variant and compare the explanation. No real agents or external actions are run.\n\nhttps://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/blocked-handoff/",
+      "embed": "<iframe src=\"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/embed/blocked-handoff/\" title=\"A HaLab synthetic task handoff exercise\" width=\"560\" height=\"650\" style=\"width:100%;max-width:560px;border:0\" loading=\"lazy\" referrerpolicy=\"no-referrer\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox\"></iframe>"
+    }
+  ]
+}

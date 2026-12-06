@@ -7,6 +7,7 @@ import {deflateRawSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {PUBLIC_PAGES} from './public-pages.mjs';
 import {PUBLIC_DATA_FILES} from './export-public-data.mjs';
+import {DISTRIBUTION_FILES} from './distribution-files.mjs';
 
 const defaultRoot=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 
@@ -26,7 +27,7 @@ async function checkedPath(path,kind='file'){
  }
  return current;
 }
-async function add(path){files.push({name:path,data:await readFile(await checkedPath(path))});}
+async function add(path){if(!files.some(file=>file.name===path))files.push({name:path,data:await readFile(await checkedPath(path))});}
 async function addDirectory(path){
  for(const entry of (await readdir(await checkedPath(path,'directory'),{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){
   if(entry.name.startsWith('.'))continue;
@@ -38,7 +39,7 @@ for(const name of (await readdir(resolve(root,'dist'))).sort()){
  if(!name.startsWith('.')&&(/\.(?:html|css|mjs|svg|png|md)$/u.test(name)||name==='LICENSE.txt'))await add('dist/'+name);
 }
 // Only these nested public pages and crawl-discovery files belong in the ZIP.
-for(const name of [...PUBLIC_PAGES.map(page=>page.file),'robots.txt','sitemap.xml'])await add('dist/'+name);
+for(const name of DISTRIBUTION_FILES)await add('dist/'+name);
 for(const directory of ['i18n','scripts','tests'])await addDirectory(directory);
 // Only server source files are portable. Runtime databases, sessions and keys are excluded.
 for(const directory of ['server','server/public']){
@@ -57,6 +58,8 @@ await add('CONTRIBUTING.md');
 await add('SECURITY.md');
 for(const name of PUBLIC_DATA_FILES)await add('public-data/'+name);
 await add('docs/SELF_HOSTING.md');
+await add('docs/RECOVERY_AND_IMPORT.md');
+await add('docs/RELIABILITY.md');
 await add('docs/GLOSSARY.md');
 await add('docs/THIRD_PARTY_NOTICES.md');
 await add('docs/unit-tests-public.xml');
@@ -69,6 +72,7 @@ await add('docs/PRODUCT_REVIEW_V3.md');
 await add('docs/SHARING.md');
 await add('docs/RELEASE_V3.md');
 await add('docs/SEO_PUBLICATION.md');
+await add('docs/AI_DISCOVERY.md');
 await add('docs/PUBLIC_DISTRIBUTION.md');
 await addDirectory('docs/qa-public');
 await add('docs/PUBLICATION_REVIEW.md');

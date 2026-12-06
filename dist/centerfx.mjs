@@ -27,6 +27,13 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
     if (typeof labels?.[role] === 'string' && labels[role].trim()) roleLabels[role] = labels[role].trim();
   }
   const interactive = labels.interactive === true;
+  // Read only layout geometry. The buttons retain all task data and actions.
+  const layoutTargets = interactive && controlsRoot?.querySelector ? {
+    center: controlsRoot.querySelector('.core-center-action img'),
+    source: controlsRoot.querySelector('.core-role-source'),
+    executor: controlsRoot.querySelector('.core-role-executor'),
+    guardian: controlsRoot.querySelector('.core-role-guardian'),
+  } : null;
   const globalToggle = doc.getElementById?.('motion-toggle');
   const buttons = Array.from(controlsRoot?.querySelectorAll?.('button[data-core-effect]') || [])
     .filter(button => CORE_EFFECTS.includes(button.getAttribute('data-core-effect')));
@@ -45,6 +52,8 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
   let lastTick = null;
   let lastPaint = -Infinity;
   let columns = [];
+  let layoutPoints = null;
+  let layoutSignature = '';
   const now = () => win.performance?.now?.() ?? Date.now();
   const globalOff = () => doc.body?.classList.contains('motion-off') || globalToggle?.getAttribute('aria-pressed') === 'false';
   const motionState = () => disposed ? 'disposed' : media.matches ? 'reduced' : globalOff() ? 'off'
@@ -207,8 +216,8 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
     if (disposed || !width || !height) return;
     ctx.clearRect(0, 0, width, height);
     ctx.save();
-    const cx = width / 2;
-    const cy = height * 0.47;
+    const cx = layoutPoints?.center?.x ?? width / 2;
+    const cy = layoutPoints?.center?.y ?? height * 0.47;
     const radius = Math.max(16, Math.min(width * 0.29, height * 0.32));
     const ambient = ctx.createRadialGradient(cx, cy, radius * 0.16, cx, cy, radius * 1.55);
     ambient.addColorStop(0, 'rgba(126,83,205,.20)');
@@ -224,7 +233,7 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
       line(cx + Math.cos(angle) * radius * 1.06, cy + Math.sin(angle) * radius * 1.06,
         cx + Math.cos(angle) * outer, cy + Math.sin(angle) * outer, 'rgba(112,223,150,.22)');
     }
-    const nodes = interactive ? [{ x: width * .19, y: height * .28 }, { x: width * .81, y: height * .28 }, { x: width * .5, y: height * .83 }] : [-5 * Math.PI / 6, -Math.PI / 6, Math.PI / 2].map((angle, index) => ({
+    const nodes = interactive ? (layoutPoints?.nodes ?? [{ x: width * .19, y: height * .28 }, { x: width * .81, y: height * .28 }, { x: width * .5, y: height * .83 }]) : [-5 * Math.PI / 6, -Math.PI / 6, Math.PI / 2].map((angle, index) => ({
       x: cx + Math.cos(angle) * radius * 1.22,
       y: cy + Math.sin(angle) * radius * 1.22,
       label: [roleLabels.source, roleLabels.executor, roleLabels.guardian][index],
@@ -282,7 +291,20 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
     const nextWidth = Math.max(1, bounds.width || canvas.clientWidth || 600);
     const nextHeight = Math.max(1, bounds.height || canvas.clientHeight || 360);
     const nextRatio = Math.min(1.5, Math.max(1, win.devicePixelRatio || 1));
-    if (width === nextWidth && height === nextHeight && ratio === nextRatio) return;
+    const point = element => {
+      const rect = element?.getBoundingClientRect?.();
+      if (!rect || !(rect.width > 0) || !(rect.height > 0)) return null;
+      const x = (rect.left ?? rect.x) - (bounds.left ?? bounds.x ?? 0) + rect.width / 2;
+      const y = (rect.top ?? rect.y) - (bounds.top ?? bounds.y ?? 0) + rect.height / 2;
+      return Number.isFinite(x) && Number.isFinite(y) ? { x, y } : null;
+    };
+    const center = point(layoutTargets?.center);
+    const nodes = ['source', 'executor', 'guardian'].map(role => point(layoutTargets?.[role]));
+    const nextPoints = center && nodes.every(Boolean) ? { center, nodes } : null;
+    const nextSignature = JSON.stringify(nextPoints);
+    if (width === nextWidth && height === nextHeight && ratio === nextRatio && layoutSignature === nextSignature) return;
+    layoutPoints = nextPoints;
+    layoutSignature = nextSignature;
     width = nextWidth;
     height = nextHeight;
     ratio = nextRatio;
@@ -314,6 +336,7 @@ export function initMatrixCore(canvas, controlsRoot = canvas?.parentElement, lab
   if (globalToggle) mutation?.observe(globalToggle, { attributes: true, attributeFilter: ['aria-pressed', 'data-motion'] });
   const sizing = win.ResizeObserver ? new win.ResizeObserver(resize) : null;
   sizing?.observe(canvas);
+  for (const element of Object.values(layoutTargets || {})) if (element) sizing?.observe(element);
   win.addEventListener('resize', resize, { passive: true });
   doc.addEventListener('visibilitychange', reconcile);
   if (media.addEventListener) media.addEventListener('change', reconcile);

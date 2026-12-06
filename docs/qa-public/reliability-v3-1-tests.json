@@ -1,0 +1,66 @@
+{
+  "release": "HaLab 3.1 reliability candidate",
+  "date": "2026-12-06",
+  "boundary": "synthetic browser laboratory only",
+  "tests": {
+    "tests": 525,
+    "pass": 525,
+    "fail": 0,
+    "skipped": 0,
+    "input_files": 175,
+    "inputs_unchanged_during_execution": true,
+    "node": "v24.22.3"
+  },
+  "automated_scope": [
+    "Atomic IDB adapter with abort, quota, CAS and failed-readback fault injection",
+    "Actual asynchronous import, recovery, status and handoff handlers",
+    "Bound receipts including historical public provenance",
+    "No-delta and cost semantics; owner source-event ordering",
+    "Real local HTTP app import closure: 24 ESM modules and 4 stylesheets",
+    "Packaging, public source boundary and localization"
+  ],
+  "browser": {
+    "original_8_tasks_unchanged": true,
+    "new_synthetic_task": "HND-009",
+    "lost_reply_reload_reconciled": true,
+    "accepted_handoff_count": 1,
+    "operation_count": 1,
+    "status_after_reconciliation": "in_progress",
+    "baseline_plus_two_no_delta_hold_visible": true,
+    "stale_second_tab_marked_and_write_rejected": true,
+    "measured_cost_without_amount_rejected": true,
+    "stored_suite_passed": 10,
+    "stored_suite_total": 10,
+    "backup_json_txt_bytes_equal": true,
+    "import_preserved_tasks_handoffs_and_added_one_event": true,
+    "locales_checked": 12,
+    "arabic_rtl": true,
+    "no_horizontal_overflow_at_client_width": 1348,
+    "owner_cost_cards_visible": 9,
+    "historical_receipt_label_rechecked": true,
+    "final_suite_10_of_10": true
+  },
+  "file_sha256": {
+    "dist/app.mjs": "60c9a40caed4db2487ca246729ed793eb542431c9652b5d5ea01035bf786b543",
+    "dist/workspace-store.mjs": "a6c0fa21d5c5550dbe3d4d7dbb7a3af3c5e517723a06b7cad612457c6dc2e518",
+    "dist/reliability.mjs": "16f74e5e550e1055cb894c86899f7b94d1c11137ac2d88c125955bf94a992996",
+    "dist/progress.mjs": "a0671db0508390244541affe8355e80574c4a793311a6efd770ee82afa7f2e7f",
+    "dist/reliability-ui.mjs": "4176a1dc25d032c33f441dd95d91f69591f631ba290c9754e9f702baac951bfd",
+    "dist/reliability.css": "57326edfc79e02a6a4e7cc4e1d7fc62f3fbf70b9cb028ec283a8636e25858478",
+    "dist/public-demo.mjs": "0beb4189388af6f02dabfd6ed6bb9e14e2bb6fb72a57041945e487bbb9c00d8c",
+    "dist/index.html": "4204d610fa23445c2b94eee0f973b075f9927395dc4138d67c1a9760cf848495",
+    "dist/locales.mjs": "1a897701a3b0c910def6e9eb6c57d8a96de470240e400bbf46dbb4b250b3bb1a",
+    "server/app.mjs": "0b0b08ad182ef9c537a913e51172cba676ceade4947d0385e616472a7d0805e0",
+    "scripts/package-portable.mjs": "5b388da8042c824ceac7d3f5833c38f8580fc4243991de6605fde5c92e368631",
+    "i18n/supplement-reliability.json": "9e34edcf74c904144e125e602fc10b5a21cca962c1dac8d42c46c4636cdf3fa7"
+  },
+  "limits": [
+    "IndexedDB fault injection uses the transactional test double; physical disk crash not tested",
+    "Browser layout measured only at client width 1348; mobile viewport not tested",
+    "Translations not independently reviewed by native speakers",
+    "Receipts are local synthetic records, not authenticated agent evidence",
+    "No real delivery, external execution, billing, Airtable publication or production server validated"
+  ],
+  "publication_at_report_creation": "not performed for this candidate",
+  "independent_guardian_at_report_creation": "pending"
+}

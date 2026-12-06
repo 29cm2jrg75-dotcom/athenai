@@ -8,6 +8,8 @@
  * Public documentation dates in sources/claims are deliberately not restricted.
  */
 import {validateWorkspace} from './planning.mjs';
+import {validateReliability} from './reliability.mjs';
+import {validateProgress} from './progress.mjs';
 
 export const PUBLIC_STORAGE_KEY = 'athenos.handoff.public-demo.v2';
 export const SCENARIO_NOW = '2030-01-15T12:00:00.000Z';
@@ -50,6 +52,10 @@ export function publicClockFloor(state) {
     ...rows(state?.decisions).map(decision => decision.at),
     ...rows(state?.handoffs).map(handoff => handoff.created_at),
     ...rows(state?.test_runs).map(run => run.at),
+    ...rows(state?.reliability?.receipts).map(row => row.observed_at),
+    ...rows(state?.reliability?.operations).flatMap(row => [row.prepared_at,row.unknown_at,row.confirmed_at,row.reconciled_at]),
+    ...rows(state?.progress?.passes).map(row => row.at),
+    ...rows(state?.progress?.suiteRuns).map(row => row.at),
     ...rows(state?.api?.models).map(model => model.price_checked_at),
     ...rows(state?.api?.usage).flatMap(usage => [usage.at, usage.recorded_at]),
     ...rows(state?.api?.timers).flatMap(timer => [timer.started_at, timer.stopped_at]),
@@ -74,6 +80,7 @@ export function validatePublicWorkspace(state) {
   const base = validateWorkspace(state);
   if (!base.ok) return {ok:false, errors:[...base.errors]};
   const errors = [];
+  errors.push(...validateReliability(state).errors,...validateProgress(state).errors);
   if (state.public_demo !== true) {
     errors.push('Для публичного учебного набора обязателен public_demo: true.');
   }

@@ -10,3 +10,12 @@
 .files-row-main strong { font-size: 14px; }
 .files-type, .files-workspace .panel-head>.badge, .files-hash>span { font-size: 12px; }
 @media (max-width: 700px) { .files-banner p, .files-dropzone>p, .files-consent, .files-content { font-size: 14px; } }
+
+/* File actions use the same height and wrap rules as other panels. */
+.files-button-row { gap: 10px; align-items: stretch; min-width: 0; }
+.files-button-row .button, .files-choose { min-height: var(--control-size,48px); white-space: normal; }
+.files-button-row .button { min-width: 0; max-width: 100%; line-height: 1.4; }
+.files-workspace .panel-head>div, .files-preview .panel-head>div { min-width: 0; }
+.files-banner>div { min-width: 0; }
+.files-meta { overflow-wrap: anywhere; }
+@media(max-width:700px) { .files-confirm .files-button-row>.button, .files-preview .files-button-row>.button { flex: 1 1 10rem; } }

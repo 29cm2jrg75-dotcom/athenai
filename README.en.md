@@ -8,17 +8,35 @@ HaLab makes a handoff explicit: who originated a task, who is expected to execut
 
 This is an independent AthenOS demonstration built with AI assistance. It is not an OpenAI product and does not claim OpenAI endorsement.
 
+## Discovery and reproducible results v3.2
+
+[Five RU/EN scenarios](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/) · [12-second video](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/demos/) · [Sharing materials](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/spread/)
+
+Five original learning scenarios cover a lost requirement, missing evidence, permission scope, a changed version and a blocked handoff. Each supplies input, three selectable conditions, an explanation, a corrected response and explicit limits. Markdown/JSON context works with models that can read supplied material.
+
+Each versioned result URL identifies one of eight combinations. Result pages are read-only; Remix opens a separate editable exercise. Checkmarks model the conditions of a synthetic example and do not verify actions by real agents. Future changes to scenario content or rules require preserving existing snapshots or a new revision path.
+
+RSS, ten embeddable exercises and RU/EN silent videos with captions/transcripts are included. The sitemap lists 61 candidate URLs, including two sharing-kit pages; intermediate combinations and embeds are `noindex`. Discovery is rebuilt locally with `npm run discovery`. `npm run indexnow:plan` makes no network requests. Publishing, an accepted notification, indexing and AI citations must be checked separately. See the [operator guide](docs/AI_DISCOVERY.md).
+
+The sharing kit supplies ready-to-use RU/EN text for each scenario, a short team exercise, MP4/VTT downloads and embed code with responsive width. Download the text in Markdown or use `dist/knowledge/share-kit.json`. The kit does not post messages or collect site-wide visitor counts. In v3.2.1, the animated core uses role names in the selected interface language while keeping task identifiers unchanged.
+
 ## Verified baseline and source snapshot
 
 **Source snapshot: 2026-12-06. Version 6 is the verified published baseline for this update.** Sites confirmed a successful deployment of that exact version and public access. It includes the application and 24 documentation pages in twelve languages. The v6 retry fix selects the highest accepted revision regardless of the order of imported history. This identifies the historical baseline, not the latest live version for all future readers.
 
 The exact v6 package has recorded results of 390/390 local tests, 281/281 anonymous SEO checks across 25 URLs and matching sizes and SHA-256 hashes for 34/34 non-HTML files. These are historical release checks. A completed, limited Guardian review applies to that exact v6 package; the [publication guide](docs/SEO_PUBLICATION.md) identifies it and explains the limits. This document records the new source snapshot before its release decision. Verify deployment separately against the exact package; the old PASS does not extend to modified files. Search indexing and traffic remain unverified.
 
-### Import preservation update
+### Recovery copies and imports
 
-`confirmImport` now checks whether another tab changed the stored workspace before writing the backup. A detected stale import leaves both the stored workspace and its existing backup unchanged. A valid import backs up the exact stored source text, including whitespace; recovery mode preserves malformed `recoveryRaw` instead of reserializing the fallback demo state.
+The Specification page shows the state of the single browser-local backup. A valid backup can be downloaded as JSON without reformatting; stored text, including malformed or empty content, can be downloaded separately as a UTF-8 TXT file without JSON parsing. Before replacing the workspace, the app validates the complete import result, including its new history event, and checks the UTF-8 size of both the stored representation and the full JSON export. An IndexedDB transaction atomically compares the expected revision and writes the new registry, backup and virtual clock. A separate readback must confirm success; an uncertain result blocks automatic retry. Storage remains local, without server synchronization or a guarantee against physical disk loss. See the [recovery and import guide](docs/RECOVERY_AND_IMPORT.md) for the workflow and limits. Recovery messages and dynamic card labels use the existing 12-language interface; identifiers and user-supplied content remain unchanged.
 
-The [update report](docs/qa-public/publication-import-preservation-tests.json) records a new full local run of **393/393 PASS, with zero failures and zero skipped tests**. A separate patch review reran **3/3** regression cases; it is not the existing Guardian's review. These tests execute the actual handlers with controlled storage. They do not prove atomic operations across independent browser tabs or deployment of the fix.
+The [recovery and localization verification record](docs/qa-public/recovery-and-localization-tests.json) preserves the previous package's results: **410/410 local tests passing**, with no failures or skipped tests. Managed-browser checks covered imports, downloaded backups, role cards and the new recovery panel in twelve languages. Its file hashes identify that stage, before the later visual refresh.
+
+### Visual system
+
+The interface combines a graphite foundation, distinct panel levels and a saturated emerald accent for the main action. Body text and regular controls use a consistent size scale; long button labels wrap and stay centered. Role passports distinguish allowed and blocked actions through headings and green/amber treatments. The central digital animation retains its three effects and global pause control, with a visible keyboard focus state separate from hover.
+
+Customize colors and sizes in the existing theme block of `dist/style.css`. This change adds no external fonts, libraries, APIs or network connections. The [visual refresh verification record](docs/qa-public/design-refresh-tests.json) identifies the final CSS hash, a new full **410/410 passing** test run and bounded browser observations: the desktop window, role cards, Markdown download, recovery labels in twelve languages and the Arabic right-to-left overview. A complete mobile-device, browser-zoom or accessibility audit is not claimed. Publication and an actual Guardian decision require separate evidence for the exact package.
 
 ## Try a concrete exercise
 
@@ -104,3 +122,10 @@ Public documentation and synthetic operational data use different evidence rules
 If the exercise helped, share the public lab link. Once a GitHub repository has been published and verified, use Star to save it, Fork to adapt it, or propose a change following [CONTRIBUTING.md](CONTRIBUTING.md). See [SECURITY.md](SECURITY.md) for reporting security issues without disclosing secrets in public discussions.
 
 The original code and project-created materials are available under the [MIT license](LICENSE). Third-party source material and trademarks retain their own rights; see [third-party notices](docs/THIRD_PARTY_NOTICES.md).
+
+## Reliability and outcomes
+
+The next iteration adds a transaction-backed browser workspace, evidence-bound synthetic status transitions, recoverable handoff operations, progress deltas and an owner overview. Existing localStorage text is migrated without overwriting its original strings; IndexedDB becomes the authority. Failed or unverified writes are not silently retried. Costs remain fictional and distinguish measured-in-scenario, estimated and unknown amounts. These changes do not activate external agents, integrations or provider billing. See [the reliability guide](docs/RELIABILITY.md). Historical test results apply only to their identified earlier packages; the changed source requires its own verification.
+
+
+The v3.1 candidate passed **525/525 automated tests**, with no failures or skips and 175 test inputs unchanged during execution. Browser checks covered lost response/reload/reconciliation with one accepted handoff, stale-tab blocking, HOLD after two unchanged passes, import, identical backup JSON/TXT bytes, and the new UI in 12 languages at a 1348px content width. The [bounded verification record](docs/qa-public/reliability-v3-1-tests.json) identifies executable hashes and limitations; it does not certify publication, physical disk durability, mobile layouts or real agent execution.

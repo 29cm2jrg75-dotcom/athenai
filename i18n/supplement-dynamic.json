@@ -202,5 +202,260 @@
       "ar": "المهام: {n0} · سجلات المعرفة: {n1} · المحاولات: {n2}",
       "hi": "कार्य: {n0} · ज्ञान प्रविष्टियाँ: {n1} · प्रयास: {n2}"
     }
+  },
+  {
+    "source": "{n0} / REVISION {n1} / SYNTHETIC",
+    "translations": {
+      "ru": "{n0} / РЕВИЗИЯ {n1} / СИНТЕТИЧЕСКИЕ ДАННЫЕ",
+      "en": "{n0} / REVISION {n1} / SYNTHETIC DATA",
+      "es": "{n0} / REVISIÓN {n1} / DATOS SINTÉTICOS",
+      "pt": "{n0} / REVISÃO {n1} / DADOS SINTÉTICOS",
+      "fr": "{n0} / RÉVISION {n1} / DONNÉES SYNTHÉTIQUES",
+      "de": "{n0} / REVISION {n1} / SYNTHETISCHE DATEN",
+      "it": "{n0} / REVISIONE {n1} / DATI SINTETICI",
+      "zh": "{n0} / 修订版 {n1} / 合成数据",
+      "ja": "{n0} / リビジョン {n1} / 合成データ",
+      "ko": "{n0} / 리비전 {n1} / 합성 데이터",
+      "ar": "{n0} / النسخة {n1} / بيانات اصطناعية",
+      "hi": "{n0} / संशोधन {n1} / सिंथेटिक डेटा"
+    }
+  },
+  {
+    "source": "SYNTHETIC",
+    "translations": {
+      "ru": "Синтетические данные",
+      "en": "Synthetic data",
+      "es": "Datos sintéticos",
+      "pt": "Dados sintéticos",
+      "fr": "Données synthétiques",
+      "de": "Synthetische Daten",
+      "it": "Dati sintetici",
+      "zh": "合成数据",
+      "ja": "合成データ",
+      "ko": "합성 데이터",
+      "ar": "بيانات اصطناعية",
+      "hi": "सिंथेटिक डेटा"
+    }
+  },
+  {
+    "source": "Копия прошла проверку",
+    "translations": {
+      "ru": "Копия прошла проверку",
+      "en": "Backup passed validation",
+      "es": "La copia pasó la validación",
+      "pt": "Backup validado",
+      "fr": "La copie a passé la validation",
+      "de": "Sicherung hat die Validierung bestanden",
+      "it": "La copia ha superato la convalida",
+      "zh": "备份已通过验证",
+      "ja": "バックアップの検証に合格",
+      "ko": "백업이 검증을 통과했습니다",
+      "ar": "اجتازت النسخة الاحتياطية التحقق",
+      "hi": "बैकअप सत्यापन में सफल रहा"
+    }
+  },
+  {
+    "source": "Копия требует восстановления",
+    "translations": {
+      "ru": "Копия требует восстановления",
+      "en": "Backup needs recovery",
+      "es": "La copia necesita recuperación",
+      "pt": "Backup requer recuperação",
+      "fr": "La copie nécessite une réparation",
+      "de": "Sicherung muss wiederhergestellt werden",
+      "it": "La copia richiede un recupero",
+      "zh": "备份需要修复",
+      "ja": "バックアップの修復が必要",
+      "ko": "백업을 복구해야 합니다",
+      "ar": "تحتاج النسخة الاحتياطية إلى استعادة",
+      "hi": "बैकअप की मरम्मत आवश्यक है"
+    }
+  },
+  {
+    "source": "Резервной копии пока нет",
+    "translations": {
+      "ru": "Резервной копии пока нет",
+      "en": "No backup yet",
+      "es": "Todavía no hay copia de seguridad",
+      "pt": "Ainda não há backup",
+      "fr": "Aucune copie de sauvegarde pour le moment",
+      "de": "Noch keine Sicherung",
+      "it": "Nessuna copia di sicurezza disponibile",
+      "zh": "暂无备份",
+      "ja": "バックアップはまだありません",
+      "ko": "아직 백업이 없습니다",
+      "ar": "لا توجد نسخة احتياطية بعد",
+      "hi": "अभी कोई बैकअप नहीं है"
+    }
+  },
+  {
+    "source": "Хранилище недоступно",
+    "translations": {
+      "ru": "Хранилище недоступно",
+      "en": "Storage unavailable",
+      "es": "Almacenamiento no disponible",
+      "pt": "Armazenamento indisponível",
+      "fr": "Stockage indisponible",
+      "de": "Speicher nicht verfügbar",
+      "it": "Archiviazione non disponibile",
+      "zh": "存储不可用",
+      "ja": "ストレージを利用できません",
+      "ko": "저장소를 사용할 수 없습니다",
+      "ar": "التخزين غير متاح",
+      "hi": "स्टोरेज उपलब्ध नहीं है"
+    }
+  },
+  {
+    "source": "Резервная копия и восстановление",
+    "translations": {
+      "ru": "Резервная копия и восстановление",
+      "en": "Backup and recovery",
+      "es": "Copia de seguridad y recuperación",
+      "pt": "Backup e recuperação",
+      "fr": "Sauvegarde et récupération",
+      "de": "Sicherung und Wiederherstellung",
+      "it": "Backup e recupero",
+      "zh": "备份与恢复",
+      "ja": "バックアップと復元",
+      "ko": "백업 및 복구",
+      "ar": "النسخ الاحتياطي والاستعادة",
+      "hi": "बैकअप और पुनर्प्राप्ति"
+    }
+  },
+  {
+    "source": "Перед заменой набора сохраняется одна локальная копия. Она доступна только в этом браузере и обновляется при следующей замене.",
+    "translations": {
+      "ru": "Перед заменой набора сохраняется одна локальная копия. Она доступна только в этом браузере и обновляется при следующей замене.",
+      "en": "Before replacing the dataset, one local backup is saved. It is available only in this browser and is updated on the next replacement.",
+      "es": "Antes de sustituir el conjunto de datos, se guarda una copia local. Solo está disponible en este navegador y se actualiza en la siguiente sustitución.",
+      "pt": "Antes de substituir o conjunto de dados, um backup local é salvo. Ele fica disponível apenas neste navegador e é atualizado na próxima substituição.",
+      "fr": "Une seule copie locale est enregistrée avant de remplacer le jeu de données. Elle est disponible uniquement dans ce navigateur et sera mise à jour lors du prochain remplacement.",
+      "de": "Vor dem Ersetzen des Datenbestands wird eine lokale Sicherung gespeichert. Sie ist nur in diesem Browser verfügbar und wird beim nächsten Ersetzen aktualisiert.",
+      "it": "Prima di sostituire il set di dati, viene salvata una copia locale. È disponibile solo in questo browser e viene aggiornata alla sostituzione successiva.",
+      "zh": "替换数据集前会保存一份本地备份。该备份仅在此浏览器中可用，并会在下次替换时更新。",
+      "ja": "データセットの置換前にローカルバックアップを一つ保存します。このブラウザーでのみ利用でき、次回の置換時に更新されます。",
+      "ko": "데이터 세트를 교체하기 전에 로컬 백업 하나가 저장됩니다. 이 브라우저에서만 사용할 수 있으며 다음 교체 시 업데이트됩니다.",
+      "ar": "تُحفظ نسخة احتياطية محلية واحدة قبل استبدال مجموعة البيانات. تتوفر في هذا المتصفح فقط وتُحدَّث عند الاستبدال التالي.",
+      "hi": "डेटासेट बदलने से पहले एक स्थानीय बैकअप सहेजा जाता है। यह केवल इसी ब्राउज़र में उपलब्ध रहता है और अगले बदलाव पर अपडेट होता है।"
+    }
+  },
+  {
+    "source": "Копия не прошла проверку. Скачайте исходный текст для восстановления.",
+    "translations": {
+      "ru": "Копия не прошла проверку. Скачайте исходный текст для восстановления.",
+      "en": "The backup did not pass validation. Download the original text for recovery.",
+      "es": "La copia no pasó la validación. Descargue el texto original para recuperarla.",
+      "pt": "O backup não passou na validação. Baixe o texto original para recuperação.",
+      "fr": "La copie n’a pas passé la validation. Téléchargez le texte d’origine pour la récupérer.",
+      "de": "Die Sicherung hat die Validierung nicht bestanden. Laden Sie den Originaltext zur Wiederherstellung herunter.",
+      "it": "La copia non ha superato la convalida. Scarica il testo originale per il recupero.",
+      "zh": "备份未通过验证。请下载原始文本以进行恢复。",
+      "ja": "バックアップは検証に合格しませんでした。復元用に元のテキストをダウンロードしてください。",
+      "ko": "백업이 검증을 통과하지 못했습니다. 복구하려면 원본 텍스트를 다운로드하세요.",
+      "ar": "لم تجتز النسخة الاحتياطية التحقق. نزّل النص الأصلي لاستعادتها.",
+      "hi": "बैकअप सत्यापन में सफल नहीं हुआ। पुनर्प्राप्ति के लिए मूल पाठ डाउनलोड करें।"
+    }
+  },
+  {
+    "source": "Скачать копию JSON",
+    "translations": {
+      "ru": "Скачать копию JSON",
+      "en": "Download JSON backup",
+      "es": "Descargar copia JSON",
+      "pt": "Baixar backup JSON",
+      "fr": "Télécharger la copie JSON",
+      "de": "JSON-Sicherung herunterladen",
+      "it": "Scarica backup JSON",
+      "zh": "下载 JSON 备份",
+      "ja": "JSON バックアップをダウンロード",
+      "ko": "JSON 백업 다운로드",
+      "ar": "تنزيل نسخة JSON الاحتياطية",
+      "hi": "JSON बैकअप डाउनलोड करें"
+    }
+  },
+  {
+    "source": "Скачать исходный текст",
+    "translations": {
+      "ru": "Скачать исходный текст",
+      "en": "Download original text",
+      "es": "Descargar texto original",
+      "pt": "Baixar texto original",
+      "fr": "Télécharger le texte d’origine",
+      "de": "Originaltext herunterladen",
+      "it": "Scarica testo originale",
+      "zh": "下载原始文本",
+      "ja": "元のテキストをダウンロード",
+      "ko": "원본 텍스트 다운로드",
+      "ar": "تنزيل النص الأصلي",
+      "hi": "मूल पाठ डाउनलोड करें"
+    }
+  },
+  {
+    "source": "TXT — сохранённый текст в UTF-8 без разбора JSON. Скачивание не исправляет данные и не подтверждает их достоверность.",
+    "translations": {
+      "ru": "TXT — сохранённый текст в UTF-8 без разбора JSON. Скачивание не исправляет данные и не подтверждает их достоверность.",
+      "en": "TXT is the saved UTF-8 text without JSON parsing. Downloading does not repair the data or confirm its accuracy.",
+      "es": "TXT contiene el texto guardado en UTF-8 sin analizar JSON. Descargarlo no repara los datos ni confirma su exactitud.",
+      "pt": "TXT contém o texto salvo em UTF-8, sem analisar o JSON. O download não corrige os dados nem confirma sua exatidão.",
+      "fr": "TXT contient le texte enregistré en UTF-8, sans analyse JSON. Le téléchargement ne corrige pas les données et ne confirme pas leur exactitude.",
+      "de": "TXT enthält den gespeicherten UTF-8-Text ohne JSON-Auswertung. Das Herunterladen repariert die Daten nicht und bestätigt nicht ihre Richtigkeit.",
+      "it": "TXT contiene il testo salvato in UTF-8, senza analisi JSON. Il download non ripara i dati né ne conferma l’accuratezza.",
+      "zh": "TXT 是以 UTF-8 保存的文本，不解析 JSON。下载不会修复数据，也不能证明其准确性。",
+      "ja": "TXT は JSON として解析しない UTF-8 の保存済みテキストです。ダウンロードしてもデータは修復されず、正確性も確認されません。",
+      "ko": "TXT는 JSON 구문 분석을 하지 않은 UTF-8 저장 텍스트입니다. 다운로드는 데이터를 복구하거나 정확성을 확인하지 않습니다.",
+      "ar": "TXT هو النص المحفوظ بترميز UTF-8 دون تحليل JSON. تنزيله لا يصلح البيانات ولا يؤكد صحتها.",
+      "hi": "TXT, JSON को पार्स किए बिना UTF-8 में सहेजा गया पाठ है। डाउनलोड करने से डेटा ठीक नहीं होता और उसकी सत्यता की पुष्टि नहीं होती।"
+    }
+  },
+  {
+    "source": "Резервная копия перед импортом пока отсутствует.",
+    "translations": {
+      "ru": "Резервная копия перед импортом пока отсутствует.",
+      "en": "No pre-import backup is available yet.",
+      "es": "Todavía no hay una copia de seguridad previa a la importación.",
+      "pt": "Ainda não há um backup anterior à importação.",
+      "fr": "Aucune copie de sauvegarde préalable à l’importation n’est encore disponible.",
+      "de": "Es ist noch keine Sicherung vor dem Import vorhanden.",
+      "it": "Non è ancora disponibile una copia di sicurezza precedente all’importazione.",
+      "zh": "尚无导入前的备份。",
+      "ja": "インポート前のバックアップはまだありません。",
+      "ko": "아직 가져오기 전 백업이 없습니다.",
+      "ar": "لا توجد نسخة احتياطية سابقة للاستيراد بعد.",
+      "hi": "आयात से पहले का बैकअप अभी उपलब्ध नहीं है।"
+    }
+  },
+  {
+    "source": "Не удалось прочитать резервную копию.",
+    "translations": {
+      "ru": "Не удалось прочитать резервную копию.",
+      "en": "Could not read the backup.",
+      "es": "No se pudo leer la copia de seguridad.",
+      "pt": "Não foi possível ler o backup.",
+      "fr": "Impossible de lire la copie de sauvegarde.",
+      "de": "Die Sicherung konnte nicht gelesen werden.",
+      "it": "Impossibile leggere la copia di sicurezza.",
+      "zh": "无法读取备份。",
+      "ja": "バックアップを読み取れませんでした。",
+      "ko": "백업을 읽을 수 없습니다.",
+      "ar": "تعذّرت قراءة النسخة الاحتياطية.",
+      "hi": "बैकअप पढ़ा नहीं जा सका।"
+    }
+  },
+  {
+    "source": "Скачать исходную копию (TXT)",
+    "translations": {
+      "ru": "Скачать исходную копию (TXT)",
+      "en": "Download original copy (TXT)",
+      "es": "Descargar copia original (TXT)",
+      "pt": "Baixar cópia original (TXT)",
+      "fr": "Télécharger la copie d’origine (TXT)",
+      "de": "Originalkopie herunterladen (TXT)",
+      "it": "Scarica copia originale (TXT)",
+      "zh": "下载原始副本（TXT）",
+      "ja": "元のコピーをダウンロード（TXT）",
+      "ko": "원본 사본 다운로드(TXT)",
+      "ar": "تنزيل النسخة الأصلية (TXT)",
+      "hi": "मूल प्रति डाउनलोड करें (TXT)"
+    }
   }
 ]

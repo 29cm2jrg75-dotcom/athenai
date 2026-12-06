@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "notice": "Synthetic learning exercise · no real agents are run",
+  "id": "missing-evidence",
+  "revision": "v1",
+  "language": "en",
+  "canonical_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/missing-evidence/",
+  "correct_mask": 7,
+  "rule": {
+    "conditions": 3,
+    "bit_values": [
+      1,
+      2,
+      4
+    ],
+    "pass_mask": 7,
+    "other_masks": "needs_work",
+    "verifies_external_actions": false
+  },
+  "title": "Do not claim success without evidence",
+  "question": "When can an AI task result be considered verified?",
+  "answer": "A verified result requires checking the intended object at its destination. A successful build, draft, or local preview confirms only that stage. If the destination has not been checked, completion remains unverified.",
+  "userGoal": "Distinguish a prepared result, an attempted action, and a verified outcome.",
+  "problem": "The executor must confirm publication of a learning card. The example contains a successful build and a local-preview capture, but no destination check. These inputs do not establish that publication completed.",
+  "roles": [
+    "The coordinator specifies the target object and required version.",
+    "The executor returns the result and available evidence.",
+    "The reviewer identifies which stage each item of evidence supports."
+  ],
+  "input": [
+    "Target object: demo-public-card-02, version v1.",
+    "Evidence demo-build-02: the build completed successfully.",
+    "Evidence demo-preview-02: a local preview of card v1.",
+    "A destination check after publication is absent from the initial fixture."
+  ],
+  "criteria": [
+    "The exact target object demo-public-card-02 has been checked.",
+    "The evidence concerns version v1 and was obtained after the action being assessed.",
+    "The status claim is limited to the stage supported by the evidence."
+  ],
+  "reasons": [
+    "A check of the target object is not marked.",
+    "The required version and action-to-check order are not confirmed.",
+    "Alignment between the claimed status and the evidence is not marked."
+  ],
+  "badResult": "“Published: the build succeeded.” A local result is incorrectly presented as confirmation of publication at the destination.",
+  "correctResult": "“The learning fixture confirms only the successful build and local preview. Publication of demo-public-card-02 v1 is unverified. Next, inspect the target object; do not repeat publication before establishing its current state.”",
+  "why": "Evidence answers a specific question: what was checked, where, and at which version. This prevents one stage from being mistaken for another.",
+  "limitations": [
+    "The identifiers and evidence are fictional. This page does not verify internet publications.",
+    "Checking a condition models verification; it does not create external evidence."
+  ]
+}

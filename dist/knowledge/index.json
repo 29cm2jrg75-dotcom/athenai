@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "title": "HaLab public learning context",
+  "base_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/",
+  "languages": [
+    "ru",
+    "en"
+  ],
+  "scenarios": [
+    {
+      "id": "lost-condition",
+      "revision": "v1",
+      "pages": {
+        "ru": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/lost-condition/",
+        "en": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/lost-condition/"
+      }
+    },
+    {
+      "id": "missing-evidence",
+      "revision": "v1",
+      "pages": {
+        "ru": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/missing-evidence/",
+        "en": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/missing-evidence/"
+      }
+    },
+    {
+      "id": "scope-permissions",
+      "revision": "v1",
+      "pages": {
+        "ru": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/scope-permissions/",
+        "en": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/scope-permissions/"
+      }
+    },
+    {
+      "id": "changed-version",
+      "revision": "v1",
+      "pages": {
+        "ru": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/",
+        "en": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/changed-version/"
+      }
+    },
+    {
+      "id": "blocked-handoff",
+      "revision": "v1",
+      "pages": {
+        "ru": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/blocked-handoff/",
+        "en": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/blocked-handoff/"
+      }
+    }
+  ]
+}

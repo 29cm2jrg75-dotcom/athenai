@@ -17,3 +17,15 @@ body.motion-off .access-primary,body.motion-off .access-guide,body.motion-off .a
 .access-form input[type=email] { letter-spacing: 0; }
 .access-page .button, .access-guide .button { font-size: 14px; justify-content: center; }
 .access-page .section-overline, .access-history code { font-size: 12px; }
+
+/* Align portal actions with the main workspace controls. */
+.access-tabs { align-items: stretch; }
+.access-tabs button, .access-page .button, .access-form input:not([type=checkbox]),
+.access-form select { min-height: var(--control-size,48px); }
+.access-button-row { align-items: stretch; gap: 10px; }
+.access-button-row .text-link { display: inline-flex; align-items: center; justify-content: center; min-height: var(--control-size,48px); padding: 10px 12px; }
+.access-button-row>* { min-width: 0; max-width: 100%; }
+.access-panel-heading { align-items: center; }
+.access-panel-heading h2 { min-width: 0; overflow-wrap: anywhere; }
+.access-guide .button { margin-top: auto; }
+@media(max-width:680px) { .access-button-row>* { flex: 1 1 100%; } }

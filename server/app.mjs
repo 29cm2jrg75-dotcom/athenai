@@ -7,6 +7,7 @@ import {mkdirSync,chmodSync,existsSync,lstatSync,realpathSync} from 'node:fs';
 import {dirname,resolve,extname,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {inspectFileBytes,FILE_LIMITS} from '../dist/files.mjs';
+import {DISTRIBUTION_FILES} from '../scripts/distribution-files.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const SESSION_MS=30*60*1000;
@@ -19,9 +20,10 @@ const MAX_EVENTS=200;
 const SAFE_ID=/^[a-f0-9-]{36}$/u;
 const SAFE_TOKEN=/^[A-Za-z0-9_-]{43}$/u;
 const LOOPBACK=new Set(['127.0.0.1','localhost','[::1]']);
-const MIME={'.html':'text/html;charset=utf-8','.css':'text/css;charset=utf-8','.mjs':'text/javascript;charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain;charset=utf-8','.txt':'text/plain;charset=utf-8','.zip':'application/zip'};
-const STATIC_FILES=new Set(['index.html','style.css','favicon.svg','athenos-mark.png','app.mjs','core.mjs','seed.mjs','matrix.mjs','telemetry.mjs','planning.mjs','public-demo.mjs','insights.mjs','guardian.mjs','centerfx.mjs','mission.mjs','mission-ui.mjs','share.mjs','share-ui.mjs','locales.mjs','i18n.mjs','access.mjs','access-ui.mjs','access.css','files.mjs','files-ui.mjs','files.css','AthenOS_Source.zip','SELF_HOSTING.md','SERVER_GUIDE.md','GLOSSARY.md','DEVELOPMENT.md','LICENSE.txt']);
+const MIME={'.html':'text/html;charset=utf-8','.css':'text/css;charset=utf-8','.mjs':'text/javascript;charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain;charset=utf-8','.txt':'text/plain;charset=utf-8','.zip':'application/zip','.json':'application/json;charset=utf-8','.xml':'application/xml;charset=utf-8','.mp4':'video/mp4','.vtt':'text/vtt;charset=utf-8'};
+const STATIC_FILES=new Set(['index.html','style.css','favicon.svg','athenos-mark.png','app.mjs','core.mjs','seed.mjs','matrix.mjs','telemetry.mjs','planning.mjs','public-demo.mjs','workspace-store.mjs','reliability.mjs','progress.mjs','reliability-ui.mjs','reliability.css','insights.mjs','guardian.mjs','centerfx.mjs','mission.mjs','mission-ui.mjs','share.mjs','share-ui.mjs','locales.mjs','i18n.mjs','access.mjs','access-ui.mjs','access.css','files.mjs','files-ui.mjs','files.css','AthenOS_Source.zip','SELF_HOSTING.md','SERVER_GUIDE.md','GLOSSARY.md','DEVELOPMENT.md','LICENSE.txt']);
 const PORTAL_FILES=new Set(['index.html','portal.mjs','portal.css','favicon.svg']);
+for(const name of DISTRIBUTION_FILES)STATIC_FILES.add(name);
 const ERROR_TEXT={authentication:'Sign in to continue.',csrf:'Request verification failed.',origin:'Request origin is not allowed.',host:'Request host is not allowed.',schema:'Request fields are invalid.',content_type:'Use application/json.',body_size:'Request body is too large.',rate_limit:'Too many requests. Try again later.',email:'Use a fictional address at example.test.',consent:'Confirm synthetic data only.',challenge:'Request a new local code.',code_expired:'The code has expired. Request a new one.',code_invalid:'The code is invalid.',code_attempts:'The attempt limit was reached. Request a new code.',reauthentication:'Sign in again before deleting the account.',file_count:'File count limit reached.',file_total:'Total file size limit reached.',not_found:'Resource not found.',integrity:'Stored file integrity could not be verified.',unavailable:'The local service is unavailable.',method:'Method not allowed.',session_active:'Sign out before starting another account.',capacity:'The local laboratory capacity has been reached.'};
 
 class ApiError extends Error{constructor(status,code,retryAfter){super(ERROR_TEXT[code]||'The file did not pass validation.');this.status=status;this.code=code;this.retryAfter=retryAfter;}}
@@ -267,13 +269,18 @@ export function createApp({origin='http://127.0.0.1:8000',dbPath=':memory:',now=
  async function staticFile(req,res,path){
   if(!['GET','HEAD'].includes(req.method))fail(405,'method');
   const portal=path==='/portal'||path.startsWith('/portal/'),root=portal?portalDir:distDir;
-  let name=portal?path.replace(/^\/portal\/?/u,''):path.slice(1);if(!name)name='index.html';
-  if(!(portal?PORTAL_FILES:STATIC_FILES).has(name)||name.includes('/')||name.includes('\\'))fail(404,'not_found');
+   let name=portal?path.replace(/^\/portal\/?/u,''):path.slice(1);if(!name)name='index.html';
+   if(!portal&&name.endsWith('/'))name+='index.html';
+   if(!(portal?PORTAL_FILES:STATIC_FILES).has(name)||name.includes('\\')||name.split('/').some(part=>!part||part==='.'||part==='..'))fail(404,'not_found');
   const absolute=resolve(root,name);
   let stat;try{stat=await lstat(absolute);if(!stat.isFile()||stat.isSymbolicLink()||await realpath(absolute)!==absolute)fail(404,'not_found');}catch(error){if(error instanceof ApiError)throw error;fail(404,'not_found');}
   let payload=await readFile(absolute);if(!portal&&name==='index.html')payload=Buffer.from(payload.toString('utf8').replace('<html ','<html data-server-lab="true" '));
   headers(res,portal);res.statusCode=200;res.setHeader('Content-Type',MIME[extname(name)]||'application/octet-stream');res.setHeader('Content-Length',payload.length);
-  if(name.endsWith('.zip')||name.endsWith('.md')||name==='LICENSE.txt')res.setHeader('Content-Disposition','attachment; filename="'+name+'"');
+   if(!portal&&/^(?:en\/)?embed\/[a-z-]+\/index\.html$/.test(name)){
+    res.removeHeader('X-Frame-Options');
+    res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors *");
+   }
+   if(name.endsWith('.zip')||name.endsWith('.md')||name==='LICENSE.txt')res.setHeader('Content-Disposition','attachment; filename="'+name.split('/').at(-1)+'"');
   return res.end(req.method==='HEAD'?undefined:payload);
  }
 

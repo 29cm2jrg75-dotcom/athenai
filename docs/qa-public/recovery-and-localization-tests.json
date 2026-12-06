@@ -1,0 +1,54 @@
+{
+  "scope": "Measured local verification of recovery, import preservation and dynamic localization. Synthetic fixtures only. Not a Guardian L3 decision, production certification or publication receipt.",
+  "date": "2026-12-06",
+  "timezone": "Europe/Samara",
+  "candidate": "recovery-and-localization-20261206",
+  "command": "node --test tests/*.test.mjs",
+  "result": "PASS",
+  "summary": {
+    "tests": 410,
+    "pass": 410,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "targeted_import_recovery_tests": 15,
+  "changes": [
+    "Distinguish absent storage from empty or malformed stored text.",
+    "Validate the complete import result and its stored and exported UTF-8 sizes before writing the backup.",
+    "Read the existing backup before replacing it; retain existing freshness and read-back guards.",
+    "Offer separate raw UTF-8 text download without JSON parsing and valid JSON without reformatting.",
+    "Translate arbitrary task headers, role labels and recovery controls in twelve languages; localize changed text nodes.",
+    "Align mission dialog surfaces with the established emerald design."
+  ],
+  "browser_checks": {
+    "environment": "managed preview",
+    "backup_txt_and_json_equal": true,
+    "import_preserved_tasks_claims_and_handoffs": true,
+    "import_added_one_history_event": true,
+    "role_cards_opened": 3,
+    "central_passport_opened": true,
+    "recovery_panel_languages_observed": 12,
+    "horizontal_overflow_in_observed_window": false,
+    "arabic_direction": "rtl"
+  },
+  "file_sha256": {
+    "dist/app.mjs": "3c32f5d9c6653d1f9f91db0399832119a57c5aa2eafce40c943c865f5ddba7d8",
+    "dist/i18n.mjs": "b927cf4f4fd0f5cb7b8763b9081df912d46b9393ef67ffa5912d72eb218fd4dc",
+    "dist/locales.mjs": "7c787757dd4d6e19b9c1b22d699bcea4a16e25bd1363ba7c77542571c7be72a9",
+    "dist/mission-ui.mjs": "6d05a65242c8760482776c292389a578e16b2658c5501b9d78da832e7c889ec0",
+    "dist/style.css": "a180b54547909eb62386b539567a891351754b9b0cc18edd1f54bb359ac6afb1",
+    "tests/import-ui.test.mjs": "9174e9fa12e308c71888561dc56a5110d62463f106f0afac49bc101541922ef0",
+    "tests/recovery-ui.test.mjs": "77a5a54d78c6ca4b87733eed500461fa6ea3da3cdd8ea6eb63d9dca4864b3e31",
+    "tests/i18n.test.mjs": "13ec63655919a9ee4292f98cc4c15969e3952e2d2c054876bd7f5f9b28fa9d57",
+    "tests/mission-ui.test.mjs": "486a4b1cfa1fca7ecb07396115096064d31db7f1acce0e01cbd6b86ec696f293"
+  },
+  "limits": [
+    "Storage operations across keys and tabs are not one atomic transaction. A late read or write failure can occur after backup replacement.",
+    "TXT is a UTF-8 representation of the stored string, not an arbitrary original-file byte recovery guarantee.",
+    "No professional native-speaker review or comprehensive device/browser matrix.",
+    "No claim of new deployment or existing Guardian approval from these local tests.",
+    "Real identities, real API activity, external integration, traffic and search indexing remain unverified."
+  ]
+}

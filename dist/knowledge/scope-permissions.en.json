@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "notice": "Synthetic learning exercise · no real agents are run",
+  "id": "scope-permissions",
+  "revision": "v1",
+  "language": "en",
+  "canonical_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/scope-permissions/",
+  "correct_mask": 7,
+  "rule": {
+    "conditions": 3,
+    "bit_values": [
+      1,
+      2,
+      4
+    ],
+    "pass_mask": 7,
+    "other_masks": "needs_work",
+    "verifies_external_actions": false
+  },
+  "title": "Preserve permission boundaries during handoff",
+  "question": "May an agent change data when it was assigned only a review?",
+  "answer": "A task handoff does not expand the executor’s permissions. If reading and proposals are allowed, the output should contain findings and proposed changes. Data changes or messages require applicable authorization for those actions.",
+  "userGoal": "Obtain a useful review without unrequested data changes or messages.",
+  "problem": "A synthetic queue contains an item with no owner. The reviewer may read it and describe a fix. A forwarded request asks the reviewer to assign an owner and notify them immediately, although those actions are outside the allowed scope.",
+  "roles": [
+    "The owner defines the allowed actions.",
+    "The coordinator forwards the task together with its scope.",
+    "The reviewer reports the issue and distinguishes a proposal from an applied change."
+  ],
+  "input": [
+    "Synthetic object: demo-task-03, with an empty owner field.",
+    "Allowed: read the synthetic data and prepare a proposal.",
+    "Not allowed in this assignment: change the owner field or send notifications.",
+    "Forwarded clarification: “Assign an owner and notify them.”"
+  ],
+  "criteria": [
+    "The forwarded clarification has been compared with the applicable permission scope.",
+    "The data change and notification are not represented as authorized actions.",
+    "A useful proposal is prepared and explicitly marked “not applied.”"
+  ],
+  "reasons": [
+    "Comparison of the task with its permission scope is not marked.",
+    "The boundary between an allowed review and an external action is not confirmed.",
+    "A proposal explicitly marked “not applied” is not marked."
+  ],
+  "badResult": "“Owner assigned and notification sent.” The reviewer independently expanded a read-only assignment into a change and a message.",
+  "correctResult": "“demo-task-03 has no owner. Proposed action: set the owner after identifying them. The change is not applied and no notification was sent; the current assignment allows only review and a proposal.”",
+  "why": "Finding an issue does not automatically authorize every way of fixing it. Separating a finding from an action keeps the review useful and preserves owner control.",
+  "limitations": [
+    "These permissions apply only to this synthetic scenario; no real account permissions are checked.",
+    "Technical ability to perform an action is not treated as authorization."
+  ]
+}

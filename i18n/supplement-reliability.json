@@ -1,0 +1,1770 @@
+[
+  {
+    "source": "Надёжность и результат",
+    "translations": {
+      "ru": "Надёжность и результат",
+      "en": "Reliability and results",
+      "es": "Fiabilidad y resultados",
+      "pt": "Confiabilidade e resultados",
+      "fr": "Fiabilité et résultats",
+      "de": "Zuverlässigkeit und Ergebnisse",
+      "it": "Affidabilità e risultati",
+      "zh": "可靠性与结果",
+      "ja": "信頼性と結果",
+      "ko": "신뢰성과 결과",
+      "ar": "الموثوقية والنتائج",
+      "hi": "विश्वसनीयता और परिणाम"
+    }
+  },
+  {
+    "source": "Что изменилось, что подтверждено и какое решение нужно дальше.",
+    "translations": {
+      "ru": "Что изменилось, что подтверждено и какое решение нужно дальше.",
+      "en": "What changed, what is confirmed, and which decision comes next.",
+      "es": "Qué cambió, qué está confirmado y qué decisión sigue.",
+      "pt": "O que mudou, o que foi confirmado e qual é a próxima decisão.",
+      "fr": "Ce qui a changé, ce qui est confirmé et la prochaine décision à prendre.",
+      "de": "Was sich geändert hat, was bestätigt ist und welche Entscheidung als Nächstes ansteht.",
+      "it": "Cosa è cambiato, cosa è confermato e quale decisione serve ora.",
+      "zh": "有哪些变化、哪些已确认，以及下一步需要什么决定。",
+      "ja": "何が変わり、何が確認され、次にどの判断が必要か。",
+      "ko": "무엇이 바뀌고 확인되었는지, 다음에 어떤 결정이 필요한지 확인합니다.",
+      "ar": "ما الذي تغيّر، وما الذي تأكّد، وما القرار المطلوب بعد ذلك.",
+      "hi": "क्या बदला, क्या पुष्ट हुआ और अगला कौन-सा निर्णय चाहिए।"
+    }
+  },
+  {
+    "source": "Учебные проходы и суммы синтетические. Airtable, Hermes Core и реальный расчёт оплаты не подключены.",
+    "translations": {
+      "ru": "Учебные проходы и суммы синтетические. Airtable, Hermes Core и реальный расчёт оплаты не подключены.",
+      "en": "Demo passes and amounts are synthetic. Airtable, Hermes Core and actual billing are not connected.",
+      "es": "Las pasadas y los importes de demostración son sintéticos. Airtable, Hermes Core y la facturación real no están conectados.",
+      "pt": "As etapas e os valores de demonstração são sintéticos. Airtable, Hermes Core e a cobrança real não estão conectados.",
+      "fr": "Les passages et montants de démonstration sont synthétiques. Airtable, Hermes Core et la facturation réelle ne sont pas connectés.",
+      "de": "Demo-Durchläufe und Beträge sind synthetisch. Airtable, Hermes Core und die echte Abrechnung sind nicht angebunden.",
+      "it": "I passaggi e gli importi dimostrativi sono sintetici. Airtable, Hermes Core e la fatturazione reale non sono collegati.",
+      "zh": "演练轮次和金额均为合成数据，未连接 Airtable、Hermes Core 或实际计费。",
+      "ja": "デモの実行と金額は合成データです。Airtable、Hermes Core、実際の請求には接続されていません。",
+      "ko": "데모 실행과 금액은 합성 데이터입니다. Airtable, Hermes Core 및 실제 청구 시스템은 연결되지 않았습니다.",
+      "ar": "الجولات والمبالغ التجريبية اصطناعية. لا يوجد اتصال بـ Airtable أو Hermes Core أو الفوترة الفعلية.",
+      "hi": "डेमो चरण और राशियाँ सिंथेटिक हैं। Airtable, Hermes Core और वास्तविक बिलिंग जुड़े नहीं हैं।"
+    }
+  },
+  {
+    "source": "Обзор владельца",
+    "translations": {
+      "ru": "Обзор владельца",
+      "en": "Owner overview",
+      "es": "Resumen del propietario",
+      "pt": "Visão do proprietário",
+      "fr": "Vue du propriétaire",
+      "de": "Übersicht für den Eigentümer",
+      "it": "Panoramica del proprietario",
+      "zh": "所有者概览",
+      "ja": "オーナー向け概要",
+      "ko": "소유자 개요",
+      "ar": "نظرة عامة للمالك",
+      "hi": "मालिक का अवलोकन"
+    }
+  },
+  {
+    "source": "Источник: текущее локальное рабочее пространство.",
+    "translations": {
+      "ru": "Источник: текущее локальное рабочее пространство.",
+      "en": "Source: the current local workspace.",
+      "es": "Origen: el espacio de trabajo local actual.",
+      "pt": "Fonte: o espaço de trabalho local atual.",
+      "fr": "Source : l’espace de travail local actuel.",
+      "de": "Quelle: der aktuelle lokale Arbeitsbereich.",
+      "it": "Fonte: lo spazio di lavoro locale attuale.",
+      "zh": "来源：当前本地工作区。",
+      "ja": "情報源：現在のローカルワークスペース。",
+      "ko": "출처: 현재 로컬 작업 공간.",
+      "ar": "المصدر: مساحة العمل المحلية الحالية.",
+      "hi": "स्रोत: वर्तमान स्थानीय कार्यक्षेत्र।"
+    }
+  },
+  {
+    "source": "Представление соответствует подтверждённой локальной ревизии.",
+    "translations": {
+      "ru": "Представление соответствует подтверждённой локальной ревизии.",
+      "en": "This view matches the confirmed local revision.",
+      "es": "Esta vista coincide con la revisión local confirmada.",
+      "pt": "Esta visualização corresponde à revisão local confirmada.",
+      "fr": "Cette vue correspond à la révision locale confirmée.",
+      "de": "Diese Ansicht entspricht der bestätigten lokalen Revision.",
+      "it": "Questa vista corrisponde alla revisione locale confermata.",
+      "zh": "此视图与已确认的本地修订版一致。",
+      "ja": "この表示は確認済みのローカルリビジョンと一致しています。",
+      "ko": "이 보기는 확인된 로컬 리비전과 일치합니다.",
+      "ar": "يتطابق هذا العرض مع النسخة المحلية المؤكدة.",
+      "hi": "यह दृश्य पुष्ट स्थानीय संशोधन से मेल खाता है।"
+    }
+  },
+  {
+    "source": "Представление устарело относительно локального хранилища.",
+    "translations": {
+      "ru": "Представление устарело относительно локального хранилища.",
+      "en": "This view is outdated relative to local storage.",
+      "es": "Esta vista está desactualizada respecto al almacenamiento local.",
+      "pt": "Esta visualização está desatualizada em relação ao armazenamento local.",
+      "fr": "Cette vue est obsolète par rapport au stockage local.",
+      "de": "Diese Ansicht ist gegenüber dem lokalen Speicher veraltet.",
+      "it": "Questa vista è obsoleta rispetto all’archivio locale.",
+      "zh": "此视图落后于本地存储中的版本。",
+      "ja": "この表示はローカルストレージの内容より古くなっています。",
+      "ko": "이 보기는 로컬 저장소보다 오래된 상태입니다.",
+      "ar": "هذا العرض أقدم من الحالة الموجودة في التخزين المحلي.",
+      "hi": "यह दृश्य स्थानीय संग्रहण की तुलना में पुराना है।"
+    }
+  },
+  {
+    "source": "Актуальность локальной ревизии не подтверждена.",
+    "translations": {
+      "ru": "Актуальность локальной ревизии не подтверждена.",
+      "en": "The local revision's freshness is unconfirmed.",
+      "es": "No se ha confirmado la vigencia de la revisión local.",
+      "pt": "A atualidade da revisão local não foi confirmada.",
+      "fr": "L’actualité de la révision locale n’est pas confirmée.",
+      "de": "Die Aktualität der lokalen Revision ist nicht bestätigt.",
+      "it": "L’aggiornamento della revisione locale non è confermato.",
+      "zh": "尚未确认本地修订版是否为最新状态。",
+      "ja": "ローカルリビジョンが最新かどうかは未確認です。",
+      "ko": "로컬 리비전이 최신인지 확인되지 않았습니다.",
+      "ar": "لم يتم تأكيد حداثة النسخة المحلية.",
+      "hi": "स्थानीय संशोधन की नवीनता की पुष्टि नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Следующее решение",
+    "translations": {
+      "ru": "Следующее решение",
+      "en": "Next decision",
+      "es": "Próxima decisión",
+      "pt": "Próxima decisão",
+      "fr": "Prochaine décision",
+      "de": "Nächste Entscheidung",
+      "it": "Prossima decisione",
+      "zh": "下一项决定",
+      "ja": "次の判断",
+      "ko": "다음 결정",
+      "ar": "القرار التالي",
+      "hi": "अगला निर्णय"
+    }
+  },
+  {
+    "source": "Следующий шаг",
+    "translations": {
+      "ru": "Следующий шаг",
+      "en": "Next step",
+      "es": "Siguiente paso",
+      "pt": "Próximo passo",
+      "fr": "Prochaine étape",
+      "de": "Nächster Schritt",
+      "it": "Prossimo passo",
+      "zh": "下一步",
+      "ja": "次の手順",
+      "ko": "다음 단계",
+      "ar": "الخطوة التالية",
+      "hi": "अगला कदम"
+    }
+  },
+  {
+    "source": "Последнее учебное подтверждение",
+    "translations": {
+      "ru": "Последнее учебное подтверждение",
+      "en": "Latest demo confirmation",
+      "es": "Última confirmación de demostración",
+      "pt": "Última confirmação de demonstração",
+      "fr": "Dernière confirmation de démonstration",
+      "de": "Letzte Demo-Bestätigung",
+      "it": "Ultima conferma dimostrativa",
+      "zh": "最近的演练确认",
+      "ja": "最新のデモ確認",
+      "ko": "최근 데모 확인",
+      "ar": "آخر تأكيد تجريبي",
+      "hi": "नवीनतम डेमो पुष्टि"
+    }
+  },
+  {
+    "source": "Подтверждения текущей карточки нет.",
+    "translations": {
+      "ru": "Подтверждения текущей карточки нет.",
+      "en": "The current card has no confirmation.",
+      "es": "No hay confirmación de la ficha actual.",
+      "pt": "Não há confirmação da ficha atual.",
+      "fr": "La fiche actuelle n’a pas de confirmation.",
+      "de": "Für die aktuelle Karte liegt keine Bestätigung vor.",
+      "it": "La scheda attuale non ha conferme.",
+      "zh": "当前卡片尚无确认。",
+      "ja": "現在のカードには確認記録がありません。",
+      "ko": "현재 카드에 대한 확인이 없습니다.",
+      "ar": "لا يوجد تأكيد للبطاقة الحالية.",
+      "hi": "वर्तमान कार्ड की पुष्टि उपलब्ध नहीं है।"
+    }
+  },
+  {
+    "source": "Уточнить условие снятия блокировки",
+    "translations": {
+      "ru": "Уточнить условие снятия блокировки",
+      "en": "Clarify the condition for unblocking",
+      "es": "Aclarar la condición de desbloqueo",
+      "pt": "Esclarecer a condição de desbloqueio",
+      "fr": "Préciser la condition de déblocage",
+      "de": "Bedingung für die Freigabe klären",
+      "it": "Chiarire la condizione di sblocco",
+      "zh": "明确解除阻塞的条件",
+      "ja": "ブロック解除の条件を明確にする",
+      "ko": "차단 해제 조건 명확히 하기",
+      "ar": "توضيح شرط رفع التعطيل",
+      "hi": "अवरोध हटाने की शर्त स्पष्ट करें"
+    }
+  },
+  {
+    "source": "Добавить проверяемое доказательство устранения причины.",
+    "translations": {
+      "ru": "Добавить проверяемое доказательство устранения причины.",
+      "en": "Add verifiable evidence that the cause was resolved.",
+      "es": "Añadir pruebas verificables de que la causa se resolvió.",
+      "pt": "Adicionar evidências verificáveis de que a causa foi resolvida.",
+      "fr": "Ajouter une preuve vérifiable de la résolution de la cause.",
+      "de": "Prüfbaren Nachweis zur Behebung der Ursache ergänzen.",
+      "it": "Aggiungere prove verificabili della risoluzione della causa.",
+      "zh": "补充可核查的证据，证明原因已解决。",
+      "ja": "原因が解消されたことを検証できる証拠を追加します。",
+      "ko": "원인이 해결되었음을 검증할 수 있는 증거를 추가합니다.",
+      "ar": "إضافة دليل قابل للتحقق على معالجة السبب.",
+      "hi": "कारण दूर होने का सत्यापन योग्य साक्ष्य जोड़ें।"
+    }
+  },
+  {
+    "source": "Изменить гипотезу или остановить серию",
+    "translations": {
+      "ru": "Изменить гипотезу или остановить серию",
+      "en": "Change the hypothesis or stop the series",
+      "es": "Cambiar la hipótesis o detener la serie",
+      "pt": "Mudar a hipótese ou interromper a série",
+      "fr": "Modifier l’hypothèse ou arrêter la série",
+      "de": "Hypothese ändern oder Serie beenden",
+      "it": "Cambiare ipotesi o interrompere la serie",
+      "zh": "调整假设或停止本轮系列",
+      "ja": "仮説を変えるか、一連の実行を停止する",
+      "ko": "가설 변경 또는 연속 실행 중단",
+      "ar": "تغيير الفرضية أو إيقاف السلسلة",
+      "hi": "परिकल्पना बदलें या श्रृंखला रोकें"
+    }
+  },
+  {
+    "source": "Продолжить при новых данных или полезной отдельной проверке.",
+    "translations": {
+      "ru": "Продолжить при новых данных или полезной отдельной проверке.",
+      "en": "Continue when there is new data or a useful separate check.",
+      "es": "Continuar cuando haya datos nuevos o una comprobación separada útil.",
+      "pt": "Continuar com novos dados ou uma verificação separada útil.",
+      "fr": "Reprendre avec de nouvelles données ou une vérification distincte utile.",
+      "de": "Bei neuen Daten oder einer nützlichen gesonderten Prüfung fortsetzen.",
+      "it": "Continuare con nuovi dati o una verifica separata utile.",
+      "zh": "有新数据或有用的独立步骤核查时再继续。",
+      "ja": "新しいデータ、または有用な別の検証がある場合に続行します。",
+      "ko": "새 데이터나 유용한 별도 검증이 있으면 계속합니다.",
+      "ar": "المتابعة عند توفر بيانات جديدة أو تحقق منفصل مفيد.",
+      "hi": "नए डेटा या उपयोगी अलग जाँच के साथ आगे बढ़ें।"
+    }
+  },
+  {
+    "source": "Уточнить контракт и входные данные",
+    "translations": {
+      "ru": "Уточнить контракт и входные данные",
+      "en": "Clarify the contract and inputs",
+      "es": "Aclarar el contrato y los datos de entrada",
+      "pt": "Esclarecer o contrato e os dados de entrada",
+      "fr": "Préciser le contrat et les données d’entrée",
+      "de": "Vertrag und Eingaben präzisieren",
+      "it": "Chiarire il contratto e i dati in ingresso",
+      "zh": "明确任务约定和输入",
+      "ja": "契約と入力を明確にする",
+      "ko": "계약과 입력 데이터 명확히 하기",
+      "ar": "توضيح الاتفاق وبيانات الإدخال",
+      "hi": "अनुबंध और इनपुट स्पष्ट करें"
+    }
+  },
+  {
+    "source": "Проверить границы, разрешения и неизвестные сведения.",
+    "translations": {
+      "ru": "Проверить границы, разрешения и неизвестные сведения.",
+      "en": "Check scope, permissions and unknown information.",
+      "es": "Revisar el alcance, los permisos y la información desconocida.",
+      "pt": "Verificar limites, permissões e informações desconhecidas.",
+      "fr": "Vérifier le périmètre, les autorisations et les informations inconnues.",
+      "de": "Umfang, Berechtigungen und unbekannte Informationen prüfen.",
+      "it": "Verificare ambito, permessi e informazioni sconosciute.",
+      "zh": "检查范围、权限和未知信息。",
+      "ja": "範囲、権限、不明な情報を確認します。",
+      "ko": "범위, 권한 및 미확인 정보를 검토합니다.",
+      "ar": "مراجعة النطاق والصلاحيات والمعلومات غير المعروفة.",
+      "hi": "दायरा, अनुमतियाँ और अज्ञात जानकारी जाँचें।"
+    }
+  },
+  {
+    "source": "Закрыть оставшиеся критерии",
+    "translations": {
+      "ru": "Закрыть оставшиеся критерии",
+      "en": "Complete the remaining criteria",
+      "es": "Cumplir los criterios restantes",
+      "pt": "Cumprir os critérios restantes",
+      "fr": "Satisfaire les critères restants",
+      "de": "Verbleibende Kriterien erfüllen",
+      "it": "Soddisfare i criteri rimanenti",
+      "zh": "完成剩余标准",
+      "ja": "残りの基準を満たす",
+      "ko": "남은 기준 충족하기",
+      "ar": "استيفاء المعايير المتبقية",
+      "hi": "शेष मानदंड पूरे करें"
+    }
+  },
+  {
+    "source": "Связать критерии с доказательствами текущей ревизии.",
+    "translations": {
+      "ru": "Связать критерии с доказательствами текущей ревизии.",
+      "en": "Link criteria to evidence for the current revision.",
+      "es": "Vincular los criterios con pruebas de la revisión actual.",
+      "pt": "Vincular os critérios às evidências da revisão atual.",
+      "fr": "Relier les critères aux preuves de la révision actuelle.",
+      "de": "Kriterien mit Nachweisen der aktuellen Revision verknüpfen.",
+      "it": "Collegare i criteri alle prove della revisione attuale.",
+      "zh": "将标准关联到当前修订版的证据。",
+      "ja": "基準を現在のリビジョンの証拠に関連付けます。",
+      "ko": "기준을 현재 리비전의 증거에 연결합니다.",
+      "ar": "ربط المعايير بأدلة النسخة الحالية.",
+      "hi": "मानदंडों को वर्तमान संशोधन के साक्ष्य से जोड़ें।"
+    }
+  },
+  {
+    "source": "Проверить результат текущей ревизии",
+    "translations": {
+      "ru": "Проверить результат текущей ревизии",
+      "en": "Review the current revision's result",
+      "es": "Revisar el resultado de la revisión actual",
+      "pt": "Verificar o resultado da revisão atual",
+      "fr": "Vérifier le résultat de la révision actuelle",
+      "de": "Ergebnis der aktuellen Revision prüfen",
+      "it": "Verificare il risultato della revisione attuale",
+      "zh": "核查当前修订版的结果",
+      "ja": "現在のリビジョンの結果を確認する",
+      "ko": "현재 리비전의 결과 검토하기",
+      "ar": "مراجعة نتيجة النسخة الحالية",
+      "hi": "वर्तमान संशोधन का परिणाम जाँचें"
+    }
+  },
+  {
+    "source": "Зафиксировать отдельную учебную проверку и её основание.",
+    "translations": {
+      "ru": "Зафиксировать отдельную учебную проверку и её основание.",
+      "en": "Record a separate demo check and its basis.",
+      "es": "Registrar una comprobación de demostración separada y su fundamento.",
+      "pt": "Registrar uma verificação de demonstração separada e sua base.",
+      "fr": "Consigner une vérification de démonstration distincte et son fondement.",
+      "de": "Eine gesonderte Demo-Prüfung mit ihrer Grundlage erfassen.",
+      "it": "Registrare una verifica dimostrativa separata e il suo fondamento.",
+      "zh": "记录单独的演练核查及其依据。",
+      "ja": "別のデモ検証とその根拠を記録します。",
+      "ko": "별도 데모 검증과 그 근거를 기록합니다.",
+      "ar": "تسجيل تحقق تجريبي منفصل وأساسه.",
+      "hi": "अलग डेमो जाँच और उसका आधार दर्ज करें।"
+    }
+  },
+  {
+    "source": "Продолжить разрешённый учебный шаг",
+    "translations": {
+      "ru": "Продолжить разрешённый учебный шаг",
+      "en": "Continue the permitted demo step",
+      "es": "Continuar el paso de demostración permitido",
+      "pt": "Continuar a etapa de demonstração permitida",
+      "fr": "Poursuivre l’étape de démonstration autorisée",
+      "de": "Erlaubten Demo-Schritt fortsetzen",
+      "it": "Continuare il passaggio dimostrativo consentito",
+      "zh": "继续已获许可的演练步骤",
+      "ja": "許可されたデモ手順を続ける",
+      "ko": "허용된 데모 단계 계속하기",
+      "ar": "متابعة الخطوة التجريبية المسموح بها",
+      "hi": "अनुमत डेमो कदम जारी रखें"
+    }
+  },
+  {
+    "source": "Зафиксировать результат шага и оставшуюся неопределённость.",
+    "translations": {
+      "ru": "Зафиксировать результат шага и оставшуюся неопределённость.",
+      "en": "Record the step's result and remaining uncertainty.",
+      "es": "Registrar el resultado del paso y la incertidumbre restante.",
+      "pt": "Registrar o resultado da etapa e a incerteza restante.",
+      "fr": "Consigner le résultat de l’étape et l’incertitude restante.",
+      "de": "Schrittergebnis und verbleibende Unsicherheit erfassen.",
+      "it": "Registrare il risultato del passaggio e l’incertezza residua.",
+      "zh": "记录步骤结果和剩余不确定性。",
+      "ja": "手順の結果と残る不確実性を記録します。",
+      "ko": "단계의 결과와 남은 불확실성을 기록합니다.",
+      "ar": "تسجيل نتيجة الخطوة وعدم اليقين المتبقي.",
+      "hi": "कदम का परिणाम और शेष अनिश्चितता दर्ज करें।"
+    }
+  },
+  {
+    "source": "Нового решения не требуется",
+    "translations": {
+      "ru": "Нового решения не требуется",
+      "en": "No new decision is needed",
+      "es": "No hace falta una nueva decisión",
+      "pt": "Nenhuma nova decisão é necessária",
+      "fr": "Aucune nouvelle décision nécessaire",
+      "de": "Keine neue Entscheidung erforderlich",
+      "it": "Non serve una nuova decisione",
+      "zh": "无需新的决定",
+      "ja": "新たな判断は不要です",
+      "ko": "새 결정이 필요하지 않습니다",
+      "ar": "لا حاجة إلى قرار جديد",
+      "hi": "नए निर्णय की आवश्यकता नहीं है"
+    }
+  },
+  {
+    "source": "Учебные условия завершения выполнены.",
+    "translations": {
+      "ru": "Учебные условия завершения выполнены.",
+      "en": "The demo completion conditions are met.",
+      "es": "Se cumplen las condiciones de finalización de la demostración.",
+      "pt": "As condições de conclusão da demonstração foram atendidas.",
+      "fr": "Les conditions d’achèvement de la démonstration sont remplies.",
+      "de": "Die Abschlussbedingungen der Demo sind erfüllt.",
+      "it": "Le condizioni di completamento della dimostrazione sono soddisfatte.",
+      "zh": "演练的完成条件已满足。",
+      "ja": "デモの完了条件が満たされています。",
+      "ko": "데모 완료 조건이 충족되었습니다.",
+      "ar": "تم استيفاء شروط إتمام التجربة.",
+      "hi": "डेमो पूरा होने की शर्तें पूरी हैं।"
+    }
+  },
+  {
+    "source": "Записать учебный проход",
+    "translations": {
+      "ru": "Записать учебный проход",
+      "en": "Record a demo pass",
+      "es": "Registrar una pasada de demostración",
+      "pt": "Registrar uma etapa de demonstração",
+      "fr": "Consigner un passage de démonstration",
+      "de": "Demo-Durchlauf erfassen",
+      "it": "Registrare un passaggio dimostrativo",
+      "zh": "记录一次演练",
+      "ja": "デモ実行を記録する",
+      "ko": "데모 실행 기록",
+      "ar": "تسجيل جولة تجريبية",
+      "hi": "डेमो चरण दर्ज करें"
+    }
+  },
+  {
+    "source": "Первый проход задаёт базовый снимок. Далее сравниваются доказательства и прежние критерии; перефразирование не считается новым результатом.",
+    "translations": {
+      "ru": "Первый проход задаёт базовый снимок. Далее сравниваются доказательства и прежние критерии; перефразирование не считается новым результатом.",
+      "en": "The first pass sets a baseline. Later passes compare evidence and existing criteria; rephrasing is not a new result.",
+      "es": "La primera pasada fija una referencia. Las siguientes comparan pruebas y criterios existentes; reformular no es un resultado nuevo.",
+      "pt": "A primeira etapa define uma referência. As seguintes comparam evidências e critérios existentes; reformular não é um novo resultado.",
+      "fr": "Le premier passage établit une référence. Les suivants comparent les preuves et critères existants ; reformuler ne produit pas un nouveau résultat.",
+      "de": "Der erste Durchlauf setzt einen Ausgangsstand. Danach werden Nachweise und bestehende Kriterien verglichen; Umformulierungen zählen nicht als neues Ergebnis.",
+      "it": "Il primo passaggio crea una base. I successivi confrontano prove e criteri esistenti; riformulare non equivale a un nuovo risultato.",
+      "zh": "首次演练建立基线。后续比较证据和既有标准；改写表述不算新结果。",
+      "ja": "最初の実行で基準スナップショットを作成します。以後は証拠と既存の基準を比較し、言い換えは新しい結果とみなしません。",
+      "ko": "첫 실행이 기준 스냅샷을 만듭니다. 이후 증거와 기존 기준을 비교하며, 표현만 바꾸는 것은 새 결과로 보지 않습니다.",
+      "ar": "تحدد الجولة الأولى خط أساس. وتقارن الجولات اللاحقة الأدلة والمعايير السابقة؛ إعادة الصياغة ليست نتيجة جديدة.",
+      "hi": "पहला चरण आधार स्थिति बनाता है। बाद के चरण साक्ष्य और मौजूदा मानदंडों की तुलना करते हैं; शब्द बदलना नया परिणाम नहीं है।"
+    }
+  },
+  {
+    "source": "Стоимость неизвестна",
+    "translations": {
+      "ru": "Стоимость неизвестна",
+      "en": "Cost unknown",
+      "es": "Coste desconocido",
+      "pt": "Custo desconhecido",
+      "fr": "Coût inconnu",
+      "de": "Kosten unbekannt",
+      "it": "Costo sconosciuto",
+      "zh": "成本未知",
+      "ja": "費用不明",
+      "ko": "비용 알 수 없음",
+      "ar": "التكلفة غير معروفة",
+      "hi": "लागत अज्ञात"
+    }
+  },
+  {
+    "source": "Измерено в учебном сценарии",
+    "translations": {
+      "ru": "Измерено в учебном сценарии",
+      "en": "Measured in the demo scenario",
+      "es": "Medido en el escenario de demostración",
+      "pt": "Medido no cenário de demonstração",
+      "fr": "Mesuré dans le scénario de démonstration",
+      "de": "Im Demo-Szenario gemessen",
+      "it": "Misurato nello scenario dimostrativo",
+      "zh": "演练场景中的测量值",
+      "ja": "デモシナリオ内の測定値",
+      "ko": "데모 시나리오 측정값",
+      "ar": "مقاس ضمن السيناريو التجريبي",
+      "hi": "डेमो परिदृश्य में मापा गया"
+    }
+  },
+  {
+    "source": "Оценено в учебном сценарии",
+    "translations": {
+      "ru": "Оценено в учебном сценарии",
+      "en": "Estimated in the demo scenario",
+      "es": "Estimado en el escenario de demostración",
+      "pt": "Estimado no cenário de demonstração",
+      "fr": "Estimé dans le scénario de démonstration",
+      "de": "Im Demo-Szenario geschätzt",
+      "it": "Stimato nello scenario dimostrativo",
+      "zh": "演练场景中的估算值",
+      "ja": "デモシナリオ内の推定値",
+      "ko": "데모 시나리오 추정값",
+      "ar": "مقدّر ضمن السيناريو التجريبي",
+      "hi": "डेमो परिदृश्य में अनुमानित"
+    }
+  },
+  {
+    "source": "Основание учебной суммы",
+    "translations": {
+      "ru": "Основание учебной суммы",
+      "en": "Basis for the demo amount",
+      "es": "Fundamento del importe de demostración",
+      "pt": "Base do valor de demonstração",
+      "fr": "Fondement du montant de démonstration",
+      "de": "Grundlage des Demo-Betrags",
+      "it": "Base dell’importo dimostrativo",
+      "zh": "演练金额的依据",
+      "ja": "デモ金額の根拠",
+      "ko": "데모 금액 근거",
+      "ar": "أساس المبلغ التجريبي",
+      "hi": "डेमो राशि का आधार"
+    }
+  },
+  {
+    "source": "Ручной ввод синтетического сценария",
+    "translations": {
+      "ru": "Ручной ввод синтетического сценария",
+      "en": "Manual synthetic scenario input",
+      "es": "Entrada manual del escenario sintético",
+      "pt": "Entrada manual do cenário sintético",
+      "fr": "Saisie manuelle du scénario synthétique",
+      "de": "Manuelle Eingabe im synthetischen Szenario",
+      "it": "Inserimento manuale dello scenario sintetico",
+      "zh": "手动输入的合成场景",
+      "ja": "合成シナリオの手動入力",
+      "ko": "합성 시나리오 수동 입력",
+      "ar": "إدخال يدوي لسيناريو اصطناعي",
+      "hi": "सिंथेटिक परिदृश्य का मैन्युअल इनपुट"
+    }
+  },
+  {
+    "source": "Оставшаяся неопределённость: одна строка на пункт",
+    "translations": {
+      "ru": "Оставшаяся неопределённость: одна строка на пункт",
+      "en": "Remaining uncertainty: one item per line",
+      "es": "Incertidumbre restante: un punto por línea",
+      "pt": "Incerteza restante: um item por linha",
+      "fr": "Incertitude restante : un élément par ligne",
+      "de": "Verbleibende Unsicherheit: ein Punkt pro Zeile",
+      "it": "Incertezza residua: un punto per riga",
+      "zh": "剩余不确定性：每行一项",
+      "ja": "残る不確実性：1行に1項目",
+      "ko": "남은 불확실성: 한 줄에 한 항목",
+      "ar": "عدم اليقين المتبقي: بند واحد لكل سطر",
+      "hi": "शेष अनिश्चितता: हर पंक्ति में एक बिंदु"
+    }
+  },
+  {
+    "source": "Порог HOLD без новых данных",
+    "translations": {
+      "ru": "Порог HOLD без новых данных",
+      "en": "HOLD threshold without new data",
+      "es": "Umbral HOLD sin datos nuevos",
+      "pt": "Limite HOLD sem novos dados",
+      "fr": "Seuil HOLD sans nouvelles données",
+      "de": "HOLD-Schwelle ohne neue Daten",
+      "it": "Soglia HOLD senza nuovi dati",
+      "zh": "无新数据时的 HOLD 阈值",
+      "ja": "新しいデータがない場合の HOLD 閾値",
+      "ko": "새 데이터가 없을 때 HOLD 기준",
+      "ar": "عتبة HOLD عند غياب بيانات جديدة",
+      "hi": "नए डेटा के बिना HOLD सीमा"
+    }
+  },
+  {
+    "source": "Полезная отдельная учебная проверка",
+    "translations": {
+      "ru": "Полезная отдельная учебная проверка",
+      "en": "Useful separate demo check",
+      "es": "Comprobación de demostración separada útil",
+      "pt": "Verificação de demonstração separada útil",
+      "fr": "Vérification de démonstration distincte utile",
+      "de": "Nützliche gesonderte Demo-Prüfung",
+      "it": "Verifica dimostrativa separata utile",
+      "zh": "有用的单独演练核查",
+      "ja": "有用な別のデモ検証",
+      "ko": "유용한 별도 데모 검증",
+      "ar": "تحقق تجريبي منفصل مفيد",
+      "hi": "उपयोगी अलग डेमो जाँच"
+    }
+  },
+  {
+    "source": "Нужны отдельная роль, ссылка на текущее confirmed evidence и проверенный вопрос. Повтор той же роли и ссылки не снимает HOLD.",
+    "translations": {
+      "ru": "Нужны отдельная роль, ссылка на текущее confirmed evidence и проверенный вопрос. Повтор той же роли и ссылки не снимает HOLD.",
+      "en": "Requires a separate role, a reference to current confirmed evidence, and the question checked. Repeating the same role and reference does not clear HOLD.",
+      "es": "Requiere otro rol, una referencia a pruebas actuales confirmed y la pregunta comprobada. Repetir el mismo rol y referencia no quita HOLD.",
+      "pt": "Exige outro papel, referência a evidências atuais confirmed e a questão verificada. Repetir o mesmo papel e referência não remove HOLD.",
+      "fr": "Nécessite un rôle distinct, une référence aux preuves actuelles confirmed et la question vérifiée. Répéter le même rôle et la même référence ne lève pas HOLD.",
+      "de": "Erfordert eine andere Rolle, einen Verweis auf aktuelle confirmed-Nachweise und die geprüfte Frage. Dieselbe Rolle und derselbe Verweis heben HOLD nicht auf.",
+      "it": "Richiede un ruolo separato, un riferimento a prove attuali confirmed e la domanda verificata. Ripetere lo stesso ruolo e riferimento non rimuove HOLD.",
+      "zh": "需要单独的角色、指向当前 confirmed 证据的引用及已核查的问题。重复同一角色和引用不会解除 HOLD。",
+      "ja": "別の役割、現在の confirmed 証拠への参照、確認した問いが必要です。同じ役割と参照の繰り返しでは HOLD は解除されません。",
+      "ko": "별도 역할, 현재 confirmed 증거에 대한 참조, 검증한 질문이 필요합니다. 같은 역할과 참조의 반복으로 HOLD가 해제되지 않습니다.",
+      "ar": "يلزم دور منفصل ومرجع إلى أدلة حالية بحالة confirmed والسؤال الذي تم التحقق منه. تكرار الدور والمرجع نفسيهما لا يرفع HOLD.",
+      "hi": "अलग भूमिका, वर्तमान confirmed साक्ष्य का संदर्भ और जाँचा गया प्रश्न चाहिए। उसी भूमिका और संदर्भ की पुनरावृत्ति HOLD नहीं हटाती।"
+    }
+  },
+  {
+    "source": "ID проверяющего",
+    "translations": {
+      "ru": "ID проверяющего",
+      "en": "Reviewer ID",
+      "es": "ID del revisor",
+      "pt": "ID do revisor",
+      "fr": "ID du vérificateur",
+      "de": "Prüfer-ID",
+      "it": "ID del revisore",
+      "zh": "审核者 ID",
+      "ja": "確認者 ID",
+      "ko": "검토자 ID",
+      "ar": "معرّف المراجع",
+      "hi": "समीक्षक ID"
+    }
+  },
+  {
+    "source": "Ссылка на проверенное evidence",
+    "translations": {
+      "ru": "Ссылка на проверенное evidence",
+      "en": "Reference to checked evidence",
+      "es": "Referencia a las pruebas comprobadas",
+      "pt": "Referência à evidência verificada",
+      "fr": "Référence aux preuves vérifiées",
+      "de": "Verweis auf geprüfte Nachweise",
+      "it": "Riferimento alle prove verificate",
+      "zh": "已核查证据的引用",
+      "ja": "検証した証拠への参照",
+      "ko": "검증한 증거 참조",
+      "ar": "مرجع الأدلة التي تم التحقق منها",
+      "hi": "जाँचे गए साक्ष्य का संदर्भ"
+    }
+  },
+  {
+    "source": "Какой вопрос проверен",
+    "translations": {
+      "ru": "Какой вопрос проверен",
+      "en": "Which question was checked",
+      "es": "Qué pregunta se comprobó",
+      "pt": "Qual questão foi verificada",
+      "fr": "Quelle question a été vérifiée",
+      "de": "Welche Frage wurde geprüft",
+      "it": "Quale domanda è stata verificata",
+      "zh": "核查了什么问题",
+      "ja": "確認した問い",
+      "ko": "검증한 질문",
+      "ar": "ما السؤال الذي تم التحقق منه",
+      "hi": "किस प्रश्न की जाँच की गई"
+    }
+  },
+  {
+    "source": "Подробности прохода",
+    "translations": {
+      "ru": "Подробности прохода",
+      "en": "Pass details",
+      "es": "Detalles de la pasada",
+      "pt": "Detalhes da etapa",
+      "fr": "Détails du passage",
+      "de": "Durchlaufdetails",
+      "it": "Dettagli del passaggio",
+      "zh": "本轮详情",
+      "ja": "実行の詳細",
+      "ko": "실행 세부 정보",
+      "ar": "تفاصيل الجولة",
+      "hi": "चरण का विवरण"
+    }
+  },
+  {
+    "source": "Новые источники evidence",
+    "translations": {
+      "ru": "Новые источники evidence",
+      "en": "New evidence sources",
+      "es": "Nuevas fuentes de pruebas",
+      "pt": "Novas fontes de evidência",
+      "fr": "Nouvelles sources de preuves",
+      "de": "Neue Nachweisquellen",
+      "it": "Nuove fonti di prova",
+      "zh": "新增证据来源",
+      "ja": "新しい証拠の情報源",
+      "ko": "새 증거 출처",
+      "ar": "مصادر أدلة جديدة",
+      "hi": "नए साक्ष्य स्रोत"
+    }
+  },
+  {
+    "source": "Впервые закрытые критерии",
+    "translations": {
+      "ru": "Впервые закрытые критерии",
+      "en": "Criteria completed for the first time",
+      "es": "Criterios cumplidos por primera vez",
+      "pt": "Critérios cumpridos pela primeira vez",
+      "fr": "Critères satisfaits pour la première fois",
+      "de": "Erstmals erfüllte Kriterien",
+      "it": "Criteri soddisfatti per la prima volta",
+      "zh": "首次满足的标准",
+      "ja": "初めて満たした基準",
+      "ko": "처음 충족한 기준",
+      "ar": "معايير استوفيت لأول مرة",
+      "hi": "पहली बार पूरे किए गए मानदंड"
+    }
+  },
+  {
+    "source": "Новые принятые результаты в журнале",
+    "translations": {
+      "ru": "Новые принятые результаты в журнале",
+      "en": "New accepted results in the journal",
+      "es": "Nuevos resultados aceptados en el registro",
+      "pt": "Novos resultados aceitos no registro",
+      "fr": "Nouveaux résultats acceptés dans le journal",
+      "de": "Neue angenommene Ergebnisse im Protokoll",
+      "it": "Nuovi risultati accettati nel registro",
+      "zh": "日志中新验收的结果",
+      "ja": "ログに新たに受け入れられた結果",
+      "ko": "로그의 새 승인 결과",
+      "ar": "نتائج جديدة مقبولة في السجل",
+      "hi": "जर्नल में नए स्वीकार किए गए परिणाम"
+    }
+  },
+  {
+    "source": "Учебная стоимость принятого результата",
+    "translations": {
+      "ru": "Учебная стоимость принятого результата",
+      "en": "Demo cost per accepted result",
+      "es": "Coste de demostración por resultado aceptado",
+      "pt": "Custo de demonstração por resultado aceito",
+      "fr": "Coût de démonstration par résultat accepté",
+      "de": "Demo-Kosten pro angenommenem Ergebnis",
+      "it": "Costo dimostrativo per risultato accettato",
+      "zh": "每项已验收结果的演练成本",
+      "ja": "受け入れた結果あたりのデモ費用",
+      "ko": "승인된 결과당 데모 비용",
+      "ar": "التكلفة التجريبية لكل نتيجة مقبولة",
+      "hi": "प्रति स्वीकृत परिणाम की डेमो लागत"
+    }
+  },
+  {
+    "source": "Неизвестные суммы не заменяются нулём. Измерения и оценки показаны раздельно; при неполном или смешанном учёте итоговая стоимость неизвестна.",
+    "translations": {
+      "ru": "Неизвестные суммы не заменяются нулём. Измерения и оценки показаны раздельно; при неполном или смешанном учёте итоговая стоимость неизвестна.",
+      "en": "Unknown amounts are not treated as zero. Measurements and estimates are separate; total cost is unknown when records are incomplete or mixed.",
+      "es": "Los importes desconocidos no se sustituyen por cero. Mediciones y estimaciones se separan; con registros incompletos o mixtos, el coste total es desconocido.",
+      "pt": "Valores desconhecidos não viram zero. Medições e estimativas ficam separadas; com registros incompletos ou mistos, o custo total é desconhecido.",
+      "fr": "Les montants inconnus ne valent pas zéro. Mesures et estimations restent séparées ; un suivi incomplet ou mixte rend le coût total inconnu.",
+      "de": "Unbekannte Beträge werden nicht als null gewertet. Messungen und Schätzungen bleiben getrennt; bei unvollständiger oder gemischter Erfassung sind die Gesamtkosten unbekannt.",
+      "it": "Gli importi sconosciuti non diventano zero. Misure e stime sono separate; con dati incompleti o misti, il costo totale è sconosciuto.",
+      "zh": "未知金额不会按零计算。测量值与估算值分开显示；记录不全或混合时，总成本仍为未知。",
+      "ja": "不明な金額をゼロとはみなしません。測定値と推定値は別表示です。記録が不完全または混在している場合、合計費用は不明です。",
+      "ko": "알 수 없는 금액을 0으로 처리하지 않습니다. 측정값과 추정값은 별도이며, 기록이 불완전하거나 혼합되면 총비용은 알 수 없습니다.",
+      "ar": "لا تُستبدل المبالغ المجهولة بالصفر. تُعرض القياسات والتقديرات منفصلة؛ وتبقى التكلفة الإجمالية مجهولة عند نقص السجلات أو اختلاطها.",
+      "hi": "अज्ञात राशियों को शून्य नहीं माना जाता। माप और अनुमान अलग हैं; अधूरे या मिश्रित लेखे में कुल लागत अज्ञात रहती है।"
+    }
+  },
+  {
+    "source": "Журнал изменений результата",
+    "translations": {
+      "ru": "Журнал изменений результата",
+      "en": "Result change journal",
+      "es": "Registro de cambios del resultado",
+      "pt": "Registro de alterações do resultado",
+      "fr": "Journal des changements du résultat",
+      "de": "Protokoll der Ergebnisänderungen",
+      "it": "Registro delle modifiche del risultato",
+      "zh": "结果变更日志",
+      "ja": "結果の変更履歴",
+      "ko": "결과 변경 로그",
+      "ar": "سجل تغيّر النتائج",
+      "hi": "परिणाम परिवर्तन जर्नल"
+    }
+  },
+  {
+    "source": "Проходов ещё нет. Первый создаст базовый снимок.",
+    "translations": {
+      "ru": "Проходов ещё нет. Первый создаст базовый снимок.",
+      "en": "No passes yet. The first will create a baseline.",
+      "es": "Aún no hay pasadas. La primera creará una referencia.",
+      "pt": "Ainda não há etapas. A primeira criará uma referência.",
+      "fr": "Aucun passage pour le moment. Le premier créera une référence.",
+      "de": "Noch keine Durchläufe. Der erste erstellt einen Ausgangsstand.",
+      "it": "Ancora nessun passaggio. Il primo creerà una base.",
+      "zh": "尚无演练记录，首次将建立基线。",
+      "ja": "まだ実行記録はありません。最初の実行で基準を作成します。",
+      "ko": "아직 실행 기록이 없습니다. 첫 실행이 기준을 만듭니다.",
+      "ar": "لا توجد جولات بعد. ستنشئ الأولى خط أساس.",
+      "hi": "अभी कोई चरण नहीं है। पहला आधार स्थिति बनाएगा।"
+    }
+  },
+  {
+    "source": "Базовый снимок; новизна ещё не оценивалась.",
+    "translations": {
+      "ru": "Базовый снимок; новизна ещё не оценивалась.",
+      "en": "Baseline snapshot; novelty has not been assessed yet.",
+      "es": "Instantánea de referencia; la novedad aún no se ha evaluado.",
+      "pt": "Referência inicial; a novidade ainda não foi avaliada.",
+      "fr": "Instantané de référence ; la nouveauté n’a pas encore été évaluée.",
+      "de": "Ausgangssnapshot; Neuigkeitswert noch nicht bewertet.",
+      "it": "Istantanea di base; la novità non è ancora stata valutata.",
+      "zh": "基线快照，尚未评估新增信息。",
+      "ja": "基準スナップショットです。新規性はまだ評価していません。",
+      "ko": "기준 스냅샷이며, 새로움은 아직 평가하지 않았습니다.",
+      "ar": "لقطة مرجعية؛ لم تُقيّم الإضافة الجديدة بعد.",
+      "hi": "आधार स्नैपशॉट; नएपन का आकलन अभी नहीं हुआ।"
+    }
+  },
+  {
+    "source": "Проходы подряд без новых данных",
+    "translations": {
+      "ru": "Проходы подряд без новых данных",
+      "en": "Consecutive passes without new data",
+      "es": "Pasadas consecutivas sin datos nuevos",
+      "pt": "Etapas consecutivas sem novos dados",
+      "fr": "Passages consécutifs sans nouvelles données",
+      "de": "Aufeinanderfolgende Durchläufe ohne neue Daten",
+      "it": "Passaggi consecutivi senza nuovi dati",
+      "zh": "连续无新数据的轮次",
+      "ja": "新しいデータがない連続実行数",
+      "ko": "새 데이터 없는 연속 실행",
+      "ar": "جولات متتالية بلا بيانات جديدة",
+      "hi": "नए डेटा के बिना लगातार चरण"
+    }
+  },
+  {
+    "source": "Осталось критериев",
+    "translations": {
+      "ru": "Осталось критериев",
+      "en": "Criteria remaining",
+      "es": "Criterios restantes",
+      "pt": "Critérios restantes",
+      "fr": "Critères restants",
+      "de": "Verbleibende Kriterien",
+      "it": "Criteri rimanenti",
+      "zh": "剩余标准",
+      "ja": "残りの基準",
+      "ko": "남은 기준",
+      "ar": "المعايير المتبقية",
+      "hi": "शेष मानदंड"
+    }
+  },
+  {
+    "source": "Оставшаяся неопределённость",
+    "translations": {
+      "ru": "Оставшаяся неопределённость",
+      "en": "Remaining uncertainty",
+      "es": "Incertidumbre restante",
+      "pt": "Incerteza restante",
+      "fr": "Incertitude restante",
+      "de": "Verbleibende Unsicherheit",
+      "it": "Incertezza residua",
+      "zh": "剩余不确定性",
+      "ja": "残る不確実性",
+      "ko": "남은 불확실성",
+      "ar": "عدم اليقين المتبقي",
+      "hi": "शेष अनिश्चितता"
+    }
+  },
+  {
+    "source": "Стенд отказов передачи",
+    "translations": {
+      "ru": "Стенд отказов передачи",
+      "en": "Handoff failure test bench",
+      "es": "Banco de pruebas de fallos de transferencia",
+      "pt": "Bancada de falhas de transferência",
+      "fr": "Banc d’essai des défaillances de transfert",
+      "de": "Teststand für Übergabefehler",
+      "it": "Banco di prova dei guasti di trasferimento",
+      "zh": "任务传递故障试验台",
+      "ja": "引き継ぎ障害のテスト環境",
+      "ko": "전달 실패 테스트 환경",
+      "ar": "منصة اختبار أعطال التسليم",
+      "hi": "कार्य हस्तांतरण विफलता परीक्षण मंच"
+    }
+  },
+  {
+    "source": "Изолированный сценарий проверяет повтор, потерянный ответ, восстановление и синтетическую приёмку. Карточки реестра не исполняются.",
+    "translations": {
+      "ru": "Изолированный сценарий проверяет повтор, потерянный ответ, восстановление и синтетическую приёмку. Карточки реестра не исполняются.",
+      "en": "An isolated scenario checks retries, a lost reply, recovery and synthetic acceptance. Registry tasks are not executed.",
+      "es": "Un escenario aislado comprueba reintentos, pérdida de respuesta, recuperación y aceptación sintética. No ejecuta tareas del registro.",
+      "pt": "Um cenário isolado verifica repetições, resposta perdida, recuperação e aceitação sintética. As tarefas do registro não são executadas.",
+      "fr": "Un scénario isolé vérifie les répétitions, une réponse perdue, la reprise et l’acceptation synthétique. Les tâches du registre ne sont pas exécutées.",
+      "de": "Ein isoliertes Szenario prüft Wiederholungen, verlorene Antworten, Wiederherstellung und synthetische Abnahme. Registeraufgaben werden nicht ausgeführt.",
+      "it": "Uno scenario isolato verifica ripetizioni, risposta persa, ripristino e accettazione sintetica. Le attività del registro non vengono eseguite.",
+      "zh": "隔离场景核查重复请求、回复丢失、恢复及合成验收，不执行任务登记表中的任务。",
+      "ja": "隔離されたシナリオで再試行、応答喪失、復旧、合成データによる受け入れを検証します。台帳のタスクは実行しません。",
+      "ko": "격리된 시나리오가 재시도, 응답 손실, 복구 및 합성 승인을 검증합니다. 레지스트리 작업은 실행하지 않습니다.",
+      "ar": "يفحص سيناريو معزول إعادة المحاولة وفقدان الرد والاستعادة والقبول الاصطناعي. ولا ينفّذ مهام السجل.",
+      "hi": "अलग परिदृश्य पुनः प्रयास, खोया उत्तर, पुनर्प्राप्ति और सिंथेटिक स्वीकृति जाँचता है। रजिस्ट्री की कार्य प्रविष्टियाँ निष्पादित नहीं होतीं।"
+    }
+  },
+  {
+    "source": "Запустить учебный стенд",
+    "translations": {
+      "ru": "Запустить учебный стенд",
+      "en": "Run the demo test bench",
+      "es": "Ejecutar el banco de demostración",
+      "pt": "Executar a bancada de demonstração",
+      "fr": "Lancer le banc de démonstration",
+      "de": "Demo-Teststand starten",
+      "it": "Avviare il banco dimostrativo",
+      "zh": "运行演练试验台",
+      "ja": "デモテストを実行",
+      "ko": "데모 테스트 실행",
+      "ar": "تشغيل منصة الاختبار التجريبية",
+      "hi": "डेमो परीक्षण मंच चलाएँ"
+    }
+  },
+  {
+    "source": "PASS относится только к перечисленным проверкам модели. Реальные агенты, доставка сообщений и публикация не проверены.",
+    "translations": {
+      "ru": "PASS относится только к перечисленным проверкам модели. Реальные агенты, доставка сообщений и публикация не проверены.",
+      "en": "PASS applies only to the listed model checks. Real agents, message delivery and publication have not been verified.",
+      "es": "PASS solo se aplica a las comprobaciones del modelo enumeradas. No se verificaron agentes reales, entrega de mensajes ni publicación.",
+      "pt": "PASS vale apenas para as verificações listadas do modelo. Agentes reais, entrega de mensagens e publicação não foram verificados.",
+      "fr": "PASS concerne uniquement les contrôles du modèle listés. Les agents réels, la livraison des messages et la publication n’ont pas été vérifiés.",
+      "de": "PASS gilt nur für die aufgeführten Modellprüfungen. Reale Agenten, Nachrichtenzustellung und Veröffentlichung wurden nicht geprüft.",
+      "it": "PASS vale solo per i controlli del modello elencati. Agenti reali, consegna dei messaggi e pubblicazione non sono stati verificati.",
+      "zh": "PASS 仅适用于所列模型检查，尚未验证真实代理、消息送达或发布。",
+      "ja": "PASS は列挙したモデルの検証のみに適用されます。実際のエージェント、メッセージ配信、公開は未検証です。",
+      "ko": "PASS는 나열된 모델 검증에만 해당합니다. 실제 에이전트, 메시지 전달 및 게시는 검증되지 않았습니다.",
+      "ar": "ينطبق PASS على اختبارات النموذج المذكورة فقط. لم يتم التحقق من الوكلاء الحقيقيين أو تسليم الرسائل أو النشر.",
+      "hi": "PASS केवल सूचीबद्ध मॉडल जाँचों पर लागू है। वास्तविक एजेंट, संदेश वितरण और प्रकाशन सत्यापित नहीं हैं।"
+    }
+  },
+  {
+    "source": "Сохранённого отчёта этого стенда ещё нет.",
+    "translations": {
+      "ru": "Сохранённого отчёта этого стенда ещё нет.",
+      "en": "No saved report for this test bench yet.",
+      "es": "Aún no hay un informe guardado de este banco.",
+      "pt": "Ainda não há relatório salvo desta bancada.",
+      "fr": "Aucun rapport enregistré pour ce banc pour le moment.",
+      "de": "Für diesen Teststand liegt noch kein gespeicherter Bericht vor.",
+      "it": "Non c’è ancora un rapporto salvato per questo banco.",
+      "zh": "尚无此试验台的已保存报告。",
+      "ja": "このテスト環境の保存済みレポートはまだありません。",
+      "ko": "이 테스트 환경의 저장된 보고서가 아직 없습니다.",
+      "ar": "لا يوجد تقرير محفوظ لهذه المنصة بعد.",
+      "hi": "इस परीक्षण मंच की सहेजी हुई रिपोर्ट अभी नहीं है।"
+    }
+  },
+  {
+    "source": "Учебный проход сохранён и перечитан.",
+    "translations": {
+      "ru": "Учебный проход сохранён и перечитан.",
+      "en": "Demo pass saved and read back.",
+      "es": "Pasada de demostración guardada y releída.",
+      "pt": "Etapa de demonstração salva e relida.",
+      "fr": "Passage de démonstration enregistré et relu.",
+      "de": "Demo-Durchlauf gespeichert und erneut gelesen.",
+      "it": "Passaggio dimostrativo salvato e riletto.",
+      "zh": "演练记录已保存并回读。",
+      "ja": "デモ実行を保存し、再読み取りしました。",
+      "ko": "데모 실행을 저장하고 다시 읽었습니다.",
+      "ar": "حُفظت الجولة التجريبية وأُعيدت قراءتها.",
+      "hi": "डेमो चरण सहेजा गया और दोबारा पढ़ा गया।"
+    }
+  },
+  {
+    "source": "Отчёт учебного стенда сохранён и перечитан.",
+    "translations": {
+      "ru": "Отчёт учебного стенда сохранён и перечитан.",
+      "en": "Demo test report saved and read back.",
+      "es": "Informe del banco de demostración guardado y releído.",
+      "pt": "Relatório da bancada de demonstração salvo e relido.",
+      "fr": "Rapport du banc de démonstration enregistré et relu.",
+      "de": "Demo-Testbericht gespeichert und erneut gelesen.",
+      "it": "Rapporto del banco dimostrativo salvato e riletto.",
+      "zh": "演练测试报告已保存并回读。",
+      "ja": "デモテストのレポートを保存し、再読み取りしました。",
+      "ko": "데모 테스트 보고서를 저장하고 다시 읽었습니다.",
+      "ar": "حُفظ تقرير منصة الاختبار التجريبية وأُعيدت قراءته.",
+      "hi": "डेमो परीक्षण रिपोर्ट सहेजी गई और दोबारा पढ़ी गई।"
+    }
+  },
+  {
+    "source": "Запись не принята. Проверьте сумму, основание, ревизию и данные отдельной проверки.",
+    "translations": {
+      "ru": "Запись не принята. Проверьте сумму, основание, ревизию и данные отдельной проверки.",
+      "en": "Entry rejected. Check the amount, basis, revision and separate-check details.",
+      "es": "Entrada rechazada. Revise el importe, el fundamento, la revisión y los datos de la comprobación separada.",
+      "pt": "Registro rejeitado. Confira valor, base, revisão e dados da verificação separada.",
+      "fr": "Entrée refusée. Vérifiez le montant, le fondement, la révision et les détails du contrôle distinct.",
+      "de": "Eintrag abgelehnt. Betrag, Grundlage, Revision und Angaben zur gesonderten Prüfung kontrollieren.",
+      "it": "Voce rifiutata. Verificare importo, fondamento, revisione e dati della verifica separata.",
+      "zh": "记录未被接受，请核查金额、依据、修订版和单独核查的资料。",
+      "ja": "記録は受け入れられませんでした。金額、根拠、リビジョン、別の検証の情報を確認してください。",
+      "ko": "기록이 거부되었습니다. 금액, 근거, 리비전 및 별도 검증 정보를 확인하세요.",
+      "ar": "رُفض الإدخال. راجع المبلغ والأساس والنسخة وتفاصيل التحقق المنفصل.",
+      "hi": "प्रविष्टि अस्वीकृत है। राशि, आधार, संशोधन और अलग जाँच का विवरण जाँचें।"
+    }
+  },
+  {
+    "source": "Сначала сохраните базовый проход без отдельной проверки.",
+    "translations": {
+      "ru": "Сначала сохраните базовый проход без отдельной проверки.",
+      "en": "First save a baseline pass without a separate check.",
+      "es": "Primero guarde una pasada de referencia sin comprobación separada.",
+      "pt": "Primeiro salve uma etapa de referência sem verificação separada.",
+      "fr": "Enregistrez d’abord un passage de référence sans contrôle distinct.",
+      "de": "Zuerst einen Basisdurchlauf ohne gesonderte Prüfung speichern.",
+      "it": "Salvare prima un passaggio di base senza verifica separata.",
+      "zh": "请先保存不带单独核查的基线轮次。",
+      "ja": "まず別の検証を含まない基準実行を保存してください。",
+      "ko": "먼저 별도 검증 없이 기준 실행을 저장하세요.",
+      "ar": "احفظ أولاً جولة مرجعية دون تحقق منفصل.",
+      "hi": "पहले अलग जाँच के बिना आधार चरण सहेजें।"
+    }
+  },
+  {
+    "source": "Локальная ревизия изменилась или не подтверждена. Обновите представление перед записью.",
+    "translations": {
+      "ru": "Локальная ревизия изменилась или не подтверждена. Обновите представление перед записью.",
+      "en": "The local revision changed or is unconfirmed. Refresh the view before recording.",
+      "es": "La revisión local cambió o no está confirmada. Actualice la vista antes de registrar.",
+      "pt": "A revisão local mudou ou não foi confirmada. Atualize a visualização antes de registrar.",
+      "fr": "La révision locale a changé ou n’est pas confirmée. Actualisez la vue avant l’enregistrement.",
+      "de": "Die lokale Revision hat sich geändert oder ist unbestätigt. Ansicht vor dem Erfassen aktualisieren.",
+      "it": "La revisione locale è cambiata o non è confermata. Aggiornare la vista prima di registrare.",
+      "zh": "本地修订版已变更或未确认，请先刷新视图再记录。",
+      "ja": "ローカルリビジョンが変更されたか未確認です。記録前に表示を更新してください。",
+      "ko": "로컬 리비전이 변경되었거나 미확인입니다. 기록 전에 보기를 새로 고치세요.",
+      "ar": "تغيّرت النسخة المحلية أو لم تُؤكد. حدّث العرض قبل التسجيل.",
+      "hi": "स्थानीय संशोधन बदला है या अपुष्ट है। दर्ज करने से पहले दृश्य ताज़ा करें।"
+    }
+  },
+  {
+    "source": "Отчёт стенда не удалось подтвердить или сохранить.",
+    "translations": {
+      "ru": "Отчёт стенда не удалось подтвердить или сохранить.",
+      "en": "The test report could not be confirmed or saved.",
+      "es": "No se pudo confirmar o guardar el informe del banco.",
+      "pt": "Não foi possível confirmar ou salvar o relatório da bancada.",
+      "fr": "Impossible de confirmer ou d’enregistrer le rapport du banc.",
+      "de": "Der Testbericht konnte nicht bestätigt oder gespeichert werden.",
+      "it": "Impossibile confermare o salvare il rapporto del banco.",
+      "zh": "无法确认或保存测试报告。",
+      "ja": "テストレポートを確認または保存できませんでした。",
+      "ko": "테스트 보고서를 확인하거나 저장하지 못했습니다.",
+      "ar": "تعذّر تأكيد تقرير الاختبار أو حفظه.",
+      "hi": "परीक्षण रिपोर्ट की पुष्टि या उसे सहेजना संभव नहीं हुआ।"
+    }
+  },
+  {
+    "source": "Журнал результата не прошёл проверку. Изменения не внесены.",
+    "translations": {
+      "ru": "Журнал результата не прошёл проверку. Изменения не внесены.",
+      "en": "The result journal failed validation. No changes were made.",
+      "es": "El registro de resultados no pasó la validación. No se hicieron cambios.",
+      "pt": "O registro de resultados falhou na validação. Nenhuma alteração foi feita.",
+      "fr": "Le journal des résultats n’a pas passé la validation. Aucun changement effectué.",
+      "de": "Das Ergebnisprotokoll hat die Prüfung nicht bestanden. Es wurden keine Änderungen vorgenommen.",
+      "it": "Il registro dei risultati non ha superato la verifica. Nessuna modifica effettuata.",
+      "zh": "结果日志未通过验证，未作更改。",
+      "ja": "結果ログの検証に失敗しました。変更は行われていません。",
+      "ko": "결과 로그 검증에 실패했습니다. 변경되지 않았습니다.",
+      "ar": "لم يجتز سجل النتائج التحقق. لم تُجرَ أي تغييرات.",
+      "hi": "परिणाम जर्नल सत्यापन में विफल रहा। कोई बदलाव नहीं किया गया।"
+    }
+  },
+  {
+    "source": "Для записи прохода нужна учебная задача.",
+    "translations": {
+      "ru": "Для записи прохода нужна учебная задача.",
+      "en": "A demo task is required to record a pass.",
+      "es": "Se necesita una tarea de demostración para registrar una pasada.",
+      "pt": "É necessária uma tarefa de demonstração para registrar uma etapa.",
+      "fr": "Une tâche de démonstration est nécessaire pour consigner un passage.",
+      "de": "Zum Erfassen eines Durchlaufs wird eine Demo-Aufgabe benötigt.",
+      "it": "Serve un’attività dimostrativa per registrare un passaggio.",
+      "zh": "记录轮次需要一项演练任务。",
+      "ja": "実行を記録するにはデモタスクが必要です。",
+      "ko": "실행을 기록하려면 데모 작업이 필요합니다.",
+      "ar": "تلزم مهمة تجريبية لتسجيل جولة.",
+      "hi": "चरण दर्ज करने के लिए डेमो कार्य चाहिए।"
+    }
+  },
+  {
+    "source": "Смотреть полный обзор",
+    "translations": {
+      "ru": "Смотреть полный обзор",
+      "en": "View the full overview",
+      "es": "Ver el resumen completo",
+      "pt": "Ver a visão completa",
+      "fr": "Voir la vue complète",
+      "de": "Vollständige Übersicht ansehen",
+      "it": "Mostra la panoramica completa",
+      "zh": "查看完整概览",
+      "ja": "概要をすべて表示",
+      "ko": "전체 개요 보기",
+      "ar": "عرض النظرة العامة كاملة",
+      "hi": "पूरा अवलोकन देखें"
+    }
+  },
+  {
+    "source": "Проходы с неизвестной стоимостью",
+    "translations": {
+      "ru": "Проходы с неизвестной стоимостью",
+      "en": "Passes with unknown cost",
+      "es": "Pasadas con coste desconocido",
+      "pt": "Etapas com custo desconhecido",
+      "fr": "Passages au coût inconnu",
+      "de": "Durchläufe mit unbekannten Kosten",
+      "it": "Passaggi con costo sconosciuto",
+      "zh": "成本未知的轮次",
+      "ja": "費用不明の実行",
+      "ko": "비용 미확인 실행",
+      "ar": "جولات بتكلفة غير معروفة",
+      "hi": "अज्ञात लागत वाले चरण"
+    }
+  },
+  {
+    "source": "USD · учебные значения",
+    "translations": {
+      "ru": "USD · учебные значения",
+      "en": "USD · demo values",
+      "es": "USD · valores de demostración",
+      "pt": "USD · valores de demonstração",
+      "fr": "USD · valeurs de démonstration",
+      "de": "USD · Demo-Werte",
+      "it": "USD · valori dimostrativi",
+      "zh": "USD · 演练数值",
+      "ja": "USD · デモ値",
+      "ko": "USD · 데모 값",
+      "ar": "USD · قيم تجريبية",
+      "hi": "USD · डेमो मान"
+    }
+  },
+  {
+    "source": "Запись завершилась, но контрольное чтение недоступно. Перезагрузите страницу для проверки; повтор не выполнялся.",
+    "translations": {
+      "ru": "Запись завершилась, но контрольное чтение недоступно. Перезагрузите страницу для проверки; повтор не выполнялся.",
+      "en": "The write completed, but verification readback is unavailable. Reload to check; no retry was made.",
+      "es": "La escritura terminó, pero no se pudo releer para verificar. Recargue para comprobar; no se reintentó.",
+      "pt": "A gravação terminou, mas a releitura de verificação está indisponível. Recarregue para conferir; não houve repetição.",
+      "fr": "L’écriture est terminée, mais la relecture de contrôle est indisponible. Rechargez pour vérifier ; aucune nouvelle tentative effectuée.",
+      "de": "Der Schreibvorgang ist abgeschlossen, aber das Kontrolllesen ist nicht verfügbar. Zum Prüfen neu laden; kein erneuter Versuch wurde ausgeführt.",
+      "it": "Scrittura completata, ma rilettura di verifica non disponibile. Ricaricare per controllare; nessun tentativo ripetuto.",
+      "zh": "写入已完成，但无法回读验证。请重新加载核查；未执行重试。",
+      "ja": "書き込みは完了しましたが、確認の再読み取りができません。再読み込みして確認してください。再試行は行っていません。",
+      "ko": "쓰기는 완료되었으나 검증용 다시 읽기를 할 수 없습니다. 새로고침하여 확인하세요. 재시도하지 않았습니다.",
+      "ar": "اكتملت الكتابة، لكن إعادة القراءة للتحقق غير متاحة. أعد تحميل الصفحة للتحقق؛ لم تُجرَ إعادة محاولة.",
+      "hi": "लेखन पूरा हुआ, लेकिन सत्यापन के लिए दोबारा पढ़ना उपलब्ध नहीं है। जाँच हेतु पृष्ठ पुनः लोड करें; पुनः प्रयास नहीं किया गया।"
+    }
+  },
+  {
+    "source": "Исходные данные требуют восстановления.",
+    "translations": {
+      "ru": "Исходные данные требуют восстановления.",
+      "en": "The original data needs recovery.",
+      "es": "Los datos originales requieren recuperación.",
+      "pt": "Os dados originais precisam de recuperação.",
+      "fr": "Les données d’origine nécessitent une récupération.",
+      "de": "Die ursprünglichen Daten müssen wiederhergestellt werden.",
+      "it": "I dati originali richiedono un recupero.",
+      "zh": "原始数据需要恢复。",
+      "ja": "元のデータの復旧が必要です。",
+      "ko": "원본 데이터를 복구해야 합니다.",
+      "ar": "تحتاج البيانات الأصلية إلى استعادة.",
+      "hi": "मूल डेटा की पुनर्प्राप्ति आवश्यक है।"
+    }
+  },
+  {
+    "source": "Показана прежняя локальная копия; её актуальность относительно IndexedDB не подтверждена.",
+    "translations": {
+      "ru": "Показана прежняя локальная копия; её актуальность относительно IndexedDB не подтверждена.",
+      "en": "An older local copy is shown; its freshness relative to IndexedDB is unconfirmed.",
+      "es": "Se muestra una copia local anterior; no se confirmó su vigencia respecto a IndexedDB.",
+      "pt": "Uma cópia local anterior é exibida; sua atualidade em relação ao IndexedDB não foi confirmada.",
+      "fr": "Une ancienne copie locale est affichée ; son actualité par rapport à IndexedDB n’est pas confirmée.",
+      "de": "Eine ältere lokale Kopie wird angezeigt; ihre Aktualität gegenüber IndexedDB ist unbestätigt.",
+      "it": "È mostrata una copia locale precedente; il suo aggiornamento rispetto a IndexedDB non è confermato.",
+      "zh": "当前显示旧的本地副本，尚未确认其相对 IndexedDB 是否为最新状态。",
+      "ja": "以前のローカルコピーを表示しています。IndexedDB と比較した最新性は未確認です。",
+      "ko": "이전 로컬 복사본이 표시됩니다. IndexedDB와 비교하여 최신인지는 미확인입니다.",
+      "ar": "تُعرض نسخة محلية سابقة؛ ولم تُؤكد حداثتها مقارنةً بـ IndexedDB.",
+      "hi": "पुरानी स्थानीय प्रति दिखाई जा रही है; IndexedDB की तुलना में उसकी नवीनता अपुष्ट है।"
+    }
+  },
+  {
+    "source": "Данные записаны одной транзакцией и повторно прочитаны из IndexedDB. Между устройствами не синхронизируются.",
+    "translations": {
+      "ru": "Данные записаны одной транзакцией и повторно прочитаны из IndexedDB. Между устройствами не синхронизируются.",
+      "en": "Data was saved in one transaction and read back from IndexedDB. It does not sync across devices.",
+      "es": "Los datos se guardaron en una transacción y se releyeron desde IndexedDB. No se sincronizan entre dispositivos.",
+      "pt": "Os dados foram salvos em uma transação e relidos do IndexedDB. Não há sincronização entre dispositivos.",
+      "fr": "Les données ont été enregistrées en une transaction puis relues depuis IndexedDB. Aucune synchronisation entre appareils.",
+      "de": "Die Daten wurden in einer Transaktion gespeichert und aus IndexedDB zurückgelesen. Keine Synchronisierung zwischen Geräten.",
+      "it": "I dati sono stati salvati in un’unica transazione e riletti da IndexedDB. Non si sincronizzano tra dispositivi.",
+      "zh": "数据已在单个事务中保存并从 IndexedDB 回读，不在设备间同步。",
+      "ja": "データを1つのトランザクションで保存し、IndexedDB から再読み取りしました。デバイス間では同期されません。",
+      "ko": "데이터가 단일 트랜잭션으로 저장되고 IndexedDB에서 다시 읽혔습니다. 기기 간 동기화되지 않습니다.",
+      "ar": "حُفظت البيانات بمعاملة واحدة وأُعيدت قراءتها من IndexedDB. ولا تتزامن بين الأجهزة.",
+      "hi": "डेटा एक लेन-देन में सहेजा गया और IndexedDB से दोबारा पढ़ा गया। यह उपकरणों के बीच सिंक नहीं होता।"
+    }
+  },
+  {
+    "source": "Предыдущее сохранение ещё не завершено.",
+    "translations": {
+      "ru": "Предыдущее сохранение ещё не завершено.",
+      "en": "The previous save has not finished yet.",
+      "es": "El guardado anterior aún no ha terminado.",
+      "pt": "O salvamento anterior ainda não terminou.",
+      "fr": "L’enregistrement précédent n’est pas encore terminé.",
+      "de": "Der vorherige Speichervorgang ist noch nicht abgeschlossen.",
+      "it": "Il salvataggio precedente non è ancora terminato.",
+      "zh": "上一次保存尚未完成。",
+      "ja": "前回の保存はまだ完了していません。",
+      "ko": "이전 저장이 아직 완료되지 않았습니다.",
+      "ar": "لم يكتمل الحفظ السابق بعد.",
+      "hi": "पिछला सहेजना अभी पूरा नहीं हुआ है।"
+    }
+  },
+  {
+    "source": "Исход предыдущей записи неизвестен. Перезагрузите страницу для контрольного чтения; повтор не выполнялся.",
+    "translations": {
+      "ru": "Исход предыдущей записи неизвестен. Перезагрузите страницу для контрольного чтения; повтор не выполнялся.",
+      "en": "The previous write's outcome is unknown. Reload for verification readback; no retry was made.",
+      "es": "Se desconoce el resultado de la escritura anterior. Recargue para releer y verificar; no se reintentó.",
+      "pt": "O resultado da gravação anterior é desconhecido. Recarregue para releitura de verificação; não houve repetição.",
+      "fr": "L’issue de l’écriture précédente est inconnue. Rechargez pour une relecture de contrôle ; aucune nouvelle tentative effectuée.",
+      "de": "Das Ergebnis des vorherigen Schreibens ist unbekannt. Für das Kontrolllesen neu laden; kein erneuter Versuch wurde ausgeführt.",
+      "it": "L’esito della scrittura precedente è sconosciuto. Ricaricare per la rilettura di verifica; nessun tentativo ripetuto.",
+      "zh": "上一次写入的结果未知。请重新加载以回读验证；未执行重试。",
+      "ja": "前回の書き込み結果は不明です。確認のため再読み込みしてください。再試行は行っていません。",
+      "ko": "이전 쓰기 결과를 알 수 없습니다. 검증용 다시 읽기를 위해 새로고침하세요. 재시도하지 않았습니다.",
+      "ar": "نتيجة الكتابة السابقة غير معروفة. أعد التحميل لإعادة القراءة والتحقق؛ لم تُجرَ إعادة محاولة.",
+      "hi": "पिछले लेखन का परिणाम अज्ञात है। सत्यापन के लिए दोबारा पढ़ने हेतु पुनः लोड करें; पुनः प्रयास नहीं किया गया।"
+    }
+  },
+  {
+    "source": "Транзакционное хранилище недоступно. Данные можно экспортировать.",
+    "translations": {
+      "ru": "Транзакционное хранилище недоступно. Данные можно экспортировать.",
+      "en": "Transactional storage is unavailable. Data can be exported.",
+      "es": "El almacenamiento transaccional no está disponible. Se pueden exportar los datos.",
+      "pt": "O armazenamento transacional está indisponível. Os dados podem ser exportados.",
+      "fr": "Le stockage transactionnel est indisponible. Les données peuvent être exportées.",
+      "de": "Der transaktionale Speicher ist nicht verfügbar. Die Daten können exportiert werden.",
+      "it": "L’archivio transazionale non è disponibile. È possibile esportare i dati.",
+      "zh": "事务存储不可用，数据仍可导出。",
+      "ja": "トランザクションストレージは利用できません。データはエクスポートできます。",
+      "ko": "트랜잭션 저장소를 사용할 수 없습니다. 데이터는 내보낼 수 있습니다.",
+      "ar": "التخزين القائم على المعاملات غير متاح. يمكن تصدير البيانات.",
+      "hi": "लेन-देन आधारित संग्रहण उपलब्ध नहीं है। डेटा निर्यात किया जा सकता है।"
+    }
+  },
+  {
+    "source": "Результат требует проверки:",
+    "translations": {
+      "ru": "Результат требует проверки:",
+      "en": "The result needs verification:",
+      "es": "El resultado requiere verificación:",
+      "pt": "O resultado requer verificação:",
+      "fr": "Le résultat nécessite une vérification :",
+      "de": "Das Ergebnis muss geprüft werden:",
+      "it": "Il risultato richiede una verifica:",
+      "zh": "结果需要核查：",
+      "ja": "結果の検証が必要です：",
+      "ko": "결과를 검증해야 합니다:",
+      "ar": "تحتاج النتيجة إلى تحقق:",
+      "hi": "परिणाम का सत्यापन आवश्यक है:"
+    }
+  },
+  {
+    "source": "Хранение не подтверждено.",
+    "translations": {
+      "ru": "Хранение не подтверждено.",
+      "en": "Storage is unconfirmed.",
+      "es": "El almacenamiento no está confirmado.",
+      "pt": "O armazenamento não foi confirmado.",
+      "fr": "Le stockage n’est pas confirmé.",
+      "de": "Die Speicherung ist nicht bestätigt.",
+      "it": "L’archiviazione non è confermata.",
+      "zh": "存储状态未确认。",
+      "ja": "保存は未確認です。",
+      "ko": "저장이 확인되지 않았습니다.",
+      "ar": "التخزين غير مؤكد.",
+      "hi": "संग्रहण की पुष्टि नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Текущее синтетическое подтверждение",
+    "translations": {
+      "ru": "Текущее синтетическое подтверждение",
+      "en": "Current synthetic confirmation",
+      "es": "Confirmación sintética actual",
+      "pt": "Confirmação sintética atual",
+      "fr": "Confirmation synthétique actuelle",
+      "de": "Aktuelle synthetische Bestätigung",
+      "it": "Conferma sintetica attuale",
+      "zh": "当前的合成确认",
+      "ja": "現在の合成確認",
+      "ko": "현재 합성 확인",
+      "ar": "تأكيد اصطناعي حالي",
+      "hi": "वर्तमान सिंथेटिक पुष्टि"
+    }
+  },
+  {
+    "source": "Историческое подтверждение; свежесть не подтверждена",
+    "translations": {
+      "ru": "Историческое подтверждение; свежесть не подтверждена",
+      "en": "Historical confirmation; freshness unconfirmed",
+      "es": "Confirmación histórica; vigencia sin confirmar",
+      "pt": "Confirmação histórica; atualidade não confirmada",
+      "fr": "Confirmation historique ; actualité non confirmée",
+      "de": "Historische Bestätigung; Aktualität unbestätigt",
+      "it": "Conferma storica; aggiornamento non confermato",
+      "zh": "历史确认，当前有效性未确认",
+      "ja": "過去の確認。最新性は未確認",
+      "ko": "과거 확인이며 최신성은 미확인",
+      "ar": "تأكيد سابق؛ الحداثة غير مؤكدة",
+      "hi": "ऐतिहासिक पुष्टि; नवीनता अपुष्ट"
+    }
+  },
+  {
+    "source": "Незавершённая операция прежней ревизии; требуется отдельный разбор.",
+    "translations": {
+      "ru": "Незавершённая операция прежней ревизии; требуется отдельный разбор.",
+      "en": "Unfinished operation from an earlier revision; separate review required.",
+      "es": "Operación sin terminar de una revisión anterior; requiere revisión aparte.",
+      "pt": "Operação inacabada de uma revisão anterior; exige análise separada.",
+      "fr": "Opération inachevée d’une révision antérieure ; examen distinct nécessaire.",
+      "de": "Unabgeschlossene Operation einer früheren Revision; gesonderte Prüfung nötig.",
+      "it": "Operazione incompleta di una revisione precedente; serve un esame separato.",
+      "zh": "旧修订版的操作尚未完成，需要单独审查。",
+      "ja": "以前のリビジョンの未完了操作です。別途確認が必要です。",
+      "ko": "이전 리비전의 미완료 작업이며 별도 검토가 필요합니다.",
+      "ar": "عملية غير مكتملة من نسخة سابقة؛ تحتاج إلى مراجعة منفصلة.",
+      "hi": "पुराने संशोधन का अधूरा संचालन; अलग समीक्षा आवश्यक है।"
+    }
+  },
+  {
+    "source": "Приёмка ещё не подтверждена.",
+    "translations": {
+      "ru": "Приёмка ещё не подтверждена.",
+      "en": "Acceptance is not confirmed yet.",
+      "es": "La aceptación aún no está confirmada.",
+      "pt": "A aceitação ainda não foi confirmada.",
+      "fr": "L’acceptation n’est pas encore confirmée.",
+      "de": "Die Abnahme ist noch nicht bestätigt.",
+      "it": "L’accettazione non è ancora confermata.",
+      "zh": "尚未确认验收。",
+      "ja": "受け入れはまだ確認されていません。",
+      "ko": "승인이 아직 확인되지 않았습니다.",
+      "ar": "لم يُؤكد القبول بعد.",
+      "hi": "स्वीकृति की पुष्टि अभी नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Сначала завершите или сверьте исход незавершённой передачи. Новая ревизия пока не сохранена.",
+    "translations": {
+      "ru": "Сначала завершите или сверьте исход незавершённой передачи. Новая ревизия пока не сохранена.",
+      "en": "First complete or reconcile the unfinished handoff. The new revision has not been saved.",
+      "es": "Primero termine o concilie la transferencia pendiente. La nueva revisión no se ha guardado.",
+      "pt": "Primeiro conclua ou confira o resultado da transferência pendente. A nova revisão não foi salva.",
+      "fr": "Terminez ou rapprochez d’abord le transfert inachevé. La nouvelle révision n’a pas été enregistrée.",
+      "de": "Zuerst die offene Übergabe abschließen oder ihren Ausgang abgleichen. Die neue Revision wurde nicht gespeichert.",
+      "it": "Prima completare o verificare l’esito del trasferimento incompleto. La nuova revisione non è stata salvata.",
+      "zh": "请先完成未结束的传递或核对其结果。新修订版尚未保存。",
+      "ja": "未完了の引き継ぎを完了するか、結果を照合してください。新しいリビジョンは保存されていません。",
+      "ko": "먼저 미완료 전달을 완료하거나 결과를 대조하세요. 새 리비전은 저장되지 않았습니다.",
+      "ar": "أكمل التسليم غير المنتهي أو طابق نتيجته أولاً. لم تُحفظ النسخة الجديدة.",
+      "hi": "पहले अधूरे हस्तांतरण को पूरा करें या उसका परिणाम मिलाएँ। नया संशोधन सहेजा नहीं गया है।"
+    }
+  },
+  {
+    "source": "Исход предыдущей передачи неизвестен. Сначала выполните сверку; повтор не запущен.",
+    "translations": {
+      "ru": "Исход предыдущей передачи неизвестен. Сначала выполните сверку; повтор не запущен.",
+      "en": "The previous handoff's outcome is unknown. Reconcile it first; no retry was started.",
+      "es": "Se desconoce el resultado de la transferencia anterior. Concílielo primero; no se inició un reintento.",
+      "pt": "O resultado da transferência anterior é desconhecido. Confira-o primeiro; nenhuma repetição foi iniciada.",
+      "fr": "L’issue du transfert précédent est inconnue. Rapprochez-la d’abord ; aucune nouvelle tentative lancée.",
+      "de": "Der Ausgang der vorherigen Übergabe ist unbekannt. Zuerst abgleichen; kein erneuter Versuch wurde gestartet.",
+      "it": "L’esito del trasferimento precedente è sconosciuto. Verificarlo prima; nessun nuovo tentativo è stato avviato.",
+      "zh": "上一次传递的结果未知。请先核对；未启动重试。",
+      "ja": "前回の引き継ぎ結果は不明です。先に照合してください。再試行は開始していません。",
+      "ko": "이전 전달 결과를 알 수 없습니다. 먼저 대조하세요. 재시도는 시작되지 않았습니다.",
+      "ar": "نتيجة التسليم السابق غير معروفة. طابقها أولاً؛ لم تبدأ إعادة محاولة.",
+      "hi": "पिछले हस्तांतरण का परिणाम अज्ञात है। पहले उसका मिलान करें; पुनः प्रयास शुरू नहीं हुआ।"
+    }
+  },
+  {
+    "source": "Подготовлена синтетическая операция передачи; исполнения ещё нет.",
+    "translations": {
+      "ru": "Подготовлена синтетическая операция передачи; исполнения ещё нет.",
+      "en": "A synthetic handoff operation is prepared; execution has not occurred.",
+      "es": "La operación de transferencia sintética está preparada; aún no se ha ejecutado.",
+      "pt": "Uma operação de transferência sintética foi preparada; ainda não foi executada.",
+      "fr": "Une opération de transfert synthétique est préparée ; elle n’a pas été exécutée.",
+      "de": "Eine synthetische Übergabe ist vorbereitet; Ausführung ist noch nicht erfolgt.",
+      "it": "È preparata un’operazione di trasferimento sintetica; non è stata eseguita.",
+      "zh": "合成传递操作已准备，尚未执行。",
+      "ja": "合成引き継ぎ操作を準備しました。まだ実行していません。",
+      "ko": "합성 전달 작업이 준비되었으며 아직 실행되지 않았습니다.",
+      "ar": "أُعدّت عملية تسليم اصطناعية؛ ولم يحدث التنفيذ بعد.",
+      "hi": "सिंथेटिक हस्तांतरण संचालन तैयार है; निष्पादन अभी नहीं हुआ।"
+    }
+  },
+  {
+    "source": "Смоделирована потеря ответа после сохранения приёмки; требуется отдельная сверка.",
+    "translations": {
+      "ru": "Смоделирована потеря ответа после сохранения приёмки; требуется отдельная сверка.",
+      "en": "A reply loss was simulated after acceptance was saved; separate reconciliation is required.",
+      "es": "Se simuló la pérdida de respuesta tras guardar la aceptación; se requiere conciliación aparte.",
+      "pt": "Foi simulada a perda da resposta após salvar a aceitação; é necessária uma conferência separada.",
+      "fr": "Une perte de réponse a été simulée après l’enregistrement de l’acceptation ; un rapprochement distinct est nécessaire.",
+      "de": "Nach gespeicherter Abnahme wurde ein Antwortverlust simuliert; ein gesonderter Abgleich ist nötig.",
+      "it": "È stata simulata la perdita della risposta dopo aver salvato l’accettazione; serve una verifica separata.",
+      "zh": "已模拟保存验收后丢失回复，需要单独核对。",
+      "ja": "受け入れ保存後の応答喪失を模擬しました。別途照合が必要です。",
+      "ko": "승인 저장 후 응답 손실을 시뮬레이션했습니다. 별도 대조가 필요합니다.",
+      "ar": "حُوكي فقدان الرد بعد حفظ القبول؛ ويلزم تطابق منفصل للنتيجة.",
+      "hi": "स्वीकृति सहेजने के बाद उत्तर खोने का अनुकरण हुआ; अलग मिलान आवश्यक है।"
+    }
+  },
+  {
+    "source": "Потеря ответа смоделирована. Повтор остановлен до сверки.",
+    "translations": {
+      "ru": "Потеря ответа смоделирована. Повтор остановлен до сверки.",
+      "en": "Reply loss simulated. Retries are stopped until reconciliation.",
+      "es": "Pérdida de respuesta simulada. Los reintentos se detienen hasta conciliar.",
+      "pt": "Perda da resposta simulada. Repetições ficam interrompidas até a conferência.",
+      "fr": "Perte de réponse simulée. Les nouvelles tentatives sont arrêtées jusqu’au rapprochement.",
+      "de": "Antwortverlust simuliert. Wiederholungen sind bis zum Abgleich gestoppt.",
+      "it": "Perdita della risposta simulata. I tentativi restano fermi fino alla verifica.",
+      "zh": "已模拟回复丢失，核对前暂停重试。",
+      "ja": "応答喪失を模擬しました。照合まで再試行を停止します。",
+      "ko": "응답 손실을 시뮬레이션했습니다. 대조할 때까지 재시도가 중단됩니다.",
+      "ar": "حُوكي فقدان الرد. أُوقفت إعادة المحاولة حتى مطابقة النتيجة.",
+      "hi": "उत्तर खोने का अनुकरण हुआ। मिलान होने तक पुनः प्रयास रोक दिए गए हैं।"
+    }
+  },
+  {
+    "source": "Синтетическая приёмка прочитана и связана с операцией.",
+    "translations": {
+      "ru": "Синтетическая приёмка прочитана и связана с операцией.",
+      "en": "Synthetic acceptance was read and linked to the operation.",
+      "es": "Se leyó la aceptación sintética y se vinculó a la operación.",
+      "pt": "A aceitação sintética foi lida e vinculada à operação.",
+      "fr": "L’acceptation synthétique a été lue et reliée à l’opération.",
+      "de": "Die synthetische Abnahme wurde gelesen und mit der Operation verknüpft.",
+      "it": "L’accettazione sintetica è stata letta e collegata all’operazione.",
+      "zh": "已读取合成验收并关联到操作。",
+      "ja": "合成受け入れを読み取り、操作に関連付けました。",
+      "ko": "합성 승인을 읽고 작업에 연결했습니다.",
+      "ar": "قُرئ القبول الاصطناعي ورُبط بالعملية.",
+      "hi": "सिंथेटिक स्वीकृति पढ़ी गई और संचालन से जोड़ी गई।"
+    }
+  },
+  {
+    "source": "Эта операция уже подтверждена. Для сценария потери ответа используйте новую передачу.",
+    "translations": {
+      "ru": "Эта операция уже подтверждена. Для сценария потери ответа используйте новую передачу.",
+      "en": "This operation is already confirmed. Use a new handoff for a lost-reply scenario.",
+      "es": "Esta operación ya está confirmada. Use una nueva transferencia para simular una respuesta perdida.",
+      "pt": "Esta operação já está confirmada. Use uma nova transferência para simular perda de resposta.",
+      "fr": "Cette opération est déjà confirmée. Utilisez un nouveau transfert pour simuler une réponse perdue.",
+      "de": "Diese Operation ist bereits bestätigt. Für einen Antwortverlust eine neue Übergabe verwenden.",
+      "it": "Questa operazione è già confermata. Usare un nuovo trasferimento per simulare una risposta persa.",
+      "zh": "此操作已确认。请使用新传递模拟回复丢失。",
+      "ja": "この操作はすでに確認済みです。応答喪失のシナリオには新しい引き継ぎを使用してください。",
+      "ko": "이 작업은 이미 확인되었습니다. 응답 손실 시나리오에는 새 전달을 사용하세요.",
+      "ar": "هذه العملية مؤكدة بالفعل. استخدم تسليماً جديداً لمحاكاة فقدان الرد.",
+      "hi": "यह संचालन पहले ही पुष्ट है। खोए उत्तर के परिदृश्य हेतु नया हस्तांतरण लें।"
+    }
+  },
+  {
+    "source": "Непроверенной операции этой задачи нет.",
+    "translations": {
+      "ru": "Непроверенной операции этой задачи нет.",
+      "en": "This task has no unverified operation.",
+      "es": "Esta tarea no tiene operaciones sin verificar.",
+      "pt": "Esta tarefa não tem operações não verificadas.",
+      "fr": "Cette tâche n’a aucune opération non vérifiée.",
+      "de": "Diese Aufgabe hat keine ungeprüfte Operation.",
+      "it": "Questa attività non ha operazioni non verificate.",
+      "zh": "此任务没有未核查的操作。",
+      "ja": "このタスクに未確認の操作はありません。",
+      "ko": "이 작업에는 미확인 작업 처리가 없습니다.",
+      "ar": "لا توجد عملية غير متحقق منها لهذه المهمة.",
+      "hi": "इस कार्य का कोई अपुष्ट संचालन नहीं है।"
+    }
+  },
+  {
+    "source": "Приёмка ещё не зарегистрирована. Продолжите подготовленную передачу кнопкой «Моделировать handoff».",
+    "translations": {
+      "ru": "Приёмка ещё не зарегистрирована. Продолжите подготовленную передачу кнопкой «Моделировать handoff».",
+      "en": "Acceptance is not recorded yet. Continue the prepared handoff with “Simulate handoff”.",
+      "es": "La aceptación aún no está registrada. Continúe la transferencia preparada con «Simular handoff».",
+      "pt": "A aceitação ainda não foi registrada. Continue a transferência preparada com “Simular handoff”.",
+      "fr": "L’acceptation n’est pas encore enregistrée. Poursuivez le transfert préparé avec « Simuler handoff ».",
+      "de": "Die Abnahme ist noch nicht erfasst. Die vorbereitete Übergabe mit „Handoff simulieren“ fortsetzen.",
+      "it": "L’accettazione non è ancora registrata. Continuare il trasferimento preparato con «Simula handoff».",
+      "zh": "验收尚未记录，请通过“模拟 handoff”继续已准备的传递。",
+      "ja": "受け入れはまだ記録されていません。「handoff を模擬」で準備済みの引き継ぎを続けてください。",
+      "ko": "승인이 아직 기록되지 않았습니다. “handoff 시뮬레이션”으로 준비된 전달을 계속하세요.",
+      "ar": "لم يُسجّل القبول بعد. تابع التسليم المُعدّ بزر «محاكاة handoff».",
+      "hi": "स्वीकृति अभी दर्ज नहीं है। “handoff का अनुकरण” बटन से तैयार हस्तांतरण जारी रखें।"
+    }
+  },
+  {
+    "source": "Сначала сохраните или закройте черновик карточки.",
+    "translations": {
+      "ru": "Сначала сохраните или закройте черновик карточки.",
+      "en": "Save or close the card draft first.",
+      "es": "Primero guarde o cierre el borrador de la ficha.",
+      "pt": "Primeiro salve ou feche o rascunho da ficha.",
+      "fr": "Enregistrez ou fermez d’abord le brouillon de la fiche.",
+      "de": "Zuerst den Kartenentwurf speichern oder schließen.",
+      "it": "Prima salvare o chiudere la bozza della scheda.",
+      "zh": "请先保存或关闭卡片草稿。",
+      "ja": "先にカードの下書きを保存または閉じてください。",
+      "ko": "먼저 카드 초안을 저장하거나 닫으세요.",
+      "ar": "احفظ مسودة البطاقة أو أغلقها أولاً.",
+      "hi": "पहले कार्ड का मसौदा सहेजें या बंद करें।"
+    }
+  },
+  {
+    "source": "Не удалось открыть лабораторию:",
+    "translations": {
+      "ru": "Не удалось открыть лабораторию:",
+      "en": "Could not open the lab:",
+      "es": "No se pudo abrir el laboratorio:",
+      "pt": "Não foi possível abrir o laboratório:",
+      "fr": "Impossible d’ouvrir le laboratoire :",
+      "de": "Das Labor konnte nicht geöffnet werden:",
+      "it": "Impossibile aprire il laboratorio:",
+      "zh": "无法打开实验室：",
+      "ja": "ラボを開けませんでした：",
+      "ko": "실험실을 열 수 없습니다:",
+      "ar": "تعذّر فتح المختبر:",
+      "hi": "प्रयोगशाला नहीं खोली जा सकी:"
+    }
+  },
+  {
+    "source": "Сохранение…",
+    "translations": {
+      "ru": "Сохранение…",
+      "en": "Saving…",
+      "es": "Guardando…",
+      "pt": "Salvando…",
+      "fr": "Enregistrement…",
+      "de": "Wird gespeichert…",
+      "it": "Salvataggio…",
+      "zh": "正在保存…",
+      "ja": "保存中…",
+      "ko": "저장 중…",
+      "ar": "جارٍ الحفظ…",
+      "hi": "सहेजा जा रहा है…"
+    }
+  },
+  {
+    "source": "Основания статуса и исход передачи",
+    "translations": {
+      "ru": "Основания статуса и исход передачи",
+      "en": "Status evidence and handoff outcome",
+      "es": "Evidencia del estado y resultado de la transferencia",
+      "pt": "Evidências do status e resultado da transferência",
+      "fr": "Éléments justifiant le statut et résultat du transfert",
+      "de": "Statusbelege und Ergebnis der Übergabe",
+      "it": "Prove dello stato ed esito del passaggio",
+      "zh": "状态依据与交接结果",
+      "ja": "状態の根拠と引き継ぎの結果",
+      "ko": "상태 근거 및 인계 결과",
+      "ar": "أدلة الحالة ونتيجة التسليم",
+      "hi": "स्थिति का आधार और हस्तांतरण का परिणाम"
+    }
+  },
+  {
+    "source": "Подтверждения нового протокола ещё не создавались.",
+    "translations": {
+      "ru": "Подтверждения нового протокола ещё не создавались.",
+      "en": "No confirmations have been created under the new protocol yet.",
+      "es": "Todavía no se han creado confirmaciones con el nuevo protocolo.",
+      "pt": "Ainda não foram criadas confirmações com o novo protocolo.",
+      "fr": "Aucune confirmation n’a encore été créée avec le nouveau protocole.",
+      "de": "Für das neue Protokoll wurden noch keine Bestätigungen erstellt.",
+      "it": "Non sono ancora state create conferme con il nuovo protocollo.",
+      "zh": "尚未生成新协议的确认记录。",
+      "ja": "新しいプロトコルでの確認はまだ作成されていません。",
+      "ko": "새 프로토콜의 확인 기록이 아직 생성되지 않았습니다.",
+      "ar": "لم تُنشأ أي تأكيدات وفق البروتوكول الجديد بعد.",
+      "hi": "नए प्रोटोकॉल के अंतर्गत अभी कोई पुष्टि नहीं बनाई गई है।"
+    }
+  },
+  {
+    "source": "Сверить исход передачи",
+    "translations": {
+      "ru": "Сверить исход передачи",
+      "en": "Check the handoff outcome",
+      "es": "Verificar el resultado de la transferencia",
+      "pt": "Verificar o resultado da transferência",
+      "fr": "Vérifier le résultat du transfert",
+      "de": "Ergebnis der Übergabe abgleichen",
+      "it": "Verifica l’esito del passaggio",
+      "zh": "核对交接结果",
+      "ja": "引き継ぎの結果を照合",
+      "ko": "인계 결과 확인",
+      "ar": "التحقق من نتيجة التسليم",
+      "hi": "हस्तांतरण का परिणाम जाँचें"
+    }
+  },
+  {
+    "source": "Смоделировать потерю ответа",
+    "translations": {
+      "ru": "Смоделировать потерю ответа",
+      "en": "Simulate a lost reply",
+      "es": "Simular la pérdida de respuesta",
+      "pt": "Simular perda de resposta",
+      "fr": "Simuler la perte de la réponse",
+      "de": "Verlorene Antwort simulieren",
+      "it": "Simula la perdita della risposta",
+      "zh": "模拟响应丢失",
+      "ja": "応答の消失をシミュレーション",
+      "ko": "응답 유실 시뮬레이션",
+      "ar": "محاكاة فقدان الرد",
+      "hi": "उत्तर खोने का अनुकरण करें"
+    }
+  },
+  {
+    "source": "Реестр и резервная копия сохраняются транзакцией в IndexedDB этого браузера. Язык и настройки остаются в localStorage. Приложение не отправляет их на сервер; JSON скачивается по вашему действию.",
+    "translations": {
+      "ru": "Реестр и резервная копия сохраняются транзакцией в IndexedDB этого браузера. Язык и настройки остаются в localStorage. Приложение не отправляет их на сервер; JSON скачивается по вашему действию.",
+      "en": "The registry and backup are saved in one IndexedDB transaction in this browser. Language and preferences remain in localStorage. The app does not send them to a server; JSON is downloaded only when you choose to do so.",
+      "es": "El registro y la copia de seguridad se guardan en una transacción de IndexedDB en este navegador. El idioma y las preferencias permanecen en localStorage. La aplicación no los envía a un servidor; el JSON se descarga solo cuando usted lo solicita.",
+      "pt": "O registro e a cópia de segurança são salvos em uma transação do IndexedDB neste navegador. O idioma e as preferências permanecem no localStorage. O aplicativo não os envia a um servidor; o JSON é baixado somente quando você solicita.",
+      "fr": "Le registre et la sauvegarde sont enregistrés dans une seule transaction IndexedDB de ce navigateur. La langue et les préférences restent dans localStorage. L’application ne les envoie à aucun serveur ; le fichier JSON n’est téléchargé qu’à votre demande.",
+      "de": "Register und Sicherung werden in einer IndexedDB-Transaktion dieses Browsers gespeichert. Sprache und Einstellungen bleiben in localStorage. Die Anwendung sendet sie an keinen Server; JSON wird nur auf Ihre Anforderung heruntergeladen.",
+      "it": "Il registro e la copia di sicurezza vengono salvati in un’unica transazione IndexedDB in questo browser. Lingua e preferenze restano in localStorage. L’app non li invia a un server; il JSON viene scaricato solo su tua richiesta.",
+      "zh": "登记表和备份通过此浏览器中的一次 IndexedDB 事务保存。语言和偏好设置仍保留在 localStorage 中。应用不会将这些数据发送到服务器；只有在你主动操作时才会下载 JSON。",
+      "ja": "レジストリとバックアップは、このブラウザーの IndexedDB の単一トランザクションで保存されます。言語と設定は localStorage に残ります。アプリがこれらをサーバーに送信することはありません。JSON はユーザーの操作でのみダウンロードされます。",
+      "ko": "레지스트리와 백업은 이 브라우저의 IndexedDB 트랜잭션 하나로 저장됩니다. 언어와 환경설정은 localStorage에 남습니다. 앱은 이를 서버로 보내지 않으며, JSON은 사용자가 요청할 때만 다운로드됩니다.",
+      "ar": "يُحفظ السجل والنسخة الاحتياطية في معاملة واحدة ضمن IndexedDB في هذا المتصفح. تبقى اللغة والتفضيلات في localStorage. لا يرسلها التطبيق إلى خادم؛ ولا يُنزَّل JSON إلا بطلب منك.",
+      "hi": "रजिस्टर और बैकअप इस ब्राउज़र में IndexedDB के एक ही लेनदेन में सहेजे जाते हैं। भाषा और प्राथमिकताएँ localStorage में रहती हैं। ऐप इन्हें किसी सर्वर पर नहीं भेजता; JSON केवल आपके अनुरोध पर डाउनलोड होता है।"
+    }
+  },
+  {
+    "source": "Перечитать сохранённые данные",
+    "translations": {
+      "ru": "Перечитать сохранённые данные",
+      "en": "Reload saved data",
+      "es": "Volver a cargar los datos guardados",
+      "pt": "Recarregar os dados salvos",
+      "fr": "Recharger les données enregistrées",
+      "de": "Gespeicherte Daten neu laden",
+      "it": "Ricarica i dati salvati",
+      "zh": "重新读取已保存的数据",
+      "ja": "保存済みデータを再読み込み",
+      "ko": "저장된 데이터 다시 읽기",
+      "ar": "إعادة قراءة البيانات المحفوظة",
+      "hi": "सहेजा गया डेटा फिर से पढ़ें"
+    }
+  },
+  {
+    "source": "Реестр и резервная копия хранятся одной транзакцией в IndexedDB этого браузера. Сохранение подтверждается отдельным повторным чтением. Нет серверной синхронизации, защищённого аудита или подтверждения записи в Hermes Core и AthenOS Preview.",
+    "translations": {
+      "ru": "Реестр и резервная копия хранятся одной транзакцией в IndexedDB этого браузера. Сохранение подтверждается отдельным повторным чтением. Нет серверной синхронизации, защищённого аудита или подтверждения записи в Hermes Core и AthenOS Preview.",
+      "en": "The registry and backup are stored in one IndexedDB transaction in this browser. Saving is confirmed by a separate readback. There is no server synchronization, protected audit trail or confirmed write to Hermes Core or AthenOS Preview.",
+      "es": "El registro y la copia de seguridad se almacenan en una única transacción de IndexedDB en este navegador. El guardado se confirma con una lectura posterior independiente. No hay sincronización con el servidor, auditoría protegida ni confirmación de escritura en Hermes Core o AthenOS Preview.",
+      "pt": "O registro e a cópia de segurança são armazenados em uma única transação do IndexedDB neste navegador. O salvamento é confirmado por uma leitura posterior separada. Não há sincronização com servidor, trilha de auditoria protegida nem confirmação de gravação no Hermes Core ou no AthenOS Preview.",
+      "fr": "Le registre et la sauvegarde sont stockés dans une seule transaction IndexedDB de ce navigateur. L’enregistrement est confirmé par une relecture distincte. Il n’y a ni synchronisation serveur, ni journal d’audit protégé, ni confirmation d’écriture dans Hermes Core ou AthenOS Preview.",
+      "de": "Register und Sicherung werden in einer IndexedDB-Transaktion dieses Browsers gespeichert. Das Speichern wird durch separates erneutes Lesen bestätigt. Es gibt keine Serversynchronisierung, kein geschütztes Prüfprotokoll und keine bestätigte Speicherung in Hermes Core oder AthenOS Preview.",
+      "it": "Il registro e la copia di sicurezza vengono memorizzati in un’unica transazione IndexedDB in questo browser. Il salvataggio viene confermato da una rilettura separata. Non sono disponibili sincronizzazione con il server, registro di controllo protetto o conferma di scrittura in Hermes Core o AthenOS Preview.",
+      "zh": "登记表和备份通过此浏览器中的一次 IndexedDB 事务存储。保存结果通过单独的回读确认。不提供服务器同步、受保护的审计记录，也没有向 Hermes Core 或 AthenOS Preview 写入数据的确认。",
+      "ja": "レジストリとバックアップは、このブラウザーの IndexedDB の単一トランザクションで保存されます。保存は別の読み戻しで確認されます。サーバー同期、保護された監査ログ、Hermes Core または AthenOS Preview への書き込み確認はありません。",
+      "ko": "레지스트리와 백업은 이 브라우저의 IndexedDB 트랜잭션 하나로 저장됩니다. 별도로 다시 읽어 저장을 확인합니다. 서버 동기화, 보호된 감사 기록, Hermes Core 또는 AthenOS Preview에 대한 쓰기 확인은 제공되지 않습니다.",
+      "ar": "يُخزَّن السجل والنسخة الاحتياطية في معاملة واحدة ضمن IndexedDB في هذا المتصفح. يُؤكَّد الحفظ بقراءة لاحقة مستقلة. لا توجد مزامنة مع خادم أو سجلات تدقيق محمية أو تأكيد للكتابة في Hermes Core أو AthenOS Preview.",
+      "hi": "रजिस्टर और बैकअप इस ब्राउज़र में IndexedDB के एक ही लेनदेन में संग्रहीत होते हैं। अलग से दोबारा पढ़कर सहेजे जाने की पुष्टि होती है। सर्वर से सिंक्रोनाइज़ेशन, सुरक्षित ऑडिट रिकॉर्ड या Hermes Core अथवा AthenOS Preview में लिखे जाने की पुष्टि उपलब्ध नहीं है।"
+    }
+  },
+  {
+    "source": "Проверить исход передачи",
+    "translations": {
+      "ru": "Проверить исход передачи",
+      "en": "Check the handoff outcome",
+      "es": "Verificar el resultado de la transferencia",
+      "pt": "Verificar o resultado da transferência",
+      "fr": "Vérifier le résultat du transfert",
+      "de": "Ergebnis der Übergabe prüfen",
+      "it": "Verifica l’esito del passaggio",
+      "zh": "检查交接结果",
+      "ja": "引き継ぎの結果を確認",
+      "ko": "인계 결과 확인",
+      "ar": "التحقق من نتيجة التسليم",
+      "hi": "हस्तांतरण का परिणाम जाँचें"
+    }
+  },
+  {
+    "source": "Найти подтверждение исходной операции и сверить задачу, ревизию и получателя.",
+    "translations": {
+      "ru": "Найти подтверждение исходной операции и сверить задачу, ревизию и получателя.",
+      "en": "Find confirmation of the original operation and match the task, revision and recipient.",
+      "es": "Busque la confirmación de la operación original y compruebe que coincidan la tarea, la revisión y el destinatario.",
+      "pt": "Localize a confirmação da operação original e confira a tarefa, a revisão e o destinatário.",
+      "fr": "Retrouvez la confirmation de l’opération initiale et vérifiez la tâche, la révision et le destinataire.",
+      "de": "Die Bestätigung des ursprünglichen Vorgangs finden und Aufgabe, Revision und Empfänger abgleichen.",
+      "it": "Trova la conferma dell’operazione originale e verifica attività, revisione e destinatario.",
+      "zh": "查找原始操作的确认记录，并核对任务、修订版和接收方。",
+      "ja": "元の操作の確認を見つけ、タスク、リビジョン、受信者を照合します。",
+      "ko": "원래 작업의 확인 기록을 찾아 과제, 리비전, 수신자를 대조하세요.",
+      "ar": "ابحث عن تأكيد العملية الأصلية وطابق المهمة والنسخة والمستلم.",
+      "hi": "मूल कार्रवाई की पुष्टि खोजें और कार्य, संशोधन तथा प्राप्तकर्ता का मिलान करें।"
+    }
+  },
+  {
+    "source": "Продолжить подготовленную передачу",
+    "translations": {
+      "ru": "Продолжить подготовленную передачу",
+      "en": "Continue the prepared handoff",
+      "es": "Continuar la transferencia preparada",
+      "pt": "Continuar a transferência preparada",
+      "fr": "Poursuivre le transfert préparé",
+      "de": "Vorbereitete Übergabe fortsetzen",
+      "it": "Prosegui il passaggio preparato",
+      "zh": "继续已准备的交接",
+      "ja": "準備済みの引き継ぎを続行",
+      "ko": "준비된 인계 계속",
+      "ar": "متابعة التسليم المُعَدّ",
+      "hi": "तैयार हस्तांतरण जारी रखें"
+    }
+  },
+  {
+    "source": "Сначала проверить журнал приёмки; затем продолжить ту же операцию без создания повтора.",
+    "translations": {
+      "ru": "Сначала проверить журнал приёмки; затем продолжить ту же операцию без создания повтора.",
+      "en": "Check the acceptance log first, then continue the same operation without creating a duplicate.",
+      "es": "Primero revise el registro de aceptación; después continúe la misma operación sin crear un duplicado.",
+      "pt": "Primeiro verifique o registro de aceitação; depois continue a mesma operação sem criar uma duplicata.",
+      "fr": "Vérifiez d’abord le journal d’acceptation, puis poursuivez la même opération sans créer de doublon.",
+      "de": "Zuerst das Abnahmeprotokoll prüfen, dann denselben Vorgang fortsetzen, ohne ein Duplikat zu erstellen.",
+      "it": "Controlla prima il registro di accettazione, poi prosegui la stessa operazione senza creare un duplicato.",
+      "zh": "先检查验收日志，再继续同一操作，避免创建重复操作。",
+      "ja": "まず受け入れログを確認し、重複を作らずに同じ操作を続行します。",
+      "ko": "먼저 수락 로그를 확인한 뒤 중복을 만들지 않고 같은 작업을 계속하세요.",
+      "ar": "تحقق أولًا من سجل القبول، ثم تابع العملية نفسها دون إنشاء نسخة مكررة.",
+      "hi": "पहले स्वीकृति लॉग जाँचें; फिर दोहराव बनाए बिना उसी कार्रवाई को जारी रखें।"
+    }
+  }
+]

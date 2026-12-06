@@ -37,7 +37,7 @@ for(const language of requested){
 }
 if(!catalogs.ru)throw Error('Russian default catalog is required.');
 const knownSources=new Set(source.map(row=>row.source));
-for(const name of ['supplement','supplement-tests-a','supplement-tests-b','supplement-tests-c','supplement-dynamic','supplement-public-a','supplement-public-b','supplement-public-c','supplement-access','supplement-files','supplement-portability','supplement-server','supplement-server-links','supplement-copy','supplement-runtime','supplement-mission','supplement-sharing']){
+for(const name of ['supplement','supplement-tests-a','supplement-tests-b','supplement-tests-c','supplement-dynamic','supplement-public-a','supplement-public-b','supplement-public-c','supplement-access','supplement-files','supplement-portability','supplement-server','supplement-server-links','supplement-copy','supplement-runtime','supplement-mission','supplement-sharing','supplement-reliability']){
  let rows;try{rows=JSON.parse(await readFile(resolve(root,`i18n/${name}.json`),'utf8'));}catch(error){if(partial&&error.code==='ENOENT')continue;throw error;}
  if(!Array.isArray(rows))throw Error(`${name}: expected an array`);
  for(const rawRow of rows){

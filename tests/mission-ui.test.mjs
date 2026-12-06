@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {webcrypto} from 'node:crypto';
 import {createInitialState} from '../dist/seed.mjs';
 import {createBaseline,createCapsule} from '../dist/mission.mjs';
+import {LANGUAGES,formatTaskHeader,getLocale,setLocale,translateText} from '../dist/i18n.mjs';
 
 const flush=()=>new Promise(resolve=>setImmediate(resolve));
 const esc=value=>String(value??'').replace(/[&<>"']/gu,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,7 +32,7 @@ async function harness(t){
   remove(){}
   click(){if(this.tagName==='A')downloads.push({name:this.download,href:this.href});}
  }
- replace('document',{createElement(tag){const element=new Element(tag);if(tag==='dialog')dialog=element;return element;},body:{appendChild(){},append(){}},addEventListener(name,fn){if(name==='change')changes.push(fn);}});
+ replace('document',{createElement(tag){const element=new Element(tag);if(tag==='dialog')dialog=element;return element;},body:{appendChild(){},append(){}},documentElement:{},querySelectorAll(){return [];},getElementById(){return null;},addEventListener(name,fn){if(name==='change')changes.push(fn);}});
  replace('localStorage',{getItem(){return stored;},setItem(_,value){writes++;stored=value;}});
  replace('fetch',()=>{egress++;throw new Error('No network is permitted in a mission interaction.');});
  const locks={held:false,busy:false,calls:[],request(name,options,callback){
@@ -174,4 +175,25 @@ test('mission UI never resurrects a baseline removed from storage through an in-
  h.setStored(null);h.control.handleAction('mission-refresh');
  assert.equal(h.getStored(),null);assert.equal(h.getWrites(),1);
  assert.ok(h.dialog.innerHTML.includes('class="mission-empty"'));assert.equal(h.dialog.innerHTML.includes('mission-drift-status'),false);
+});
+
+test('mission role cards and open-dialog headers follow all twelve languages without changing task data',async t=>{
+ const previousLocale=getLocale(),h=await harness(t),before=structuredClone(h.state);
+ t.after(()=>setLocale(previousLocale,{persist:false}));
+ h.control.open('role','source');
+ for(const {id:language} of LANGUAGES){
+  setLocale(language,{persist:false});h.control.refreshLanguage();
+  const expectedHeader=esc(formatTaskHeader(h.first.task_id,h.first.revision,language));
+  assert.ok(h.dialog.innerHTML.includes(`class="eyebrow" data-no-i18n>${expectedHeader}</div>`),language+' refresh');
+  for(const role of ['source','executor','guardian']){
+   h.control.open('role',role);
+   const roleHead=h.dialog.innerHTML.match(/<div class="mission-role-head">([\s\S]*?)<\/div><p class="mission-lead">/)?.[1];
+   assert.ok(roleHead,language+'/'+role+' header exists');
+   assert.ok(roleHead.includes(esc(translateText('SYNTHETIC',language))),language+'/'+role+' synthetic display label');
+   assert.equal(roleHead.includes('>SYNTHETIC<'),false,language+'/'+role+' raw English label');
+   const roleId=role==='source'?h.first.source_agent:role==='executor'?h.first.target_agent:h.first.review.reviewer_id||'guardian';
+   assert.ok(roleHead.includes(`<code data-no-i18n>${esc(roleId)}</code>`),language+'/'+role+' technical identity is preserved');
+  }
+ }
+ assert.deepEqual(h.state,before);assert.equal(h.getWrites(),0);assert.equal(h.downloads.length,0);
 });

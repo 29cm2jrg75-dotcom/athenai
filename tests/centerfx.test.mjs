@@ -20,6 +20,7 @@ function fixture({ reduced = false, supported = true } = {}) {
   let sequence = 0;
   const pending = new Map();
   const paints = [];
+  const arcs = [];
   const mutations = [];
   const sizes = [];
   const win = new Target();
@@ -63,6 +64,8 @@ function fixture({ reduced = false, supported = true } = {}) {
   context.createLinearGradient = context.createRadialGradient = () => ({ addColorStop() {} });
   context.clearRect = () => paints.push({ at: time, text: [] });
   context.fillText = text => paints.at(-1)?.text.push(text);
+  const checkedArc = context.arc;
+  context.arc = (...args) => { checkedArc(...args); arcs.push(args); };
   const canvas = new Target();
   canvas.ownerDocument = doc;
   canvas.clientWidth = 640;
@@ -91,7 +94,7 @@ function fixture({ reduced = false, supported = true } = {}) {
     }
     time = end;
   };
-  return { canvas, root, controls, win, doc, media, toggle, bodyClasses, pending, paints, advance, mutations, sizes,
+  return { canvas, root, controls, win, doc, media, toggle, bodyClasses, pending, paints, arcs, advance, mutations, sizes,
     signal: () => mutations.forEach(observer => observer.signal()),
     state: () => canvas.getAttribute('data-core-motion') };
 }
@@ -258,4 +261,41 @@ test('role labels accept localized text and retain Russian defaults for missing 
   assert.ok(fallback.paints[0].text.includes('ИСПОЛНИТЕЛЬ'));
   assert.ok(fallback.paints[0].text.includes('守護者'));
   dispose();
+});
+
+test('interactive animation follows actual role geometry after layout changes without measuring every frame', () => {
+  const f = fixture();
+  let measurements = 0;
+  const boxes = {
+    '.core-center-action img': { left: 290, top: 160, width: 80, height: 80 },
+    '.core-role-source': { left: 30, top: 50, width: 170, height: 78 },
+    '.core-role-executor': { left: 460, top: 50, width: 170, height: 78 },
+    '.core-role-guardian': { left: 245, top: 292, width: 170, height: 68 },
+  };
+  const targets = Object.fromEntries(Object.entries(boxes).map(([selector, box]) => [selector, {
+    getBoundingClientRect() { measurements += 1; return box; },
+  }]));
+  f.root.querySelector = selector => targets[selector] || null;
+  f.canvas.getBoundingClientRect = () => ({ left: 10, top: 20, width: 640, height: 360 });
+  const cleanup = initMatrixCore(f.canvas, f.root, { interactive: true });
+  const hasNode = (x, y) => f.arcs.some(([actualX, actualY, radius]) => actualX === x && actualY === y && radius === 8);
+  assert.ok(hasNode(105, 69));
+  assert.ok(hasNode(535, 69));
+  assert.ok(hasNode(320, 306));
+  assert.equal(f.sizes[0].observed.length, 5, 'canvas, logo and each role are observed');
+  const readsAfterLayout = measurements;
+  f.advance(1000);
+  assert.equal(measurements, readsAfterLayout, 'animation frames reuse cached layout geometry');
+
+  // A wrapped translation can move the lower rows without changing the canvas size.
+  boxes['.core-role-guardian'].top = 282;
+  f.arcs.length = 0;
+  f.sizes[0].signal();
+  assert.ok(hasNode(320, 296));
+  const afterChange = f.paints.length;
+  f.sizes[0].signal();
+  assert.equal(f.paints.length, afterChange, 'an unchanged layout must not trigger an extra paint');
+  assert.equal(f.pending.size, 1);
+  cleanup();
+  assert.equal(f.pending.size, 0);
 });

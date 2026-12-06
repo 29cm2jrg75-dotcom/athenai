@@ -1,6 +1,6 @@
 import { inspectMissionTask, evaluateDecision, createBaseline, compareBaseline, createCapsule, inspectCapsule, MISSION_LIMITS } from './mission.mjs';
 import { inspectGuardianTask } from './guardian.mjs';
-import { translateText as t, localizeTree, agentLabel } from './i18n.mjs';
+import { translateText as t, localizeTree, agentLabel, formatTaskHeader } from './i18n.mjs';
 
 const BASELINE_KEY = 'athenos.handoff.baselines.v1';
 const SCENARIOS = [
@@ -21,7 +21,7 @@ export function createMissionControl({ getState, esc, icon, renderMain, openTask
   document.body.appendChild(dialog);
   dialog.addEventListener('close', () => { epoch += 1; capsuleBusy = false; });
   const text = value => esc(t(value));
-  const mark = value => `<span class="badge ${value === 'PASS' ? 'pass' : value === 'FAIL' ? 'fail' : 'unknown'}" translate="no">${esc(value)}</span>`;
+  const mark = value => `<span class="badge ${value === 'PASS' ? 'pass' : value === 'FAIL' ? 'fail' : 'unknown'}"${value === 'SYNTHETIC' ? '' : ' translate="no"'}>${value === 'SYNTHETIC' ? text(value) : esc(value)}</span>`;
   const task = () => { const tasks = getState().tasks; return tasks.find(item => item.task_id === focusId) || tasks.find(item => item.status === 'review') || tasks[0]; };
   const note = value => `<p class="mission-note">${text(value)}</p>`;
   const button = (action, label, glyph = 'chevron', kind = 'secondary') => `<button class="button ${kind}" data-action="${action}">${icon(glyph)}${text(label)}</button>`;
@@ -88,7 +88,7 @@ export function createMissionControl({ getState, esc, icon, renderMain, openTask
     const current = task(); if (!current) return;
     const headings = { role: 'Паспорт роли', decision: 'Лаборатория решений', drift: 'Контроль изменений', capsule: 'Капсула проверки', passport: 'Паспорт передачи' };
     let body = feature === 'role' ? roleContent(current) : feature === 'decision' ? decisionContent(current) : feature === 'drift' ? driftContent(current) : feature === 'capsule' ? capsuleContent() : `${inspectionCard(inspectMissionTask(current, getState()).inspection, 'Текущая карточка')}<div class="mission-check-list">${checksFor(current)}</div>`;
-    dialog.innerHTML = `<div class="dialog-top"><div><div class="eyebrow" data-no-i18n>${esc(current.task_id)} · r${esc(current.revision)} · SYNTHETIC</div><h2 id="mission-title">${text(headings[feature])}</h2><p data-no-i18n>${esc(current.source_agent)} → ${esc(current.target_agent)}</p></div><button class="icon-button" data-action="mission-close" aria-label="${text('Закрыть')}">${icon('close')}</button></div><div class="mission-dialog-body">${body}</div><div class="dialog-actions">${button('mission-passport', 'Паспорт передачи', 'file')}${button('mission-guardian', 'Разбор Стража', 'shield')}${button('mission-close', 'Закрыть', 'close')}</div>`;
+    dialog.innerHTML = `<div class="dialog-top"><div><div class="eyebrow" data-no-i18n>${esc(formatTaskHeader(current.task_id, current.revision))}</div><h2 id="mission-title">${text(headings[feature])}</h2><p data-no-i18n>${esc(current.source_agent)} → ${esc(current.target_agent)}</p></div><button class="icon-button" data-action="mission-close" aria-label="${text('Закрыть')}">${icon('close')}</button></div><div class="mission-dialog-body">${body}</div><div class="dialog-actions">${button('mission-passport', 'Паспорт передачи', 'file')}${button('mission-guardian', 'Разбор Стража', 'shield')}${button('mission-close', 'Закрыть', 'close')}</div>`;
     localizeTree(dialog);
   }
 

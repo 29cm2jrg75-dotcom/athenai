@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "notice": "Synthetic learning exercise · no real agents are run",
+  "id": "lost-condition",
+  "revision": "v1",
+  "language": "en",
+  "canonical_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/lost-condition/",
+  "correct_mask": 7,
+  "rule": {
+    "conditions": 3,
+    "bit_values": [
+      1,
+      2,
+      4
+    ],
+    "pass_mask": 7,
+    "other_masks": "needs_work",
+    "verifies_external_actions": false
+  },
+  "title": "Preserve a condition during a task handoff",
+  "question": "How do you preserve a required condition when handing a task to an AI agent?",
+  "answer": "Send required conditions with the task and check each condition in the result. A shorter brief must not override a constraint in the original assignment. In this learning example, the result cannot be accepted until its synthetic-simulation label is restored.",
+  "userGoal": "Keep the original assignment intact as work passes between roles.",
+  "problem": "The coordinator requested a HaLab description that explicitly calls it a synthetic learning lab. That condition disappeared from the shortened brief. The executor’s draft incorrectly promises connected agents.",
+  "roles": [
+    "The coordinator preserves the original condition REQ-SIM-01.",
+    "The executor drafts the description from the brief.",
+    "The reviewer compares the draft with the original condition."
+  ],
+  "input": [
+    "Source demo-brief-01: “Describe HaLab as a synthetic learning lab; no real agents or external services are run.”",
+    "Draft demo-draft-01: “HaLab automatically hands tasks to connected agents.”",
+    "Allowed next step: prepare a corrected draft for review."
+  ],
+  "criteria": [
+    "The original condition REQ-SIM-01 remains traceable.",
+    "The text explicitly states that the example is synthetic and no real agents are run.",
+    "The reviewer has compared the corrected text with the original assignment."
+  ],
+  "reasons": [
+    "The original required condition is not traceable.",
+    "The required simulation label has not been confirmed in the result.",
+    "Comparison of the corrected result with the original assignment is not marked."
+  ],
+  "badResult": "“Done: HaLab manages connected agents.” The draft is accepted without checking the lost condition.",
+  "correctResult": "“Revision needed: condition REQ-SIM-01 was lost. Proposed text: HaLab is a synthetic task-handoff learning lab. It presents a scenario and checks selected conditions; no real agents or external actions are run.”",
+  "why": "A condition can disappear when a brief is shortened. An explicit identifier and a result check help expose that loss before acceptance.",
+  "limitations": [
+    "This is a prepared learning example, not an observation of a live agent system.",
+    "The three checkboxes record your choices in the exercise. They do not prove that an external executor read a condition."
+  ]
+}

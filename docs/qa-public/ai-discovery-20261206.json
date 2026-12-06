@@ -1,0 +1,54 @@
+{
+  "format": "athenos-verification/v1",
+  "date": "2026-12-06",
+  "release": "3.2.0",
+  "scope": "Local pre-publication verification; external publication and search indexing are separate stages",
+  "automated_tests": {"total": 565, "passed": 565, "failed": 0, "skipped": 0},
+  "distribution": {
+    "served_files": 171,
+    "new_html_pages": 104,
+    "scenario_count": 5,
+    "scenario_languages": ["ru", "en"],
+    "sitemap_urls": 59,
+    "discovery_sitemap_urls": 32,
+    "checked_internal_references": 2472,
+    "public_result_pages": 80,
+    "embed_pages": 10,
+    "video_pages": 2
+  },
+  "local_browser_verified": [
+    "Scenario conditions update the synthetic result from 0/3 to 3/3",
+    "Explicit local save and restore reproduce selected conditions",
+    "Result URL preserves readonly conditions; remix opens a separate editable scenario",
+    "Clipboard fallback exposes selectable text without claiming unverified copying",
+    "Russian demonstration video plays to its 12-second end without a media error",
+    "Embedded scenario remains usable in a 390px-wide container with no internal horizontal overflow",
+    "Russian and German main-screen controls and paired action buttons have aligned heights",
+    "Green discovery cards align headings, descriptions and actions within each grid row",
+    "Original purple logo restored in sidebar and main-screen center; only original drop shadows remain"
+  ],
+  "main_screen_measurements_css_px": {
+    "viewport": 1348,
+    "document_width": 1348,
+    "topbar_controls": 48,
+    "session_button_and_timer": 48,
+    "paired_hero_buttons": 61,
+    "russian_mission_cards": 228,
+    "german_mission_cards": 253
+  },
+  "original_logo": {"image_unchanged": true, "sha256": "17839cf467436cb92f146d11cf232378fd82709310946b8feed53a92b6637465", "new_tint_removed": true, "browser_verified": true},
+  "media_verified": {"languages": ["ru", "en"], "codec": "H264", "duration_seconds": 12, "width": 720, "height": 1280, "audio": false},
+  "boundary_checks": {
+    "private_and_traversal_requests_rejected": 18,
+    "only_embed_documents_allow_framing": true,
+    "synthetic_choices_only_in_public_result_urls": true
+  },
+  "not_established_by_this_record": [
+    "Search-engine index inclusion",
+    "AI answer citations or recommendations",
+    "Visitor growth or viral coefficient",
+    "External agent execution",
+    "User-generated WebM download in a real browser",
+    "Every device, viewport and language combination"
+  ]
+}

@@ -15,6 +15,10 @@ import { PUBLIC_LANGUAGES, PUBLIC_PAGES } from './public-pages.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const globals = Object.freeze({
   './core.mjs': 'Core',
+  './workspace-store.mjs': 'WorkspaceStore',
+  './reliability.mjs': 'Reliability',
+  './progress.mjs': 'Progress',
+  './reliability-ui.mjs': 'ReliabilityUI',
   './seed.mjs': 'Seed',
   './matrix.mjs': 'Matrix',
   './telemetry.mjs': 'Telemetry',
@@ -205,7 +209,7 @@ export function createOfflinePublicGuide({ pages, catalogs, css, brandData }) {
 
 export function markOfflinePublicLinks(html) {
   const counts = { about: 0, guide: 0 };
-  const updated = html.replace(/\bhref="\.\/(?:([a-z]{2})\/)?(about|guide)\/"/g, (all, prefix, section) => {
+  const updated = html.replace(/<a\b[^>]*\bdata-online-only\b[^>]*>[\s\S]*?<\/a>/g, '').replace(/\bhref="\.\/(?:([a-z]{2})\/)?(about|guide)\/"/g, (all, prefix, section) => {
     const language = prefix || 'ru';
     if (!PUBLIC_PAGES.some(page => page.language === language && page.kind === section)) return all;
     counts[section] += 1;
@@ -229,7 +233,7 @@ export function resolveOfflinePublicGuide(template, assets) {
 export async function packagePortable({ sourceRoot = root, outputPath } = {}) {
 const dist = resolve(sourceRoot, 'dist');
 const destination = outputPath ? resolve(outputPath) : resolve(sourceRoot, 'releases', 'AthenOS_Handoff_Lab.html');
-const names = ['index.html', 'style.css', 'core.mjs', 'seed.mjs', 'matrix.mjs', 'telemetry.mjs', 'planning.mjs', 'public-demo.mjs', 'insights.mjs', 'guardian.mjs', 'centerfx.mjs', 'mission.mjs', 'mission-ui.mjs', 'share.mjs', 'share-ui.mjs', 'locales.mjs', 'i18n.mjs', 'access.mjs','access-ui.mjs','access.css','files.mjs','files-ui.mjs','files.css','app.mjs', 'favicon.svg'];
+const names = ['index.html', 'style.css', 'workspace-store.mjs', 'reliability.mjs', 'progress.mjs', 'reliability-ui.mjs', 'reliability.css', 'core.mjs', 'seed.mjs', 'matrix.mjs', 'telemetry.mjs', 'planning.mjs', 'public-demo.mjs', 'insights.mjs', 'guardian.mjs', 'centerfx.mjs', 'mission.mjs', 'mission-ui.mjs', 'share.mjs', 'share-ui.mjs', 'locales.mjs', 'i18n.mjs', 'access.mjs','access-ui.mjs','access.css','files.mjs','files-ui.mjs','files.css','app.mjs', 'favicon.svg'];
 const contents = await Promise.all(names.map(name => readFile(resolve(dist, name), 'utf8')));
 const files = Object.fromEntries(names.map((name, index) => [name, contents[index].replace(/\r\n?/g, '\n')]));
 // The standalone file has no indexable site URL. Keep the online JSON-LD in
@@ -261,7 +265,7 @@ for(const [key,name,type] of [['source','AthenOS_Source.zip','application/zip'],
  }
  ensure(count>0,'Missing download control: '+name);
 }
-for(const name of ['style.css','access.css','files.css'])verifyCss(files[name]);
+for(const name of ['style.css','access.css','files.css','reliability.css'])verifyCss(files[name]);
 let javascript = [
   '/* AthenOS Handoff Lab — standalone offline package. Source modules retain isolated scopes. */',
   'const OfflineAssetData='+JSON.stringify(offlineAssets)+';',
@@ -279,14 +283,18 @@ let javascript = [
   makeModule('telemetry.mjs', files['telemetry.mjs'], 'Telemetry'),
   makeModule('seed.mjs', files['seed.mjs'], 'Seed'),
   makeModule('planning.mjs', files['planning.mjs'], 'Planning'),
-  makeModule('public-demo.mjs', files['public-demo.mjs'], 'PublicDemo'),
   makeModule('insights.mjs', files['insights.mjs'], 'Insights'),
   makeModule('guardian.mjs', files['guardian.mjs'], 'Guardian'),
   makeModule('mission.mjs', files['mission.mjs'], 'Mission'),
+  makeModule('workspace-store.mjs', files['workspace-store.mjs'], 'WorkspaceStore'),
+  makeModule('reliability.mjs', files['reliability.mjs'], 'Reliability'),
+  makeModule('progress.mjs', files['progress.mjs'], 'Progress'),
+  makeModule('public-demo.mjs', files['public-demo.mjs'], 'PublicDemo'),
   makeModule('centerfx.mjs', files['centerfx.mjs'], 'CenterFX'),
   makeModule('locales.mjs', files['locales.mjs'], 'LocaleData'),
   makeModule('i18n.mjs', files['i18n.mjs'], 'I18n'),
   makeModule('mission-ui.mjs', files['mission-ui.mjs'], 'MissionUI'),
+  makeModule('reliability-ui.mjs', files['reliability-ui.mjs'], 'ReliabilityUI'),
   makeModule('share.mjs', files['share.mjs'], 'Share'),
   makeModule('share-ui.mjs', files['share-ui.mjs'], 'ShareUI'),
   makeModule('access.mjs',files['access.mjs'],'Access'),
@@ -303,7 +311,7 @@ ensure(!(/<\/script/i.test(javascript) && /\bString\s*\.\s*raw\s*`/.test(javascr
   'A raw template and closing script tag require an explicit source-level packaging decision.');
 javascript = javascript.replace(/<\/script/gi, '<\\/script');
 const scriptText = `\n${javascript}\n`;
-const styleText = `\n${['style.css','access.css','files.css'].map(name=>files[name]).join('\n')}\n`;
+const styleText = `\n${['style.css','access.css','files.css','reliability.css'].map(name=>files[name]).join('\n')}\n`;
 
 // --check parses the generated module; it never runs the application.
 const syntax = spawnSync(process.execPath, ['--check', '--input-type=module'], {
@@ -315,7 +323,7 @@ ensure(!syntax.error && syntax.status === 0,
 const scriptDigest = hash(scriptText);
 const styleDigest = hash(styleText);
 let html = files['index.html'];
-for(const name of ['access','files'])html=replaceExactlyOnce(html,new RegExp('<link\\b(?=[^>]*\\brel=[\'\"]stylesheet[\'\"])(?=[^>]*\\bhref=[\'\"]\\.\\/'+name+'\\.css[\'\"])[^>]*>','gi'),'','Extra stylesheet embedding '+name);
+for(const name of ['access','files','reliability'])html=replaceExactlyOnce(html,new RegExp('<link\\b(?=[^>]*\\brel=[\'\"]stylesheet[\'\"])(?=[^>]*\\bhref=[\'\"]\\.\\/'+name+'\\.css[\'\"])[^>]*>','gi'),'','Extra stylesheet embedding '+name);
 html = replaceExactlyOnce(html,
   /<link\b(?=[^>]*\brel=['"]stylesheet['"])(?=[^>]*\bhref=['"]\.\/style\.css['"])[^>]*>/gi,
   `<style>${styleText}</style>`, 'Stylesheet embedding');
