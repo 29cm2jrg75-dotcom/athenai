@@ -1,0 +1,189 @@
+[
+  {
+    "source": "Словарь терминов · русский",
+    "translations": {
+      "ru": "Словарь терминов · русский",
+      "en": "Terminology glossary · Russian",
+      "es": "Glosario de términos · ruso",
+      "pt": "Glossário de termos · russo",
+      "fr": "Glossaire des termes · russe",
+      "de": "Begriffsglossar · Russisch",
+      "it": "Glossario dei termini · russo",
+      "zh": "术语表 · 俄语",
+      "ja": "用語集 · ロシア語",
+      "ko": "용어집 · 러시아어",
+      "ar": "مسرد المصطلحات · الروسية",
+      "hi": "शब्दावली · रूसी"
+    }
+  },
+  {
+    "source": "Интерфейс",
+    "translations": {
+      "ru": "Интерфейс",
+      "en": "Interface",
+      "es": "Interfaz",
+      "pt": "Interface",
+      "fr": "Interface",
+      "de": "Oberfläche",
+      "it": "Interfaccia",
+      "zh": "界面",
+      "ja": "インターフェース",
+      "ko": "인터페이스",
+      "ar": "الواجهة",
+      "hi": "इंटरफ़ेस"
+    }
+  },
+  {
+    "source": "Переводы",
+    "translations": {
+      "ru": "Переводы",
+      "en": "Translations",
+      "es": "Traducciones",
+      "pt": "Traduções",
+      "fr": "Traductions",
+      "de": "Übersetzungen",
+      "it": "Traduzioni",
+      "zh": "翻译",
+      "ja": "翻訳",
+      "ko": "번역",
+      "ar": "الترجمات",
+      "hi": "अनुवाद"
+    }
+  },
+  {
+    "source": "Тесты",
+    "translations": {
+      "ru": "Тесты",
+      "en": "Tests",
+      "es": "Pruebas",
+      "pt": "Testes",
+      "fr": "Tests",
+      "de": "Tests",
+      "it": "Test",
+      "zh": "测试",
+      "ja": "テスト",
+      "ko": "테스트",
+      "ar": "الاختبارات",
+      "hi": "परीक्षण"
+    }
+  },
+  {
+    "source": "Сборка",
+    "translations": {
+      "ru": "Сборка",
+      "en": "Build",
+      "es": "Compilación",
+      "pt": "Compilação",
+      "fr": "Compilation",
+      "de": "Build",
+      "it": "Compilazione",
+      "zh": "构建",
+      "ja": "ビルド",
+      "ko": "빌드",
+      "ar": "البناء",
+      "hi": "बिल्ड"
+    }
+  },
+  {
+    "source": "Руководства",
+    "translations": {
+      "ru": "Руководства",
+      "en": "Guides",
+      "es": "Guías",
+      "pt": "Guias",
+      "fr": "Guides",
+      "de": "Anleitungen",
+      "it": "Guide",
+      "zh": "指南",
+      "ja": "ガイド",
+      "ko": "안내서",
+      "ar": "الأدلة",
+      "hi": "मार्गदर्शिकाएँ"
+    }
+  },
+  {
+    "source": "Лицензия",
+    "translations": {
+      "ru": "Лицензия",
+      "en": "License",
+      "es": "Licencia",
+      "pt": "Licença",
+      "fr": "Licence",
+      "de": "Lizenz",
+      "it": "Licenza",
+      "zh": "许可证",
+      "ja": "ライセンス",
+      "ko": "라이선스",
+      "ar": "الترخيص",
+      "hi": "लाइसेंस"
+    }
+  },
+  {
+    "source": "ОТКРЫТЫЙ КОД · MIT",
+    "translations": {
+      "ru": "ОТКРЫТЫЙ КОД · MIT",
+      "en": "OPEN SOURCE · MIT",
+      "es": "CÓDIGO ABIERTO · MIT",
+      "pt": "CÓDIGO ABERTO · MIT",
+      "fr": "CODE OUVERT · MIT",
+      "de": "OFFENER QUELLCODE · MIT",
+      "it": "CODICE APERTO · MIT",
+      "zh": "开源代码 · MIT",
+      "ja": "オープンソース · MIT",
+      "ko": "오픈 소스 · MIT",
+      "ar": "مصدر مفتوح · MIT",
+      "hi": "खुला स्रोत · MIT"
+    }
+  },
+  {
+    "source": "КиБ",
+    "translations": {
+      "ru": "КиБ",
+      "en": "KiB",
+      "es": "KiB",
+      "pt": "KiB",
+      "fr": "Kio",
+      "de": "KiB",
+      "it": "KiB",
+      "zh": "KiB",
+      "ja": "KiB",
+      "ko": "KiB",
+      "ar": "KiB",
+      "hi": "KiB"
+    }
+  },
+  {
+    "source": "DEMO",
+    "translations": {
+      "ru": "ДЕМО",
+      "en": "DEMO",
+      "es": "DEMO",
+      "pt": "DEMO",
+      "fr": "DÉMO",
+      "de": "DEMO",
+      "it": "DEMO",
+      "zh": "演示",
+      "ja": "デモ",
+      "ko": "데모",
+      "ar": "تجريبي",
+      "hi": "डेमो"
+    }
+  },
+  {
+    "source": "Подтверждённость входных данных: Unknown и tentative требуют уточнения до PASS модели. Критерии с evidence текущей revision: {n0} из {n1}.",
+    "translations": {
+      "ru": "Подтверждённость входных данных: неизвестные данные и предположения требуют уточнения до успешной проверки модели. Критерии с доказательствами текущей ревизии: {n0} из {n1}.",
+      "en": "Input confidence: unknown data and assumptions require clarification before the model can pass. Criteria with evidence for the current revision: {n0} of {n1}.",
+      "es": "Certeza de los datos de entrada: los datos desconocidos y las suposiciones requieren aclaración antes de que el modelo supere la comprobación. Criterios con pruebas de la revisión actual: {n0} de {n1}.",
+      "pt": "Confirmação dos dados de entrada: dados desconhecidos e suposições precisam ser esclarecidos antes de o modelo passar na verificação. Critérios com evidências da revisão atual: {n0} de {n1}.",
+      "fr": "Confirmation des données d’entrée : les données inconnues et les hypothèses doivent être clarifiées avant que le modèle puisse réussir la vérification. Critères étayés par des preuves de la révision actuelle : {n0} sur {n1}.",
+      "de": "Bestätigung der Eingaben: Unbekannte Daten und Annahmen müssen vor einer erfolgreichen Modellprüfung geklärt werden. Kriterien mit Nachweisen für die aktuelle Revision: {n0} von {n1}.",
+      "it": "Conferma dei dati di ingresso: i dati sconosciuti e le ipotesi richiedono chiarimenti prima che il modello possa superare la verifica. Criteri con prove della revisione attuale: {n0} su {n1}.",
+      "zh": "输入信息的确认程度：未知数据和假设需先澄清，模型才能通过检查。具有当前修订版证据的验收标准：{n0} 项，共 {n1} 项。",
+      "ja": "入力情報の確認状況：モデルが検証に合格するには、未確認の情報や仮定を明確にする必要があります。現在のリビジョンの証拠がある基準：{n1} 件中 {n0} 件。",
+      "ko": "입력 정보 확인 상태: 모델이 검증을 통과하려면 확인되지 않은 데이터와 가정을 명확히 해야 합니다. 현재 리비전의 증거가 있는 기준: {n1}개 중 {n0}개.",
+      "ar": "تأكيد بيانات الإدخال: يجب توضيح البيانات غير المعروفة والافتراضات قبل اجتياز النموذج للتحقق. المعايير التي لها أدلة تخص المراجعة الحالية: {n0} من {n1}.",
+      "hi": "इनपुट जानकारी की पुष्टि: मॉडल की जाँच सफल होने से पहले अज्ञात जानकारी और धारणाओं को स्पष्ट करना ज़रूरी है। वर्तमान संशोधन के साक्ष्य वाले मानदंड: {n1} में से {n0}।"
+    }
+  }
+]

@@ -1,0 +1,509 @@
+[
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ваше пространство AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "ru",
+    "russian": [
+      "К содержимому",
+      "Язык интерфейса",
+      "Лаборатория задач",
+      "Локальный серверный прототип",
+      "Ваше пространство AthenOS",
+      "Персональный кабинет, серверные файлы и прозрачная история действий в одном учебном контуре.",
+      "Учебный ящик не подтверждает владение почтой. Только вымышленные данные.",
+      "Письма не отправляются. Сервер проверяет сессию и владельца файла; реальные аккаунты и production не подключены."
+    ],
+    "scroll": 1348,
+    "title": "AthenOS · Серверный кабинет"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ваше пространство AthenOS",
+      "Загрузить на сервер",
+      "Файлы вашего профиля"
+    ],
+    "lang": "ru",
+    "russian": [
+      "К содержимому",
+      "Язык интерфейса",
+      "Лаборатория задач",
+      "Локальный серверный прототип",
+      "Ваше пространство AthenOS",
+      "Персональный кабинет, серверные файлы и прозрачная история действий в одном учебном контуре.",
+      "Учебный ящик не подтверждает владение почтой. Только вымышленные данные.",
+      "Письма не отправляются. Сервер проверяет сессию и владельца файла; реальные аккаунты и production не подключены."
+    ],
+    "scroll": 1348,
+    "title": "AthenOS · Серверный кабинет"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ваше пространство AthenOS",
+      "История действий"
+    ],
+    "lang": "ru",
+    "russian": [
+      "К содержимому",
+      "Язык интерфейса",
+      "Лаборатория задач",
+      "Локальный серверный прототип",
+      "Ваше пространство AthenOS",
+      "Персональный кабинет, серверные файлы и прозрачная история действий в одном учебном контуре.",
+      "Учебный ящик не подтверждает владение почтой. Только вымышленные данные.",
+      "Письма не отправляются. Сервер проверяет сессию и владельца файла; реальные аккаунты и production не подключены."
+    ],
+    "scroll": 1348,
+    "title": "AthenOS · Серверный кабинет"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Your AthenOS workspace",
+      "demo@example.test"
+    ],
+    "lang": "en",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Server cabinet"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Your AthenOS workspace",
+      "Upload to server",
+      "Your profile files"
+    ],
+    "lang": "en",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Server cabinet"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Your AthenOS workspace",
+      "Activity history"
+    ],
+    "lang": "en",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Server cabinet"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Tu espacio AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "es",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área del servidor"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Tu espacio AthenOS",
+      "Subir al servidor",
+      "Archivos de tu perfil"
+    ],
+    "lang": "es",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área del servidor"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Tu espacio AthenOS",
+      "Historial de actividad"
+    ],
+    "lang": "es",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área del servidor"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Seu espaço AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "pt",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área do servidor"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Seu espaço AthenOS",
+      "Enviar ao servidor",
+      "Arquivos do seu perfil"
+    ],
+    "lang": "pt",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área do servidor"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Seu espaço AthenOS",
+      "Histórico de atividades"
+    ],
+    "lang": "pt",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Área do servidor"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Votre espace AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "fr",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Espace serveur"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Votre espace AthenOS",
+      "Téléverser sur le serveur",
+      "Fichiers de votre profil"
+    ],
+    "lang": "fr",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Espace serveur"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Votre espace AthenOS",
+      "Historique des actions"
+    ],
+    "lang": "fr",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Espace serveur"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ihr AthenOS-Bereich",
+      "demo@example.test"
+    ],
+    "lang": "de",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Serverbereich"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ihr AthenOS-Bereich",
+      "Auf den Server laden",
+      "Dateien Ihres Profils"
+    ],
+    "lang": "de",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Serverbereich"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Ihr AthenOS-Bereich",
+      "Aktionshistorie"
+    ],
+    "lang": "de",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Serverbereich"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Il tuo spazio AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "it",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Area server"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Il tuo spazio AthenOS",
+      "Carica sul server",
+      "File del tuo profilo"
+    ],
+    "lang": "it",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Area server"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "Il tuo spazio AthenOS",
+      "Cronologia delle attività"
+    ],
+    "lang": "it",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · Area server"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "您的 AthenOS 空间",
+      "demo@example.test"
+    ],
+    "lang": "zh",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 服务器个人空间"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "您的 AthenOS 空间",
+      "上传至服务器",
+      "您的资料文件"
+    ],
+    "lang": "zh",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 服务器个人空间"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "您的 AthenOS 空间",
+      "活动历史"
+    ],
+    "lang": "zh",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 服务器个人空间"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "あなたの AthenOS ワークスペース",
+      "demo@example.test"
+    ],
+    "lang": "ja",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · サーバー用画面"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "あなたの AthenOS ワークスペース",
+      "サーバーにアップロード",
+      "プロフィールのファイル"
+    ],
+    "lang": "ja",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · サーバー用画面"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "あなたの AthenOS ワークスペース",
+      "操作履歴"
+    ],
+    "lang": "ja",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · サーバー用画面"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "나만의 AthenOS 공간",
+      "demo@example.test"
+    ],
+    "lang": "ko",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 서버 개인 공간"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "나만의 AthenOS 공간",
+      "서버에 업로드",
+      "내 프로필 파일"
+    ],
+    "lang": "ko",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 서버 개인 공간"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "나만의 AthenOS 공간",
+      "활동 기록"
+    ],
+    "lang": "ko",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · 서버 개인 공간"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "rtl",
+    "headings": [
+      "مساحتك في AthenOS",
+      "demo@example.test"
+    ],
+    "lang": "ar",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · مساحة الخادم"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "rtl",
+    "headings": [
+      "مساحتك في AthenOS",
+      "رفع إلى الخادم",
+      "ملفات ملفك الشخصي"
+    ],
+    "lang": "ar",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · مساحة الخادم"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "rtl",
+    "headings": [
+      "مساحتك في AthenOS",
+      "سجل الإجراءات"
+    ],
+    "lang": "ar",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · مساحة الخادم"
+  },
+  {
+    "view": "access",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "आपका AthenOS कार्यक्षेत्र",
+      "demo@example.test"
+    ],
+    "lang": "hi",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · सर्वर व्यक्तिगत क्षेत्र"
+  },
+  {
+    "view": "files",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "आपका AthenOS कार्यक्षेत्र",
+      "सर्वर पर अपलोड करें",
+      "आपकी प्रोफ़ाइल की फ़ाइलें"
+    ],
+    "lang": "hi",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · सर्वर व्यक्तिगत क्षेत्र"
+  },
+  {
+    "view": "events",
+    "client": 1348,
+    "dir": "ltr",
+    "headings": [
+      "आपका AthenOS कार्यक्षेत्र",
+      "गतिविधि इतिहास"
+    ],
+    "lang": "hi",
+    "russian": [],
+    "scroll": 1348,
+    "title": "AthenOS · सर्वर व्यक्तिगत क्षेत्र"
+  }
+]

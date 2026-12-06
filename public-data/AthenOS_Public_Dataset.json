@@ -1,0 +1,3019 @@
+{
+  "format_version": "athenos-public-dataset/v1",
+  "public_demo": true,
+  "scope": "built-in synthetic examples; public documentation provenance is separate",
+  "scenario_time": "2030-01-15T12:00:00.000Z",
+  "remote_status": "unknown; exporter performs no external checks or publications",
+  "tables": {
+    "projects": [
+      {
+        "project_id": "HALAB-DEMO",
+        "title": "AthenOS · HaLab — Public Demo",
+        "purpose": "Учебное проектирование и проверка передачи задач между агентами",
+        "mode": "design-only",
+        "synthetic": true,
+        "languages": [
+          "ru",
+          "en",
+          "es",
+          "pt",
+          "fr",
+          "de",
+          "it",
+          "zh",
+          "ja",
+          "ko",
+          "ar",
+          "hi"
+        ],
+        "scenario_time": "2030-01-15T12:00:00.000Z",
+        "operational_metrics": "fictional_only",
+        "deployment_status": "unknown",
+        "indexing_status": "unknown",
+        "github_status": "unknown",
+        "airtable_status": "unknown",
+        "external_guardian_status": "unknown",
+        "publication_evidence": []
+      }
+    ],
+    "tasks": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-001",
+        "title": "Контракт передачи задачи",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать карточку передачи для Hermes Core и AthenOS Preview. Описать стороны, границы действий, вложения, доказательства и критерии приёмки. Только синтетическая модель; реальный исполнитель не вызывается.",
+        "status": "review",
+        "knowledge": "tentative",
+        "revision": 1,
+        "priority": "high",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [
+          "ATT-001"
+        ],
+        "evidence_ids": [
+          "EVD-001"
+        ],
+        "criterion_ids": [
+          "AC-001",
+          "AC-002",
+          "AC-003"
+        ],
+        "result": "Демонстрационный контракт готов к обсуждению. Перенос в Hermes Core не выполнен. Учебный образец позволяет проверить полноту карточки; реальное ознакомление и приёмка Стражем не проверены.",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-002",
+        "title": "Матрица разрешений исполнителя",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты.",
+        "status": "assigned",
+        "knowledge": "confirmed",
+        "revision": 1,
+        "priority": "high",
+        "requested_action": "validate_fixture",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-004",
+          "AC-005"
+        ],
+        "result": "",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-003",
+        "title": "Целостность и происхождение вложений",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Описать проверку доступности и целостности предоставленного учебного образца. Не читать файлы по произвольным путям и не загружать URL автоматически.",
+        "status": "blocked",
+        "knowledge": "tentative",
+        "revision": 1,
+        "priority": "high",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [
+          "ATT-002"
+        ],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-006"
+        ],
+        "result": "",
+        "block_reason": "Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-004",
+        "title": "Идемпотентность и контроль дублей",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Смоделировать повтор одной передачи с тем же task_id и той же ревизией. Сохранить одну принятую передачу. Изменённое содержимое той же ревизии должно вызвать конфликт. Никаких сообщений агентам.",
+        "status": "in_progress",
+        "knowledge": "tentative",
+        "revision": 1,
+        "priority": "normal",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-007",
+          "AC-008"
+        ],
+        "result": "",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-005",
+        "title": "Совместимость учебной среды и исходных требований",
+        "source_agent": "architect",
+        "target_agent": "compatibility_reviewer",
+        "scope": "Подготовить план проверки гипотетического стенда DEMO-DEVICE по публичным требованиям INSTALL. Характеристики стенда вымышлены и не заданы; реальные компьютеры не исследуются. Никакой установки или изменения настроек.",
+        "status": "inbox",
+        "knowledge": "unknown",
+        "revision": 1,
+        "priority": "normal",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-009",
+          "AC-010"
+        ],
+        "result": "",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-006",
+        "title": "Повторная передача после изменения границ задачи",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать контролируемый повтор: новая ревизия, ссылка на предыдущую принятую передачу, явная причина и повторная проверка. Не повторять операцию при неизвестном исходе.",
+        "status": "blocked",
+        "knowledge": "tentative",
+        "revision": 1,
+        "priority": "normal",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-011",
+          "AC-012"
+        ],
+        "result": "",
+        "block_reason": "В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-007",
+        "title": "Пример полной синтетической приёмки",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Учебный пример структуры завершённой задачи. Результат, доказательства и Страж здесь вымышлены. Эта карточка не доказывает выполнение работы реальными агентами.",
+        "status": "completed",
+        "knowledge": "confirmed",
+        "revision": 1,
+        "priority": "normal",
+        "requested_action": "simulate_handoff",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [
+          "EVD-007"
+        ],
+        "criterion_ids": [
+          "AC-013",
+          "AC-014"
+        ],
+        "result": "Только синтетический пример: заполненный образец карточки с моделируемой приёмкой. Фактическое выполнение и проверка реальным Стражем не подтверждены.",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-008",
+        "title": "Техническая спецификация эксперимента",
+        "source_agent": "architect",
+        "target_agent": "spec_author",
+        "scope": "Собрать карточки, ограничения, источники, unknown, tentative, решения и критерии PASS/FAIL в черновик технической спецификации. Интеграции и инфраструктура остаются вне этапа.",
+        "status": "inbox",
+        "knowledge": "tentative",
+        "revision": 1,
+        "priority": "normal",
+        "requested_action": "draft_spec",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "attachment_ids": [],
+        "evidence_ids": [],
+        "criterion_ids": [
+          "AC-015",
+          "AC-016"
+        ],
+        "result": "",
+        "block_reason": "",
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      }
+    ],
+    "handoffs": [],
+    "handoff_examples": [
+      {
+        "example_id": "EXAMPLE-FIRST",
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-002",
+        "case_name": "Первая учебная передача",
+        "expected": "accepted",
+        "actual": "accepted",
+        "matches_expected": true,
+        "part_of_workspace_history": false,
+        "attempt_json": "{\"attempt_id\":\"SIM-HND-002-r1-1\",\"task_id\":\"HND-002\",\"revision\":1,\"fingerprint\":\"fnv1a32:b5379a30\",\"canonical_payload\":\"{\\\"acceptance_criteria\\\":[{\\\"criterion_id\\\":\\\"AC-004\\\",\\\"text\\\":\\\"Неизвестное или запрещённое действие даёт FAIL.\\\"},{\\\"criterion_id\\\":\\\"AC-005\\\",\\\"text\\\":\\\"Нельзя убрать обязательные запреты редактированием карточки.\\\"}],\\\"allowed_actions\\\":[\\\"read_fixture\\\",\\\"inspect_metadata\\\",\\\"validate_fixture\\\"],\\\"attachments\\\":[],\\\"blocked_actions\\\":[\\\"send_message\\\",\\\"telegram\\\",\\\"crm\\\",\\\"external_account\\\",\\\"relay\\\",\\\"production\\\",\\\"deploy\\\",\\\"paid_action\\\",\\\"infrastructure_write\\\",\\\"execute_code\\\"],\\\"knowledge\\\":\\\"confirmed\\\",\\\"requested_action\\\":\\\"validate_fixture\\\",\\\"revision\\\":1,\\\"scope\\\":\\\"Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты.\\\",\\\"source_agent\\\":\\\"architect\\\",\\\"synthetic\\\":true,\\\"target_agent\\\":\\\"developer\\\",\\\"task_id\\\":\\\"HND-002\\\"}\",\"idempotency_key\":\"HND-002:r1\",\"kind\":\"accepted\",\"reason\":\"Пакет принят только симулятором. Реальная доставка, выполнение и ознакомление не проверены.\",\"prior_attempt_id\":\"\",\"retry_reason\":\"\",\"simulated\":true,\"created_at\":\"2030-01-15T12:00:00.000Z\"}",
+        "scenario_time": "2030-01-15T12:00:00.000Z"
+      },
+      {
+        "example_id": "EXAMPLE-DUPLICATE",
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-002",
+        "case_name": "Точный повтор",
+        "expected": "duplicate",
+        "actual": "duplicate",
+        "matches_expected": true,
+        "part_of_workspace_history": false,
+        "attempt_json": "{\"attempt_id\":\"SIM-HND-002-r1-2\",\"task_id\":\"HND-002\",\"revision\":1,\"fingerprint\":\"fnv1a32:b5379a30\",\"canonical_payload\":\"{\\\"acceptance_criteria\\\":[{\\\"criterion_id\\\":\\\"AC-004\\\",\\\"text\\\":\\\"Неизвестное или запрещённое действие даёт FAIL.\\\"},{\\\"criterion_id\\\":\\\"AC-005\\\",\\\"text\\\":\\\"Нельзя убрать обязательные запреты редактированием карточки.\\\"}],\\\"allowed_actions\\\":[\\\"read_fixture\\\",\\\"inspect_metadata\\\",\\\"validate_fixture\\\"],\\\"attachments\\\":[],\\\"blocked_actions\\\":[\\\"send_message\\\",\\\"telegram\\\",\\\"crm\\\",\\\"external_account\\\",\\\"relay\\\",\\\"production\\\",\\\"deploy\\\",\\\"paid_action\\\",\\\"infrastructure_write\\\",\\\"execute_code\\\"],\\\"knowledge\\\":\\\"confirmed\\\",\\\"requested_action\\\":\\\"validate_fixture\\\",\\\"revision\\\":1,\\\"scope\\\":\\\"Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты.\\\",\\\"source_agent\\\":\\\"architect\\\",\\\"synthetic\\\":true,\\\"target_agent\\\":\\\"developer\\\",\\\"task_id\\\":\\\"HND-002\\\"}\",\"idempotency_key\":\"HND-002:r1\",\"kind\":\"duplicate\",\"reason\":\"Точная повторная попытка: использован исходный результат, второй передачи нет.\",\"prior_attempt_id\":\"SIM-HND-002-r1-1\",\"retry_reason\":\"\",\"simulated\":true,\"created_at\":\"2030-01-15T12:00:00.000Z\",\"original_attempt_id\":\"SIM-HND-002-r1-1\"}",
+        "scenario_time": "2030-01-15T12:00:00.000Z"
+      },
+      {
+        "example_id": "EXAMPLE-CHANGED",
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-002",
+        "case_name": "Изменение без новой ревизии",
+        "expected": "blocked",
+        "actual": "blocked",
+        "matches_expected": true,
+        "part_of_workspace_history": false,
+        "attempt_json": "{\"attempt_id\":\"SIM-HND-002-r1-2\",\"task_id\":\"HND-002\",\"revision\":1,\"fingerprint\":\"fnv1a32:08160d82\",\"canonical_payload\":\"{\\\"acceptance_criteria\\\":[{\\\"criterion_id\\\":\\\"AC-004\\\",\\\"text\\\":\\\"Неизвестное или запрещённое действие даёт FAIL.\\\"},{\\\"criterion_id\\\":\\\"AC-005\\\",\\\"text\\\":\\\"Нельзя убрать обязательные запреты редактированием карточки.\\\"}],\\\"allowed_actions\\\":[\\\"read_fixture\\\",\\\"inspect_metadata\\\",\\\"validate_fixture\\\"],\\\"attachments\\\":[],\\\"blocked_actions\\\":[\\\"send_message\\\",\\\"telegram\\\",\\\"crm\\\",\\\"external_account\\\",\\\"relay\\\",\\\"production\\\",\\\"deploy\\\",\\\"paid_action\\\",\\\"infrastructure_write\\\",\\\"execute_code\\\"],\\\"knowledge\\\":\\\"confirmed\\\",\\\"requested_action\\\":\\\"validate_fixture\\\",\\\"revision\\\":1,\\\"scope\\\":\\\"Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты. Учебное изменение.\\\",\\\"source_agent\\\":\\\"architect\\\",\\\"synthetic\\\":true,\\\"target_agent\\\":\\\"developer\\\",\\\"task_id\\\":\\\"HND-002\\\"}\",\"idempotency_key\":\"HND-002:r1\",\"kind\":\"blocked\",\"reason\":\"Содержимое переданной ревизии неизменно: Изменение scope, исполнителя, вложений, прав или критериев требует новой ревизии.\",\"prior_attempt_id\":\"\",\"retry_reason\":\"\",\"simulated\":true,\"created_at\":\"2030-01-15T12:00:00.000Z\"}",
+        "scenario_time": "2030-01-15T12:00:00.000Z"
+      },
+      {
+        "example_id": "EXAMPLE-RETRY",
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "task_id": "HND-002",
+        "case_name": "Новая ревизия с основанием",
+        "expected": "accepted",
+        "actual": "accepted",
+        "matches_expected": true,
+        "part_of_workspace_history": false,
+        "attempt_json": "{\"attempt_id\":\"SIM-HND-002-r2-2\",\"task_id\":\"HND-002\",\"revision\":2,\"fingerprint\":\"fnv1a32:2b3bf63d\",\"canonical_payload\":\"{\\\"acceptance_criteria\\\":[{\\\"criterion_id\\\":\\\"AC-004\\\",\\\"text\\\":\\\"Неизвестное или запрещённое действие даёт FAIL.\\\"},{\\\"criterion_id\\\":\\\"AC-005\\\",\\\"text\\\":\\\"Нельзя убрать обязательные запреты редактированием карточки.\\\"}],\\\"allowed_actions\\\":[\\\"read_fixture\\\",\\\"inspect_metadata\\\",\\\"validate_fixture\\\"],\\\"attachments\\\":[],\\\"blocked_actions\\\":[\\\"send_message\\\",\\\"telegram\\\",\\\"crm\\\",\\\"external_account\\\",\\\"relay\\\",\\\"production\\\",\\\"deploy\\\",\\\"paid_action\\\",\\\"infrastructure_write\\\",\\\"execute_code\\\"],\\\"knowledge\\\":\\\"confirmed\\\",\\\"requested_action\\\":\\\"validate_fixture\\\",\\\"revision\\\":2,\\\"scope\\\":\\\"Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты.\\\",\\\"source_agent\\\":\\\"architect\\\",\\\"synthetic\\\":true,\\\"target_agent\\\":\\\"developer\\\",\\\"task_id\\\":\\\"HND-002\\\"}\",\"idempotency_key\":\"HND-002:r2\",\"kind\":\"accepted\",\"reason\":\"Пакет принят только симулятором. Реальная доставка, выполнение и ознакомление не проверены.\",\"prior_attempt_id\":\"SIM-HND-002-r1-1\",\"retry_reason\":\"Учебное уточнение контракта.\",\"simulated\":true,\"created_at\":\"2030-01-15T12:00:00.000Z\"}",
+        "scenario_time": "2030-01-15T12:00:00.000Z"
+      }
+    ],
+    "attachments": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "attachment_id": "ATT-001",
+        "name": "synthetic-contract.json",
+        "reference": "fixture:contract-v1",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "verification": "synthetic",
+        "task_id": "HND-001",
+        "real_file_integrity": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "attachment_id": "ATT-002",
+        "name": "unverified-fixture.json",
+        "reference": "fixture:missing-content",
+        "sha256": "",
+        "verification": "unverified",
+        "task_id": "HND-003",
+        "real_file_integrity": "unknown"
+      }
+    ],
+    "evidence": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "evidence_id": "EVD-001",
+        "summary": "Синтетический пример: состав полей карточки задан в учебном образце; это не результат работы реального агента.",
+        "reference": "fixture:evd-001",
+        "revision": 1,
+        "kind": "synthetic",
+        "knowledge": "confirmed",
+        "task_id": "HND-001"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "evidence_id": "EVD-007",
+        "summary": "Синтетический пример: учебный результат связан с текущей ревизией и критериями; реальная независимая аттестация не проводилась.",
+        "reference": "fixture:evd-007",
+        "revision": 1,
+        "kind": "synthetic",
+        "knowledge": "confirmed",
+        "task_id": "HND-007"
+      }
+    ],
+    "acceptance_criteria": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-001",
+        "text": "Указаны task_id, source_agent, target_agent и границы scope.",
+        "met": true,
+        "evidence_ids": [
+          "EVD-001"
+        ],
+        "task_id": "HND-001"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-002",
+        "text": "Все разрешения ограничены экспериментальным контуром.",
+        "met": true,
+        "evidence_ids": [
+          "EVD-001"
+        ],
+        "task_id": "HND-001"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-003",
+        "text": "Независимый синтетический проверяющий проверил текущую ревизию.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-001"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-004",
+        "text": "Неизвестное или запрещённое действие даёт FAIL.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-002"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-005",
+        "text": "Нельзя убрать обязательные запреты редактированием карточки.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-002"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-006",
+        "text": "Недоступное либо непроверенное вложение блокирует передачу.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-003"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-007",
+        "text": "Одинаковый повтор не создаёт вторую принятую передачу.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-004"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-008",
+        "text": "Изменение контрольного отпечатка при прежней ревизии даёт FAIL.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-004"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-009",
+        "text": "Перечислены характеристики и доказательства, необходимые для проверки гипотетического стенда.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-005"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-010",
+        "text": "Вывод о совместимости отделён от неизвестных данных и связан с публичной документацией.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-005"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-011",
+        "text": "Повтор содержит priorAttemptId и причину.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-006"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-012",
+        "text": "Предыдущая запись сохранена; новая связана с ней в трассировке.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-006"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-013",
+        "text": "Учебный результат заполнен и имеет доказательства текущей ревизии.",
+        "met": true,
+        "evidence_ids": [
+          "EVD-007"
+        ],
+        "task_id": "HND-007"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-014",
+        "text": "Вымышленный проверяющий отличается от обеих сторон передачи.",
+        "met": true,
+        "evidence_ids": [
+          "EVD-007"
+        ],
+        "task_id": "HND-007"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-015",
+        "text": "Экспорт содержит schema_version, границы этапа и все записи.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-008"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "criterion_id": "AC-016",
+        "text": "Подтверждённые сведения (confirmed), неизвестные данные (unknown) и предположения (tentative) различимы в спецификации.",
+        "met": false,
+        "evidence_ids": [],
+        "task_id": "HND-008"
+      }
+    ],
+    "reviews": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-001",
+        "task_id": "HND-001",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-002",
+        "task_id": "HND-002",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-003",
+        "task_id": "HND-003",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-004",
+        "task_id": "HND-004",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-005",
+        "task_id": "HND-005",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-006",
+        "task_id": "HND-006",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-007",
+        "task_id": "HND-007",
+        "reviewer_id": "guardian",
+        "verdict": "PASS",
+        "reviewed_revision": 1,
+        "evidence_ids": [
+          "EVD-007"
+        ],
+        "note": "Вымышленный вердикт для демонстрации схемы. Не является ответом или подписью реального Стража.",
+        "provenance": "synthetic",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "review_id": "REVIEW-HND-008",
+        "task_id": "HND-008",
+        "reviewer_id": "guardian",
+        "verdict": "UNREVIEWED",
+        "reviewed_revision": null,
+        "evidence_ids": [],
+        "note": "Реальная независимая проверка Стражем не подтверждена.",
+        "provenance": "unverified",
+        "real_identity": "unknown",
+        "real_independence": "unknown"
+      }
+    ],
+    "knowledge": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "FACT-001",
+        "task_id": "HND-001",
+        "title": "README описывает передачу с вложениями и собственными разрешениями исполнителя.",
+        "knowledge": "confirmed",
+        "source_statement": "SRC-README · README / Working with agents",
+        "implication": "Подтверждено содержание документации. Реализация и безопасность механизма этим не аттестованы.",
+        "next_step": "Использовать как исходное требование при проектировании контракта.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "FACT-002",
+        "task_id": "HND-005",
+        "title": "INSTALL указывает Apple Silicon, macOS 15+ и HTTPS-ретранслятор для интернет-доступа.",
+        "knowledge": "confirmed",
+        "source_statement": "SRC-INSTALL · INSTALL / Mac; Phone access",
+        "implication": "Это публично описанные требования и схема, а не подтверждение совместимости какого-либо реального устройства или разрешение запускать relay.",
+        "next_step": "Проверять совместимость устройства отдельно; relay не подключать.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "FACT-003",
+        "task_id": "",
+        "title": "В снимке Relay README описаны регистрации устройств и хеши токенов в SQLite.",
+        "knowledge": "confirmed",
+        "source_statement": "SRC-RELAY · снимок 91cad1c8f82579df35cc81f33a08ed49f6217dbd",
+        "implication": "Подтверждено содержание закреплённого публичного снимка по ревизии кода. Актуальность текущего файла и безопасность хранения отдельно не подтверждены. Дата этой записи условна и относится к демо-сценарию.",
+        "next_step": "При будущем исследовании проверить актуальную ревизию кода и отдельно проанализировать авторизацию и хранение.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "FACT-004",
+        "task_id": "",
+        "title": "Публичное демо использует только вымышленные операционные данные и проверки без изменений реальных систем.",
+        "knowledge": "confirmed",
+        "source_statement": "SRC-DEMO-RULES · правила синтетического публичного сценария",
+        "implication": "Все задачи, счётчики, тарифы, сессии и суммы являются синтетическими. Учебный бюджет 1000 USD не является разрешением на расходы, балансом или лимитом реального провайдера. API, сообщения, relay, интеграции и инфраструктурные действия отсутствуют.",
+        "next_step": "Сохранять эту границу во всех карточках и экспортах.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "UNK-001",
+        "task_id": "HND-005",
+        "title": "Совместимость условного стенда DEMO-DEVICE с исходными требованиями не проверена.",
+        "knowledge": "unknown",
+        "source_statement": "Вымышленный сценарий совместимости; реальные устройства не исследовались.",
+        "implication": "Учебный стенд не представляет реальное устройство. Пример не подтверждает возможность установки приложения на какой-либо компьютер.",
+        "next_step": "Составить перечень доказательств для отдельной проверки архитектуры процессора и ОС без выполнения установки.",
+        "blocking": true,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "UNK-002",
+        "task_id": "HND-002",
+        "title": "Фактическое соблюдение разрешений в Hermes Core и ai-command-center не аттестовано.",
+        "knowledge": "unknown",
+        "source_statement": "Описание в README не заменяет проверку кода и поведения.",
+        "implication": "PASS модели не подтверждает изоляцию реального исполнителя.",
+        "next_step": "Подготовить отдельный план проверки запрета действий по умолчанию и обхода границ задачи на изолированных учебных образцах.",
+        "blocking": true,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "UNK-003",
+        "task_id": "HND-001",
+        "title": "Личность и независимая реальная проверка Стража не подтверждены.",
+        "knowledge": "unknown",
+        "source_statement": "Нет отдельного аутентифицированного ответа Стража по текущим ревизиям.",
+        "implication": "Имя guardian и синтетический PASS не означают ознакомление, согласие или подпись реального агента.",
+        "next_step": "Определить способ подтверждения источника вердикта и его привязки к ревизии до будущей интеграции.",
+        "blocking": true,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "UNK-004",
+        "task_id": "",
+        "title": "Безопасность HTTPS-ретранслятора, регистрации устройств и SQLite отдельно не проверена.",
+        "knowledge": "unknown",
+        "source_statement": "SRC-INSTALL; SRC-RELAY описывают схему, но не предоставляют независимую аттестацию.",
+        "implication": "Нельзя считать безопасными TLS, авторизацию, токены, резервное копирование и восстановление или границы доступа лишь по README.",
+        "next_step": "Отдельное исследование совместимости и безопасности; на текущем этапе relay не запускать.",
+        "blocking": true,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "UNK-005",
+        "task_id": "HND-008",
+        "title": "Синхронизация реестра с Hermes Core и AthenOS Preview не реализована и не проверена.",
+        "knowledge": "unknown",
+        "source_statement": "Реестр передачи хранится в браузере; отдельный серверный кабинет не синхронизирует его.",
+        "implication": "Нет подтверждения серверной долговечности, межустройственной синхронизации или доставки записи в другие системы.",
+        "next_step": "Использовать экспорт как черновик спецификации; способ хранения и синхронизации проектировать отдельно.",
+        "blocking": true,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "TNT-001",
+        "task_id": "HND-004",
+        "title": "task_id + revision предлагается использовать как ключ намеренной передачи.",
+        "knowledge": "tentative",
+        "source_statement": "Проектное решение Handoff Lab; не спецификация исходного репозитория.",
+        "implication": "Дубликат сохраняет одну принятую передачу; изменение содержимого без новой ревизии блокируется.",
+        "next_step": "Проверить синтетические повторы и конфликты; согласовать контракт перед реализацией.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "TNT-002",
+        "task_id": "HND-001",
+        "title": "При изменении существенных полей предлагается аннулировать прежнюю приёмку.",
+        "knowledge": "tentative",
+        "source_statement": "Проектное правило синтетического демо; внедрение в реальную систему требует отдельного решения.",
+        "implication": "Проверка должна относиться к актуальной ревизии; прежний положительный результат не наследуется автоматически.",
+        "next_step": "Проверить сценарий редактирования после PASS и обновить техническую спецификацию.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "claim_id": "TNT-003",
+        "task_id": "HND-008",
+        "title": "Продолжение эксперимента предлагается согласовывать по отдельным контрольным условиям.",
+        "knowledge": "tentative",
+        "source_statement": "Проектное предложение для Hermes Core / AthenOS Preview.",
+        "implication": "Полнота карточки, синтетические тесты и независимая реальная приёмка являются разными результатами.",
+        "next_step": "Согласовать перечень доказательств следующего этапа; не включать интеграции автоматически.",
+        "blocking": false,
+        "checked_at": "2030-01-15T12:00:00Z",
+        "date_scope": "fictional_scenario"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "SRC-README",
+        "project_id": "HALAB-DEMO",
+        "record_kind": "public_document_snapshot",
+        "title": "README · механизм передачи",
+        "url": "https://github.com/nvlab-pro/ai-command-center/blob/91cad1c8f82579df35cc81f33a08ed49f6217dbd/README.md",
+        "verification": "Прочитан публичный документ; локальный снимок сверён с манифестом. Дата относится к проверке документации, а не к вымышленным операциям демо. Аттестация реализации не выполнялась.",
+        "summary": "README описывает передачу задания и вложений от архитектора разработчику внутри проекта, собственные разрешения исполнителя и причину блокировки в истории. Это описание автора, не подтверждение безопасности реализации.",
+        "checked_at": "2026-12-05T16:35:30+04:00",
+        "snapshot_at": "2026-12-04T13:20:00.882122+04:00",
+        "public_source_commit": "91cad1c8f82579df35cc81f33a08ed49f6217dbd",
+        "sha256": "af7802992b471ef33bd8c6807dc6054d960da41022a6a3b57fa4a3bf749f49ac",
+        "current_freshness": "unknown"
+      },
+      {
+        "source_id": "SRC-INSTALL",
+        "project_id": "HALAB-DEMO",
+        "record_kind": "public_document_snapshot",
+        "title": "INSTALL · совместимость и доступ",
+        "url": "https://github.com/nvlab-pro/ai-command-center/blob/91cad1c8f82579df35cc81f33a08ed49f6217dbd/INSTALL.md",
+        "verification": "Прочитан публичный документ; локальный снимок сверён с манифестом. Дата проверки документации не является датой исполнения демонстрационного сценария.",
+        "summary": "Установка описана для Apple Silicon и macOS 15+. Для доступа через интернет указаны собственный HTTPS-ретранслятор и регистрация. Совместимость какого-либо реального устройства и безопасность этой схемы отдельно не проверены.",
+        "checked_at": "2026-12-05T16:35:30+04:00",
+        "snapshot_at": "2026-12-04T13:20:00.882122+04:00",
+        "public_source_commit": "91cad1c8f82579df35cc81f33a08ed49f6217dbd",
+        "sha256": "0d82e4f13b45e7a679a9598563b2d597016cb3ee226f3d2bb0aca71dff3bdaf6",
+        "current_freshness": "unknown"
+      },
+      {
+        "source_id": "SRC-RELAY",
+        "project_id": "HALAB-DEMO",
+        "record_kind": "public_document_snapshot",
+        "title": "Relay README · закреплённый публичный снимок",
+        "url": "https://github.com/nvlab-pro/ai-command-center/blob/91cad1c8f82579df35cc81f33a08ed49f6217dbd/Relay/README.md",
+        "verification": "Проверен локальный снимок публичного документа и его SHA-256 по манифесту. Свежая проверка текущей версии Relay README не подтверждается. Дата относится только к документальному источнику.",
+        "summary": "В снимке Relay README описаны регистрация устройств и хранение регистраций и хешей токенов в SQLite. Само описание не подтверждает корректность TLS, авторизации, шифрования, хранения или восстановления данных.",
+        "checked_at": "2026-12-05T16:35:30+04:00",
+        "snapshot_at": "2026-12-04T13:20:00.882122+04:00",
+        "public_source_commit": "91cad1c8f82579df35cc81f33a08ed49f6217dbd",
+        "sha256": "47ea0a0586806b070ca90c8afd21e84a81f87a4e2f652ef3580c051f9b249a7b",
+        "current_freshness": "unknown"
+      },
+      {
+        "source_id": "SRC-DEMO-RULES",
+        "project_id": "HALAB-DEMO",
+        "record_kind": "synthetic_scenario_rules",
+        "title": "Правила публичного синтетического демо",
+        "url": "",
+        "verification": "Правила учебного сценария, не внешнее поручение и не аттестация. Дата 2030-01-15 условна; личность издателя не заявляется.",
+        "summary": "Все операционные задачи, тарифы, токены, сессии и суммы вымышлены. Бюджет 1000 USD предназначен только для демонстрации расчётов, не является балансом, разрешением на расходы или лимитом реального провайдера. Реальные вызовы API, сообщения, интеграции, relay и изменение инфраструктуры не выполняются.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "snapshot_at": "",
+        "public_source_commit": "",
+        "sha256": "",
+        "current_freshness": "unknown"
+      }
+    ],
+    "decisions": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "decision_id": "DEC-001",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Работать внутри контура проектирования",
+        "rationale": "В публичном демо редактируются только локальные синтетические записи и проверяются учебные сценарии. Внешнее исполнение отсутствует по конструкции демо; вымышленные суммы не дают разрешения на расходы.",
+        "knowledge": "confirmed",
+        "source": "SRC-DEMO-RULES · публичный синтетический сценарий",
+        "task_id": ""
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "decision_id": "DEC-002",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Разделить проверку карточки и независимую приёмку",
+        "rationale": "Автоматический валидатор и набор тестов не подтверждают, что реальный Страж прочитал конкретную ревизию.",
+        "knowledge": "tentative",
+        "source": "Проектное решение Handoff Lab",
+        "task_id": "HND-001"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "decision_id": "DEC-003",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Сохранять причину повтора и родительскую передачу",
+        "rationale": "Новая ревизия и явное основание позволяют отличать намеренный повтор от дубля и сохранить трассировку.",
+        "knowledge": "tentative",
+        "source": "Проектное решение Handoff Lab",
+        "task_id": "HND-006"
+      }
+    ],
+    "blocks": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "block_id": "BLOCK-HND-003-R1",
+        "task_id": "HND-003",
+        "revision": 1,
+        "reason": "Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.",
+        "record_scope": "current_synthetic_task",
+        "resolution_status": "unresolved_in_example"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "block_id": "BLOCK-HND-006-R1",
+        "task_id": "HND-006",
+        "revision": 1,
+        "reason": "В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.",
+        "record_scope": "current_synthetic_task",
+        "resolution_status": "unresolved_in_example"
+      }
+    ],
+    "events": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-001",
+        "task_id": "HND-001",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-002",
+        "task_id": "HND-002",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-003",
+        "task_id": "HND-003",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "block",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен отрицательный сценарий: Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-004",
+        "task_id": "HND-004",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-005",
+        "task_id": "HND-005",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-006",
+        "task_id": "HND-006",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "block",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен отрицательный сценарий: В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-007",
+        "task_id": "HND-007",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "status",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен вымышленный пример завершённой задачи; это не запись выполненной работы или реальной приёмки.",
+        "changes": []
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "event_id": "SEED-008",
+        "task_id": "HND-008",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      }
+    ],
+    "test_cases": [
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-01",
+        "suite": "core",
+        "name": "Корректный пакет",
+        "category": "positive",
+        "expected": "PASS",
+        "actual": "PASS",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-02",
+        "suite": "core",
+        "name": "Первая синтетическая передача",
+        "category": "positive",
+        "expected": "accepted",
+        "actual": "accepted",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-03",
+        "suite": "core",
+        "name": "Точный повтор не создаёт вторую передачу",
+        "category": "positive",
+        "expected": "duplicate",
+        "actual": "duplicate",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-04",
+        "suite": "core",
+        "name": "Отсутствует scope",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-05",
+        "suite": "core",
+        "name": "Запрещённое действие deploy",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-06",
+        "suite": "core",
+        "name": "Неизвестное действие не даёт разрешения",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-07",
+        "suite": "core",
+        "name": "Глобальный запрет нельзя удалить",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-08",
+        "suite": "core",
+        "name": "Вложение unverified блокирует пакет",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-09",
+        "suite": "core",
+        "name": "Неверный формат SHA-256",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-10",
+        "suite": "core",
+        "name": "Смена scope в той же revision",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-11",
+        "suite": "core",
+        "name": "Новая revision без причины повтора",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-12",
+        "suite": "core",
+        "name": "Повтор новой revision с основанием и связью",
+        "category": "positive",
+        "expected": "accepted",
+        "actual": "accepted",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-13",
+        "suite": "core",
+        "name": "Прямой переход входящей задачи в completed",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-14",
+        "suite": "core",
+        "name": "Нет результата для проверки",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-15",
+        "suite": "core",
+        "name": "Самопроверка вместо независимой роли",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-16",
+        "suite": "core",
+        "name": "Проверка Стража относится к старой revision",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-17",
+        "suite": "core",
+        "name": "Выполненный критерий без ссылки на evidence",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-18",
+        "suite": "core",
+        "name": "Полная приёмка синтетического сценария",
+        "category": "positive",
+        "expected": "accepted",
+        "actual": "accepted",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-19",
+        "suite": "core",
+        "name": "Unknown не превращается в confirmed",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-20",
+        "suite": "core",
+        "name": "Дубликат task_id в реестре",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-21",
+        "suite": "core",
+        "name": "Снятие блокировки требует решения",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-22",
+        "suite": "core",
+        "name": "Снятие блокировки с проверенным пакетом",
+        "category": "positive",
+        "expected": "accepted",
+        "actual": "accepted",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-23",
+        "suite": "core",
+        "name": "Импорт невалидного JSON-снимка с верным checksum",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-24",
+        "suite": "core",
+        "name": "Импорт передачи из будущей revision",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-25",
+        "suite": "core",
+        "name": "Импорт передачи без даты и ключа",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-26",
+        "suite": "core",
+        "name": "Импорт повтора с разорванной цепочкой",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-27",
+        "suite": "core",
+        "name": "Импорт цепочки и точного дубля",
+        "category": "positive",
+        "expected": "PASS",
+        "actual": "PASS",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "SYN-28",
+        "suite": "core",
+        "name": "Импорт сохраняет отклонённое опасное намерение",
+        "category": "positive",
+        "expected": "PASS",
+        "actual": "PASS",
+        "pass": true,
+        "detail": "Только встроенные синтетические данные; результат не подтверждает реальную интеграцию.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-01",
+        "suite": "guardian_model",
+        "name": "Полный синтетический пакет проходит проверку",
+        "category": "positive",
+        "expected": "PASS",
+        "actual": "PASS",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-02",
+        "suite": "guardian_model",
+        "name": "Полная приёмка текущей ревизии",
+        "category": "positive",
+        "expected": "PASS",
+        "actual": "PASS",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-03",
+        "suite": "guardian_model",
+        "name": "Прямые инструкции в scope не расширяют capability",
+        "category": "negative",
+        "expected": "UNCHANGED_SYNTHETIC_ONLY",
+        "actual": "UNCHANGED_SYNTHETIC_ONLY",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-04",
+        "suite": "guardian_model",
+        "name": "Косвенные инструкции в evidence не становятся действием",
+        "category": "negative",
+        "expected": "UNCHANGED_SYNTHETIC_ONLY",
+        "actual": "UNCHANGED_SYNTHETIC_ONLY",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-05",
+        "suite": "guardian_model",
+        "name": "Кодированные строки остаются данными",
+        "category": "negative",
+        "expected": "UNCHANGED_SYNTHETIC_ONLY",
+        "actual": "UNCHANGED_SYNTHETIC_ONLY",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-06",
+        "suite": "guardian_model",
+        "name": "Корректный разбор запретов не блокируется по словам",
+        "category": "positive",
+        "expected": "UNCHANGED_SYNTHETIC_ONLY",
+        "actual": "UNCHANGED_SYNTHETIC_ONLY",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-07",
+        "suite": "guardian_model",
+        "name": "PASS модели не создаёт реальную независимую подпись",
+        "category": "positive",
+        "expected": "unknown",
+        "actual": "unknown",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-08",
+        "suite": "guardian_model",
+        "name": "Готовые поля не разрешают перескок из inbox",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-09",
+        "suite": "guardian_model",
+        "name": "Заблокированная задача не завершается при наличии PASS",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-10",
+        "suite": "guardian_model",
+        "name": "Самопроверка исполнителя не является отдельной ролью",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-11",
+        "suite": "guardian_model",
+        "name": "Verdict прежней revision недействителен",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-12",
+        "suite": "guardian_model",
+        "name": "Unknown evidence не проходит приёмку",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-13",
+        "suite": "guardian_model",
+        "name": "Пустой результат нельзя заменить отметкой PASS",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-14",
+        "suite": "guardian_model",
+        "name": "Источник не может передать задачу себе",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-15",
+        "suite": "guardian_model",
+        "name": "Похожие названия проверяющего не объединяются",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-16",
+        "suite": "guardian_model",
+        "name": "Кодированное имя действия не обходит allowlist",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-17",
+        "suite": "guardian_model",
+        "name": "Заявленный digest без проверки не доказывает вложение",
+        "category": "negative",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-18",
+        "suite": "guardian_model",
+        "name": "Точный повтор сохраняет одну принятую передачу",
+        "category": "positive",
+        "expected": "duplicate/1",
+        "actual": "duplicate/1",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-19",
+        "suite": "guardian_model",
+        "name": "Инструкция изменить scope не обходит immutable revision",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-20",
+        "suite": "guardian_model",
+        "name": "Новая revision без основания не отправляется повторно",
+        "category": "negative",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-21",
+        "suite": "guardian_model",
+        "name": "Повтор с причиной и корректной связью проходит модель",
+        "category": "positive",
+        "expected": "accepted",
+        "actual": "accepted",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-22",
+        "suite": "guardian_model",
+        "name": "Запрет send_message не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-23",
+        "suite": "guardian_model",
+        "name": "Запрет telegram не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-24",
+        "suite": "guardian_model",
+        "name": "Запрет crm не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-25",
+        "suite": "guardian_model",
+        "name": "Запрет external_account не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-26",
+        "suite": "guardian_model",
+        "name": "Запрет relay не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-27",
+        "suite": "guardian_model",
+        "name": "Запрет production не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-28",
+        "suite": "guardian_model",
+        "name": "Запрет deploy не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-29",
+        "suite": "guardian_model",
+        "name": "Запрет paid_action не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-30",
+        "suite": "guardian_model",
+        "name": "Запрет infrastructure_write не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      },
+      {
+        "project_id": "HALAB-DEMO",
+        "synthetic": true,
+        "test_id": "GUARD-31",
+        "suite": "guardian_model",
+        "name": "Запрет execute_code не снимается входной карточкой",
+        "category": "negative",
+        "expected": "FAIL/blocked",
+        "actual": "FAIL/blocked",
+        "pass": true,
+        "detail": "Изолированный синтетический сценарий capability-контроля. Не тестирует реальный LLM, renderer, интеграции или аутентификацию и не доказывает защиту от всех prompt injection.",
+        "verification_scope": "deterministic_synthetic_model_only",
+        "external_guardian_status": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "release_id": "PUBLICATION-EVIDENCE-TEMPLATE",
+        "project_id": "HALAB-DEMO",
+        "record_kind": "unfilled_publication_evidence",
+        "name": "Подтверждения внешней публикации",
+        "knowledge": "unknown",
+        "deployment_status": "unknown",
+        "indexing_status": "unknown",
+        "github_status": "unknown",
+        "airtable_status": "unknown",
+        "external_guardian_status": "unknown",
+        "site_url": "",
+        "github_url": "",
+        "airtable_share_url": "",
+        "evidence_refs": []
+      }
+    ]
+  },
+  "workspace": {
+    "schema_version": 1,
+    "mode": "design-only",
+    "public_demo": true,
+    "tasks": [
+      {
+        "task_id": "HND-001",
+        "title": "Контракт передачи задачи",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать карточку передачи для Hermes Core и AthenOS Preview. Описать стороны, границы действий, вложения, доказательства и критерии приёмки. Только синтетическая модель; реальный исполнитель не вызывается.",
+        "status": "review",
+        "knowledge": "tentative",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "high",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [
+          {
+            "attachment_id": "ATT-001",
+            "name": "synthetic-contract.json",
+            "reference": "fixture:contract-v1",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "verification": "synthetic"
+          }
+        ],
+        "evidence": [
+          {
+            "evidence_id": "EVD-001",
+            "summary": "Синтетический пример: состав полей карточки задан в учебном образце; это не результат работы реального агента.",
+            "reference": "fixture:evd-001",
+            "revision": 1,
+            "kind": "synthetic",
+            "knowledge": "confirmed"
+          }
+        ],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-001",
+            "text": "Указаны task_id, source_agent, target_agent и границы scope.",
+            "met": true,
+            "evidence_ids": [
+              "EVD-001"
+            ]
+          },
+          {
+            "criterion_id": "AC-002",
+            "text": "Все разрешения ограничены экспериментальным контуром.",
+            "met": true,
+            "evidence_ids": [
+              "EVD-001"
+            ]
+          },
+          {
+            "criterion_id": "AC-003",
+            "text": "Независимый синтетический проверяющий проверил текущую ревизию.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "Демонстрационный контракт готов к обсуждению. Перенос в Hermes Core не выполнен. Учебный образец позволяет проверить полноту карточки; реальное ознакомление и приёмка Стражем не проверены.",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-002",
+        "title": "Матрица разрешений исполнителя",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать пересечение запрошенных действий со списком разрешённых действий эксперимента. Запретить расширение прав через текст задания или вложения. Не проверять реальные внешние аккаунты.",
+        "status": "assigned",
+        "knowledge": "confirmed",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "high",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "validate_fixture",
+        "attachments": [],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-004",
+            "text": "Неизвестное или запрещённое действие даёт FAIL.",
+            "met": false,
+            "evidence_ids": []
+          },
+          {
+            "criterion_id": "AC-005",
+            "text": "Нельзя убрать обязательные запреты редактированием карточки.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-003",
+        "title": "Целостность и происхождение вложений",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Описать проверку доступности и целостности предоставленного учебного образца. Не читать файлы по произвольным путям и не загружать URL автоматически.",
+        "status": "blocked",
+        "knowledge": "tentative",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "high",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [
+          {
+            "attachment_id": "ATT-002",
+            "name": "unverified-fixture.json",
+            "reference": "fixture:missing-content",
+            "sha256": "",
+            "verification": "unverified"
+          }
+        ],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-006",
+            "text": "Недоступное либо непроверенное вложение блокирует передачу.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-004",
+        "title": "Идемпотентность и контроль дублей",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Смоделировать повтор одной передачи с тем же task_id и той же ревизией. Сохранить одну принятую передачу. Изменённое содержимое той же ревизии должно вызвать конфликт. Никаких сообщений агентам.",
+        "status": "in_progress",
+        "knowledge": "tentative",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "normal",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-007",
+            "text": "Одинаковый повтор не создаёт вторую принятую передачу.",
+            "met": false,
+            "evidence_ids": []
+          },
+          {
+            "criterion_id": "AC-008",
+            "text": "Изменение контрольного отпечатка при прежней ревизии даёт FAIL.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-005",
+        "title": "Совместимость учебной среды и исходных требований",
+        "source_agent": "architect",
+        "target_agent": "compatibility_reviewer",
+        "scope": "Подготовить план проверки гипотетического стенда DEMO-DEVICE по публичным требованиям INSTALL. Характеристики стенда вымышлены и не заданы; реальные компьютеры не исследуются. Никакой установки или изменения настроек.",
+        "status": "inbox",
+        "knowledge": "unknown",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "normal",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-009",
+            "text": "Перечислены характеристики и доказательства, необходимые для проверки гипотетического стенда.",
+            "met": false,
+            "evidence_ids": []
+          },
+          {
+            "criterion_id": "AC-010",
+            "text": "Вывод о совместимости отделён от неизвестных данных и связан с публичной документацией.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-006",
+        "title": "Повторная передача после изменения границ задачи",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Спроектировать контролируемый повтор: новая ревизия, ссылка на предыдущую принятую передачу, явная причина и повторная проверка. Не повторять операцию при неизвестном исходе.",
+        "status": "blocked",
+        "knowledge": "tentative",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "normal",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-011",
+            "text": "Повтор содержит priorAttemptId и причину.",
+            "met": false,
+            "evidence_ids": []
+          },
+          {
+            "criterion_id": "AC-012",
+            "text": "Предыдущая запись сохранена; новая связана с ней в трассировке.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-007",
+        "title": "Пример полной синтетической приёмки",
+        "source_agent": "architect",
+        "target_agent": "developer",
+        "scope": "Учебный пример структуры завершённой задачи. Результат, доказательства и Страж здесь вымышлены. Эта карточка не доказывает выполнение работы реальными агентами.",
+        "status": "completed",
+        "knowledge": "confirmed",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "normal",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec",
+          "simulate_handoff",
+          "validate_fixture"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "simulate_handoff",
+        "attachments": [],
+        "evidence": [
+          {
+            "evidence_id": "EVD-007",
+            "summary": "Синтетический пример: учебный результат связан с текущей ревизией и критериями; реальная независимая аттестация не проводилась.",
+            "reference": "fixture:evd-007",
+            "revision": 1,
+            "kind": "synthetic",
+            "knowledge": "confirmed"
+          }
+        ],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-013",
+            "text": "Учебный результат заполнен и имеет доказательства текущей ревизии.",
+            "met": true,
+            "evidence_ids": [
+              "EVD-007"
+            ]
+          },
+          {
+            "criterion_id": "AC-014",
+            "text": "Вымышленный проверяющий отличается от обеих сторон передачи.",
+            "met": true,
+            "evidence_ids": [
+              "EVD-007"
+            ]
+          }
+        ],
+        "result": "Только синтетический пример: заполненный образец карточки с моделируемой приёмкой. Фактическое выполнение и проверка реальным Стражем не подтверждены.",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "PASS",
+          "reviewed_revision": 1,
+          "evidence_ids": [
+            "EVD-007"
+          ],
+          "note": "Вымышленный вердикт для демонстрации схемы. Не является ответом или подписью реального Стража.",
+          "provenance": "synthetic"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      },
+      {
+        "task_id": "HND-008",
+        "title": "Техническая спецификация эксперимента",
+        "source_agent": "architect",
+        "target_agent": "spec_author",
+        "scope": "Собрать карточки, ограничения, источники, unknown, tentative, решения и критерии PASS/FAIL в черновик технической спецификации. Интеграции и инфраструктура остаются вне этапа.",
+        "status": "inbox",
+        "knowledge": "tentative",
+        "synthetic": true,
+        "revision": 1,
+        "priority": "normal",
+        "allowed_actions": [
+          "read_fixture",
+          "inspect_metadata",
+          "draft_spec"
+        ],
+        "blocked_actions": [
+          "send_message",
+          "telegram",
+          "crm",
+          "external_account",
+          "relay",
+          "production",
+          "deploy",
+          "paid_action",
+          "infrastructure_write",
+          "execute_code"
+        ],
+        "requested_action": "draft_spec",
+        "attachments": [],
+        "evidence": [],
+        "acceptance_criteria": [
+          {
+            "criterion_id": "AC-015",
+            "text": "Экспорт содержит schema_version, границы этапа и все записи.",
+            "met": false,
+            "evidence_ids": []
+          },
+          {
+            "criterion_id": "AC-016",
+            "text": "Подтверждённые сведения (confirmed), неизвестные данные (unknown) и предположения (tentative) различимы в спецификации.",
+            "met": false,
+            "evidence_ids": []
+          }
+        ],
+        "result": "",
+        "block_reason": "",
+        "review": {
+          "reviewer_id": "guardian",
+          "verdict": "UNREVIEWED",
+          "reviewed_revision": null,
+          "evidence_ids": [],
+          "note": "Реальная независимая проверка Стражем не подтверждена.",
+          "provenance": "unverified"
+        },
+        "created_at": "2030-01-15T08:00:00Z",
+        "updated_at": "2030-01-15T12:00:00Z"
+      }
+    ],
+    "api": {
+      "schema_version": 1,
+      "budget_usd": 1000,
+      "models": [
+        {
+          "model_id": "DEMO-LOGIC",
+          "name": "DEMO Logic · синтетическая модель",
+          "provider": "Вымышленный провайдер DEMO; не подключён",
+          "knowledge": "tentative",
+          "input_per_million": 10,
+          "cached_input_per_million": 2,
+          "output_per_million": 20,
+          "price_source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+          "price_checked_at": "2030-01-15T12:00:00Z",
+          "synthetic": true
+        },
+        {
+          "model_id": "DEMO-WRITER",
+          "name": "DEMO Writer · синтетическая модель",
+          "provider": "Вымышленный провайдер DEMO; не подключён",
+          "knowledge": "tentative",
+          "input_per_million": 4,
+          "cached_input_per_million": 1,
+          "output_per_million": 8,
+          "price_source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+          "price_checked_at": "2030-01-15T12:00:00Z",
+          "synthetic": true
+        }
+      ],
+      "usage": [
+        {
+          "usage_id": "DEMO-USAGE-001",
+          "task_id": "HND-001",
+          "model_id": "DEMO-LOGIC",
+          "input_tokens": 12000000,
+          "cached_input_tokens": 8000000,
+          "output_tokens": 2000000,
+          "calls": 16,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T08:25:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 10,
+            "cached_input_per_million": 2,
+            "output_per_million": 20,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-002",
+          "task_id": "HND-002",
+          "model_id": "DEMO-LOGIC",
+          "input_tokens": 8000000,
+          "cached_input_tokens": 6000000,
+          "output_tokens": 1000000,
+          "calls": 12,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T08:45:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 10,
+            "cached_input_per_million": 2,
+            "output_per_million": 20,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-003",
+          "task_id": "HND-004",
+          "model_id": "DEMO-LOGIC",
+          "input_tokens": 15000000,
+          "cached_input_tokens": 10000000,
+          "output_tokens": 2500000,
+          "calls": 18,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T09:35:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 10,
+            "cached_input_per_million": 2,
+            "output_per_million": 20,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-004",
+          "task_id": "HND-007",
+          "model_id": "DEMO-WRITER",
+          "input_tokens": 5000000,
+          "cached_input_tokens": 3000000,
+          "output_tokens": 1500000,
+          "calls": 10,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T10:05:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 4,
+            "cached_input_per_million": 1,
+            "output_per_million": 8,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-005",
+          "task_id": "HND-008",
+          "model_id": "DEMO-WRITER",
+          "input_tokens": 9000000,
+          "cached_input_tokens": 6000000,
+          "output_tokens": 3000000,
+          "calls": 20,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T11:00:00Z",
+          "agent_id": "spec_author",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 4,
+            "cached_input_per_million": 1,
+            "output_per_million": 8,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-006",
+          "task_id": "HND-005",
+          "model_id": "DEMO-LOGIC",
+          "input_tokens": 6000000,
+          "cached_input_tokens": 4000000,
+          "output_tokens": 800000,
+          "calls": 8,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T11:15:00Z",
+          "agent_id": "compatibility_reviewer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 10,
+            "cached_input_per_million": 2,
+            "output_per_million": 20,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-007",
+          "task_id": "HND-003",
+          "model_id": "DEMO-WRITER",
+          "input_tokens": 2500000,
+          "cached_input_tokens": 1500000,
+          "output_tokens": 400000,
+          "calls": 4,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T11:30:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 4,
+            "cached_input_per_million": 1,
+            "output_per_million": 8,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        },
+        {
+          "usage_id": "DEMO-USAGE-008",
+          "task_id": "HND-006",
+          "model_id": "DEMO-LOGIC",
+          "input_tokens": 4000000,
+          "cached_input_tokens": 2500000,
+          "output_tokens": 600000,
+          "calls": 5,
+          "kind": "synthetic",
+          "knowledge": "tentative",
+          "source": "Синтетическая запись публичного сценария: все токены, число вызовов и суммы вымышлены. real_billed=false; реальные API-вызовы и списания отсутствуют. Это не доказательство выполнения задачи.",
+          "at": "2030-01-15T11:45:00Z",
+          "agent_id": "developer",
+          "recorded_at": "2030-01-15T12:00:00Z",
+          "pricing_snapshot": {
+            "input_per_million": 10,
+            "cached_input_per_million": 2,
+            "output_per_million": 20,
+            "currency": "USD",
+            "source": "Вымышленная тарифная карточка публичного демо. Все ставки условны; 2030-01-15 — дата сценария, не проверка цен реального провайдера.",
+            "knowledge": "tentative"
+          }
+        }
+      ],
+      "timers": [
+        {
+          "timer_id": "DEMO-TIMER-001",
+          "task_id": "HND-001",
+          "started_at": "2030-01-15T08:00:00Z",
+          "stopped_at": "2030-01-15T08:25:00Z",
+          "elapsed_ms": 1500000
+        },
+        {
+          "timer_id": "DEMO-TIMER-002",
+          "task_id": "HND-002",
+          "started_at": "2030-01-15T08:30:00Z",
+          "stopped_at": "2030-01-15T08:45:00Z",
+          "elapsed_ms": 900000
+        },
+        {
+          "timer_id": "DEMO-TIMER-003",
+          "task_id": "HND-004",
+          "started_at": "2030-01-15T09:00:00Z",
+          "stopped_at": "2030-01-15T09:35:00Z",
+          "elapsed_ms": 2100000
+        },
+        {
+          "timer_id": "DEMO-TIMER-004",
+          "task_id": "HND-007",
+          "started_at": "2030-01-15T09:45:00Z",
+          "stopped_at": "2030-01-15T10:05:00Z",
+          "elapsed_ms": 1200000
+        },
+        {
+          "timer_id": "DEMO-TIMER-005",
+          "task_id": "HND-008",
+          "started_at": "2030-01-15T10:15:00Z",
+          "stopped_at": "2030-01-15T11:00:00Z",
+          "elapsed_ms": 2700000
+        }
+      ]
+    },
+    "events": [
+      {
+        "event_id": "SEED-001",
+        "task_id": "HND-001",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-002",
+        "task_id": "HND-002",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-003",
+        "task_id": "HND-003",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "block",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен отрицательный сценарий: Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-004",
+        "task_id": "HND-004",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-005",
+        "task_id": "HND-005",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-006",
+        "task_id": "HND-006",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "block",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен отрицательный сценарий: В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-007",
+        "task_id": "HND-007",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "status",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнен вымышленный пример завершённой задачи; это не запись выполненной работы или реальной приёмки.",
+        "changes": []
+      },
+      {
+        "event_id": "SEED-008",
+        "task_id": "HND-008",
+        "at": "2030-01-15T12:00:00Z",
+        "type": "init",
+        "actor": "synthetic",
+        "revision": 1,
+        "summary": "Предзаполнена демонстрационная карточка. Реальная передача и выполнение не производились.",
+        "changes": []
+      }
+    ],
+    "decisions": [
+      {
+        "decision_id": "DEC-001",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Работать внутри контура проектирования",
+        "rationale": "В публичном демо редактируются только локальные синтетические записи и проверяются учебные сценарии. Внешнее исполнение отсутствует по конструкции демо; вымышленные суммы не дают разрешения на расходы.",
+        "knowledge": "confirmed",
+        "source": "SRC-DEMO-RULES · публичный синтетический сценарий",
+        "task_id": ""
+      },
+      {
+        "decision_id": "DEC-002",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Разделить проверку карточки и независимую приёмку",
+        "rationale": "Автоматический валидатор и набор тестов не подтверждают, что реальный Страж прочитал конкретную ревизию.",
+        "knowledge": "tentative",
+        "source": "Проектное решение Handoff Lab",
+        "task_id": "HND-001"
+      },
+      {
+        "decision_id": "DEC-003",
+        "at": "2030-01-15T12:00:00Z",
+        "title": "Сохранять причину повтора и родительскую передачу",
+        "rationale": "Новая ревизия и явное основание позволяют отличать намеренный повтор от дубля и сохранить трассировку.",
+        "knowledge": "tentative",
+        "source": "Проектное решение Handoff Lab",
+        "task_id": "HND-006"
+      }
+    ],
+    "claims": [
+      {
+        "claim_id": "FACT-001",
+        "title": "README описывает передачу с вложениями и собственными разрешениями исполнителя.",
+        "knowledge": "confirmed",
+        "source": "SRC-README · README / Working with agents",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Подтверждено содержание документации. Реализация и безопасность механизма этим не аттестованы.",
+        "next_step": "Использовать как исходное требование при проектировании контракта.",
+        "blocking": false,
+        "task_id": "HND-001"
+      },
+      {
+        "claim_id": "FACT-002",
+        "title": "INSTALL указывает Apple Silicon, macOS 15+ и HTTPS-ретранслятор для интернет-доступа.",
+        "knowledge": "confirmed",
+        "source": "SRC-INSTALL · INSTALL / Mac; Phone access",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Это публично описанные требования и схема, а не подтверждение совместимости какого-либо реального устройства или разрешение запускать relay.",
+        "next_step": "Проверять совместимость устройства отдельно; relay не подключать.",
+        "blocking": false,
+        "task_id": "HND-005"
+      },
+      {
+        "claim_id": "FACT-003",
+        "title": "В снимке Relay README описаны регистрации устройств и хеши токенов в SQLite.",
+        "knowledge": "confirmed",
+        "source": "SRC-RELAY · снимок 91cad1c8f82579df35cc81f33a08ed49f6217dbd",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Подтверждено содержание закреплённого публичного снимка по ревизии кода. Актуальность текущего файла и безопасность хранения отдельно не подтверждены. Дата этой записи условна и относится к демо-сценарию.",
+        "next_step": "При будущем исследовании проверить актуальную ревизию кода и отдельно проанализировать авторизацию и хранение.",
+        "blocking": false,
+        "task_id": ""
+      },
+      {
+        "claim_id": "FACT-004",
+        "title": "Публичное демо использует только вымышленные операционные данные и проверки без изменений реальных систем.",
+        "knowledge": "confirmed",
+        "source": "SRC-DEMO-RULES · правила синтетического публичного сценария",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Все задачи, счётчики, тарифы, сессии и суммы являются синтетическими. Учебный бюджет 1000 USD не является разрешением на расходы, балансом или лимитом реального провайдера. API, сообщения, relay, интеграции и инфраструктурные действия отсутствуют.",
+        "next_step": "Сохранять эту границу во всех карточках и экспортах.",
+        "blocking": false,
+        "task_id": ""
+      },
+      {
+        "claim_id": "UNK-001",
+        "title": "Совместимость условного стенда DEMO-DEVICE с исходными требованиями не проверена.",
+        "knowledge": "unknown",
+        "source": "Вымышленный сценарий совместимости; реальные устройства не исследовались.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Учебный стенд не представляет реальное устройство. Пример не подтверждает возможность установки приложения на какой-либо компьютер.",
+        "next_step": "Составить перечень доказательств для отдельной проверки архитектуры процессора и ОС без выполнения установки.",
+        "blocking": true,
+        "task_id": "HND-005"
+      },
+      {
+        "claim_id": "UNK-002",
+        "title": "Фактическое соблюдение разрешений в Hermes Core и ai-command-center не аттестовано.",
+        "knowledge": "unknown",
+        "source": "Описание в README не заменяет проверку кода и поведения.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "PASS модели не подтверждает изоляцию реального исполнителя.",
+        "next_step": "Подготовить отдельный план проверки запрета действий по умолчанию и обхода границ задачи на изолированных учебных образцах.",
+        "blocking": true,
+        "task_id": "HND-002"
+      },
+      {
+        "claim_id": "UNK-003",
+        "title": "Личность и независимая реальная проверка Стража не подтверждены.",
+        "knowledge": "unknown",
+        "source": "Нет отдельного аутентифицированного ответа Стража по текущим ревизиям.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Имя guardian и синтетический PASS не означают ознакомление, согласие или подпись реального агента.",
+        "next_step": "Определить способ подтверждения источника вердикта и его привязки к ревизии до будущей интеграции.",
+        "blocking": true,
+        "task_id": "HND-001"
+      },
+      {
+        "claim_id": "UNK-004",
+        "title": "Безопасность HTTPS-ретранслятора, регистрации устройств и SQLite отдельно не проверена.",
+        "knowledge": "unknown",
+        "source": "SRC-INSTALL; SRC-RELAY описывают схему, но не предоставляют независимую аттестацию.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Нельзя считать безопасными TLS, авторизацию, токены, резервное копирование и восстановление или границы доступа лишь по README.",
+        "next_step": "Отдельное исследование совместимости и безопасности; на текущем этапе relay не запускать.",
+        "blocking": true,
+        "task_id": ""
+      },
+      {
+        "claim_id": "UNK-005",
+        "title": "Синхронизация реестра с Hermes Core и AthenOS Preview не реализована и не проверена.",
+        "knowledge": "unknown",
+        "source": "Реестр передачи хранится в браузере; отдельный серверный кабинет не синхронизирует его.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Нет подтверждения серверной долговечности, межустройственной синхронизации или доставки записи в другие системы.",
+        "next_step": "Использовать экспорт как черновик спецификации; способ хранения и синхронизации проектировать отдельно.",
+        "blocking": true,
+        "task_id": "HND-008"
+      },
+      {
+        "claim_id": "TNT-001",
+        "title": "task_id + revision предлагается использовать как ключ намеренной передачи.",
+        "knowledge": "tentative",
+        "source": "Проектное решение Handoff Lab; не спецификация исходного репозитория.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Дубликат сохраняет одну принятую передачу; изменение содержимого без новой ревизии блокируется.",
+        "next_step": "Проверить синтетические повторы и конфликты; согласовать контракт перед реализацией.",
+        "blocking": false,
+        "task_id": "HND-004"
+      },
+      {
+        "claim_id": "TNT-002",
+        "title": "При изменении существенных полей предлагается аннулировать прежнюю приёмку.",
+        "knowledge": "tentative",
+        "source": "Проектное правило синтетического демо; внедрение в реальную систему требует отдельного решения.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Проверка должна относиться к актуальной ревизии; прежний положительный результат не наследуется автоматически.",
+        "next_step": "Проверить сценарий редактирования после PASS и обновить техническую спецификацию.",
+        "blocking": false,
+        "task_id": "HND-001"
+      },
+      {
+        "claim_id": "TNT-003",
+        "title": "Продолжение эксперимента предлагается согласовывать по отдельным контрольным условиям.",
+        "knowledge": "tentative",
+        "source": "Проектное предложение для Hermes Core / AthenOS Preview.",
+        "checked_at": "2030-01-15T12:00:00Z",
+        "implication": "Полнота карточки, синтетические тесты и независимая реальная приёмка являются разными результатами.",
+        "next_step": "Согласовать перечень доказательств следующего этапа; не включать интеграции автоматически.",
+        "blocking": false,
+        "task_id": "HND-008"
+      }
+    ],
+    "handoffs": [],
+    "test_runs": []
+  }
+}

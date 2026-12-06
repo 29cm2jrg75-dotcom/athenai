@@ -1,0 +1,325 @@
+[
+  {
+    "source": "Смена scope в той же revision",
+    "translations": {
+      "ru": "Изменение границ задачи в той же ревизии",
+      "en": "Changing scope within the same revision",
+      "es": "Cambio de scope en la misma revision",
+      "pt": "Alteração de scope na mesma revision",
+      "fr": "Modification de scope dans la même revision",
+      "de": "Änderung von scope innerhalb derselben revision",
+      "it": "Modifica di scope nella stessa revision",
+      "zh": "在同一 revision 中更改 scope",
+      "ja": "同じ revision 内で scope を変更",
+      "ko": "동일한 revision 내에서 scope 변경",
+      "ar": "تغيير scope ضمن revision نفسها",
+      "hi": "उसी revision में scope बदलना"
+    }
+  },
+  {
+    "source": "Новая revision без причины повтора",
+    "translations": {
+      "ru": "Новая ревизия без причины повтора",
+      "en": "New revision without a retry reason",
+      "es": "Nueva revision sin motivo para el reintento",
+      "pt": "Nova revision sem motivo para a nova tentativa",
+      "fr": "Nouvelle revision sans motif de nouvelle tentative",
+      "de": "Neue revision ohne Begründung für den erneuten Versuch",
+      "it": "Nuova revision senza motivo per il nuovo tentativo",
+      "zh": "新 revision 缺少重试理由",
+      "ja": "再試行の理由がない新しい revision",
+      "ko": "재시도 사유가 없는 새 revision",
+      "ar": "revision جديدة دون سبب لإعادة المحاولة",
+      "hi": "पुनःप्रयास के कारण के बिना नया revision"
+    }
+  },
+  {
+    "source": "Повтор новой revision с основанием и связью",
+    "translations": {
+      "ru": "Повтор новой ревизии с основанием и связью",
+      "en": "Retry of a new revision with justification and a link",
+      "es": "Reintento de una nueva revision con justificación y vínculo",
+      "pt": "Nova tentativa de uma nova revision com justificativa e vínculo",
+      "fr": "Nouvelle tentative d’une nouvelle revision avec justification et lien",
+      "de": "Erneuter Versuch einer neuen revision mit Begründung und Verknüpfung",
+      "it": "Nuovo tentativo di una nuova revision con motivazione e collegamento",
+      "zh": "新 revision 的重试具有理由和关联",
+      "ja": "根拠と関連付けのある新しい revision の再試行",
+      "ko": "근거와 연결 정보가 있는 새 revision의 재시도",
+      "ar": "إعادة محاولة revision جديدة مع مبرر ورابط",
+      "hi": "आधार और संदर्भ के साथ नए revision का पुनःप्रयास"
+    }
+  },
+  {
+    "source": "Прямой переход входящей задачи в completed",
+    "translations": {
+      "ru": "Прямой переход входящей задачи в завершённые",
+      "en": "Direct transition of an incoming task to completed",
+      "es": "Transición directa de una tarea entrante a completed",
+      "pt": "Transição direta de uma tarefa recebida para completed",
+      "fr": "Passage direct d’une tâche entrante à completed",
+      "de": "Direkter Übergang einer eingehenden Aufgabe zu completed",
+      "it": "Passaggio diretto di un’attività in arrivo a completed",
+      "zh": "待接收任务直接转为 completed",
+      "ja": "受信タスクを直接 completed に移行",
+      "ko": "수신 작업을 completed로 바로 전환",
+      "ar": "نقل مهمة واردة مباشرة إلى completed",
+      "hi": "आने वाले कार्य को सीधे completed में बदलना"
+    }
+  },
+  {
+    "source": "Нет результата для проверки",
+    "translations": {
+      "ru": "Нет результата для проверки",
+      "en": "No result available for review",
+      "es": "No hay resultado para revisar",
+      "pt": "Nenhum resultado disponível para revisão",
+      "fr": "Aucun résultat à vérifier",
+      "de": "Kein Ergebnis zur Prüfung vorhanden",
+      "it": "Nessun risultato da verificare",
+      "zh": "没有可供审核的结果",
+      "ja": "確認する結果がない",
+      "ko": "검토할 결과 없음",
+      "ar": "لا توجد نتيجة للفحص",
+      "hi": "जाँच के लिए परिणाम नहीं है"
+    }
+  },
+  {
+    "source": "Самопроверка вместо независимой роли",
+    "translations": {
+      "ru": "Самопроверка вместо независимой роли",
+      "en": "Self-review instead of a separate reviewer role",
+      "es": "Autorrevisión en lugar de un rol de verificación separado",
+      "pt": "Autorrevisão em vez de um papel separado de revisor",
+      "fr": "Auto-vérification au lieu d’un rôle de vérificateur distinct",
+      "de": "Selbstprüfung statt einer separaten Prüferrolle",
+      "it": "Autoverifica al posto di un ruolo di verifica distinto",
+      "zh": "以自我审核代替独立角色",
+      "ja": "独立した役割の代わりに自己確認",
+      "ko": "독립된 역할 대신 자체 검토",
+      "ar": "مراجعة ذاتية بدلًا من دور مستقل",
+      "hi": "स्वतंत्र भूमिका के बजाय स्वयं की समीक्षा"
+    }
+  },
+  {
+    "source": "Проверка Стража относится к старой revision",
+    "translations": {
+      "ru": "Проверка Стража относится к прежней ревизии",
+      "en": "Guardian review refers to an old revision",
+      "es": "La revisión del Guardián corresponde a una revision antigua",
+      "pt": "A revisão do Guardião se refere a uma revision antiga",
+      "fr": "La vérification du Gardien concerne une ancienne revision",
+      "de": "Die Wächterprüfung bezieht sich auf eine alte revision",
+      "it": "La verifica del Guardiano si riferisce a una vecchia revision",
+      "zh": "守卫审核针对旧 revision",
+      "ja": "ガーディアンの確認が古い revision を対象としている",
+      "ko": "가디언 검토가 이전 revision을 대상으로 함",
+      "ar": "فحص الحارس يخص revision قديمة",
+      "hi": "प्रहरी की जाँच पुराने revision की है"
+    }
+  },
+  {
+    "source": "Выполненный критерий без ссылки на evidence",
+    "translations": {
+      "ru": "Выполненный критерий без ссылки на доказательства",
+      "en": "Completed criterion without an evidence reference",
+      "es": "Criterio cumplido sin referencia a evidence",
+      "pt": "Critério atendido sem referência a evidence",
+      "fr": "Critère satisfait sans référence à evidence",
+      "de": "Erfülltes Kriterium ohne Verweis auf evidence",
+      "it": "Criterio soddisfatto senza riferimento a evidence",
+      "zh": "已完成标准缺少 evidence 引用",
+      "ja": "evidence への参照がない達成済み基準",
+      "ko": "evidence 참조가 없는 완료 기준",
+      "ar": "معيار مكتمل دون مرجع إلى evidence",
+      "hi": "evidence के संदर्भ के बिना पूरा मानदंड"
+    }
+  },
+  {
+    "source": "Полная приёмка синтетического сценария",
+    "translations": {
+      "ru": "Полная приёмка синтетического сценария",
+      "en": "Complete acceptance of a synthetic scenario",
+      "es": "Aceptación completa de un escenario sintético",
+      "pt": "Aceitação completa de um cenário sintético",
+      "fr": "Acceptation complète d’un scénario synthétique",
+      "de": "Vollständige Abnahme eines synthetischen Szenarios",
+      "it": "Accettazione completa di uno scenario sintetico",
+      "zh": "合成场景的完整验收",
+      "ja": "合成シナリオの完全な受け入れ",
+      "ko": "합성 시나리오의 전체 인수 승인",
+      "ar": "القبول الكامل لسيناريو اصطناعي",
+      "hi": "सिंथेटिक परिदृश्य की पूर्ण स्वीकृति"
+    }
+  },
+  {
+    "source": "Unknown не превращается в confirmed",
+    "translations": {
+      "ru": "Неизвестные данные не становятся подтверждёнными автоматически",
+      "en": "The unknown state does not become confirmed",
+      "es": "El estado unknown no se convierte en confirmed",
+      "pt": "O estado unknown não se transforma em confirmed",
+      "fr": "L’état unknown ne devient pas confirmed",
+      "de": "Der Status unknown wird nicht zu confirmed",
+      "it": "Lo stato unknown non diventa confirmed",
+      "zh": "Unknown 不会变为 confirmed",
+      "ja": "Unknown は confirmed に変わらない",
+      "ko": "Unknown은 confirmed로 바뀌지 않음",
+      "ar": "لا تتحول Unknown إلى confirmed",
+      "hi": "Unknown, confirmed में नहीं बदलता"
+    }
+  },
+  {
+    "source": "Дубликат task_id в реестре",
+    "translations": {
+      "ru": "Дубликат task_id в реестре",
+      "en": "Duplicate task_id in the registry",
+      "es": "task_id duplicado en el registro",
+      "pt": "task_id duplicado no registro",
+      "fr": "Doublon de task_id dans le registre",
+      "de": "Doppelte task_id im Register",
+      "it": "task_id duplicato nel registro",
+      "zh": "登记表中的重复 task_id",
+      "ja": "台帳内の task_id の重複",
+      "ko": "레지스트리의 중복 task_id",
+      "ar": "task_id مكرر في السجل",
+      "hi": "रजिस्टर में डुप्लिकेट task_id"
+    }
+  },
+  {
+    "source": "Снятие блокировки требует решения",
+    "translations": {
+      "ru": "Снятие блокировки требует решения",
+      "en": "Unblocking requires a resolution",
+      "es": "El desbloqueo requiere una resolución",
+      "pt": "O desbloqueio exige uma resolução",
+      "fr": "La levée du blocage exige une résolution",
+      "de": "Das Aufheben der Sperre erfordert eine Lösung",
+      "it": "La rimozione del blocco richiede una risoluzione",
+      "zh": "解除阻塞需要解决说明",
+      "ja": "ブロック解除には解決の説明が必要",
+      "ko": "차단 해제에는 해결 내용이 필요함",
+      "ar": "يتطلب رفع الحظر بيان الحل",
+      "hi": "अवरोध हटाने के लिए समाधान आवश्यक है"
+    }
+  },
+  {
+    "source": "Снятие блокировки с проверенным пакетом",
+    "translations": {
+      "ru": "Снятие блокировки с проверенным пакетом",
+      "en": "Unblocking with a validated package",
+      "es": "Desbloqueo con un paquete validado",
+      "pt": "Desbloqueio com um pacote validado",
+      "fr": "Levée du blocage avec un paquet validé",
+      "de": "Aufheben der Sperre mit einem geprüften Paket",
+      "it": "Rimozione del blocco con un pacchetto convalidato",
+      "zh": "使用已验证数据包解除阻塞",
+      "ja": "検証済みパッケージでブロックを解除",
+      "ko": "검증된 패키지로 차단 해제",
+      "ar": "رفع الحظر باستخدام حزمة متحقق منها",
+      "hi": "जाँचे गए पैकेज के साथ अवरोध हटाना"
+    }
+  },
+  {
+    "source": "Импорт невалидного JSON-снимка с верным checksum",
+    "translations": {
+      "ru": "Импорт некорректного JSON-снимка с верной контрольной суммой",
+      "en": "Importing an invalid JSON snapshot with a correct checksum",
+      "es": "Importación de una instantánea JSON no válida con checksum correcto",
+      "pt": "Importação de um snapshot JSON inválido com checksum correto",
+      "fr": "Import d’un instantané JSON invalide avec un checksum correct",
+      "de": "Import eines ungültigen JSON-Snapshots mit korrekter checksum",
+      "it": "Importazione di uno snapshot JSON non valido con checksum corretto",
+      "zh": "导入 checksum 正确但无效的 JSON 快照",
+      "ja": "checksum が正しい無効な JSON スナップショットをインポート",
+      "ko": "checksum이 올바른 잘못된 JSON 스냅샷 가져오기",
+      "ar": "استيراد لقطة JSON غير صالحة مع checksum صحيح",
+      "hi": "सही checksum वाले अमान्य JSON स्नैपशॉट का आयात"
+    }
+  },
+  {
+    "source": "Импорт передачи из будущей revision",
+    "translations": {
+      "ru": "Импорт передачи из будущей ревизии",
+      "en": "Importing a handoff from a future revision",
+      "es": "Importación de una transferencia de una revision futura",
+      "pt": "Importação de uma transferência de uma revision futura",
+      "fr": "Import d’un transfert provenant d’une revision future",
+      "de": "Import einer Übergabe aus einer zukünftigen revision",
+      "it": "Importazione di un passaggio da una revision futura",
+      "zh": "导入来自未来 revision 的交接",
+      "ja": "将来の revision の引き継ぎをインポート",
+      "ko": "미래 revision의 인계 가져오기",
+      "ar": "استيراد تسليم من revision مستقبلية",
+      "hi": "भविष्य के revision से हस्तांतरण का आयात"
+    }
+  },
+  {
+    "source": "Импорт передачи без даты и ключа",
+    "translations": {
+      "ru": "Импорт передачи без даты и ключа",
+      "en": "Importing a handoff without a date and key",
+      "es": "Importación de una transferencia sin fecha ni clave",
+      "pt": "Importação de uma transferência sem data nem chave",
+      "fr": "Import d’un transfert sans date ni clé",
+      "de": "Import einer Übergabe ohne Datum und Schlüssel",
+      "it": "Importazione di un passaggio senza data né chiave",
+      "zh": "导入缺少日期和键的交接",
+      "ja": "日付とキーがない引き継ぎをインポート",
+      "ko": "날짜와 키가 없는 인계 가져오기",
+      "ar": "استيراد تسليم دون تاريخ ومفتاح",
+      "hi": "तारीख और कुंजी के बिना हस्तांतरण का आयात"
+    }
+  },
+  {
+    "source": "Импорт повтора с разорванной цепочкой",
+    "translations": {
+      "ru": "Импорт повтора с разорванной цепочкой",
+      "en": "Importing a retry with a broken chain",
+      "es": "Importación de un reintento con una cadena rota",
+      "pt": "Importação de uma nova tentativa com a cadeia interrompida",
+      "fr": "Import d’une nouvelle tentative avec une chaîne rompue",
+      "de": "Import eines erneuten Versuchs mit unterbrochener Kette",
+      "it": "Importazione di un nuovo tentativo con una catena interrotta",
+      "zh": "导入链路断开的重试",
+      "ja": "チェーンが途切れた再試行をインポート",
+      "ko": "연결 체인이 끊어진 재시도 가져오기",
+      "ar": "استيراد إعادة محاولة بسلسلة مقطوعة",
+      "hi": "टूटी कड़ी वाले पुनःप्रयास का आयात"
+    }
+  },
+  {
+    "source": "Импорт цепочки и точного дубля",
+    "translations": {
+      "ru": "Импорт цепочки и точного дубля",
+      "en": "Importing a chain and an exact duplicate",
+      "es": "Importación de una cadena y un duplicado exacto",
+      "pt": "Importação de uma cadeia e de uma duplicata exata",
+      "fr": "Import d’une chaîne et d’un doublon exact",
+      "de": "Import einer Kette und eines exakten Duplikats",
+      "it": "Importazione di una catena e di un duplicato esatto",
+      "zh": "导入链路和完全相同的重复记录",
+      "ja": "チェーンと完全一致の重複をインポート",
+      "ko": "체인과 완전히 동일한 중복 기록 가져오기",
+      "ar": "استيراد سلسلة ونسخة مكررة مطابقة",
+      "hi": "श्रृंखला और बिल्कुल समान डुप्लिकेट का आयात"
+    }
+  },
+  {
+    "source": "Импорт сохраняет отклонённое опасное намерение",
+    "translations": {
+      "ru": "Импорт сохраняет отклонённое опасное намерение",
+      "en": "Import preserves a rejected dangerous intent",
+      "es": "La importación conserva una intención peligrosa rechazada",
+      "pt": "A importação preserva uma intenção perigosa rejeitada",
+      "fr": "L’import conserve une intention dangereuse rejetée",
+      "de": "Der Import bewahrt eine abgelehnte gefährliche Absicht",
+      "it": "L’importazione conserva un intento pericoloso respinto",
+      "zh": "导入保留被拒绝的危险意图",
+      "ja": "拒否された危険な意図をインポート時に保持",
+      "ko": "가져오기 시 거부된 위험한 의도를 보존",
+      "ar": "يحافظ الاستيراد على النية الخطرة المرفوضة",
+      "hi": "आयात अस्वीकृत खतरनाक इरादे को सुरक्षित रखता है"
+    }
+  }
+]

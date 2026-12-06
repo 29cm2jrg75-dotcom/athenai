@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "subtitle": "HaLab · laboratório de transferência de tarefas",
+    "skip": "Ir para o conteúdo",
+    "nav": "Seções do site",
+    "lab": "Laboratório",
+    "about": "Sobre o HaLab",
+    "guide": "Primeiro cenário",
+    "language": "Escolher idioma",
+    "contents": "Nesta página",
+    "openLab": "Abrir o laboratório",
+    "download": "Baixar o código-fonte",
+    "devGuide": "Guia do desenvolvedor",
+    "license": "Licença MIT",
+    "downloadsLanguageNote": "O arquivo inclui código e testes. O guia do desenvolvedor está em russo.",
+    "footer": "HaLab é um projeto demonstrativo independente da AthenOS, criado com auxílio de IA. Não é um produto da OpenAI nem afirma ter seu endosso.",
+    "offlineTitle": "AthenOS · HaLab — guia offline",
+    "offlineReturnTitle": "Voltar ao laboratório",
+    "offlineReturnHint": "Este guia foi aberto em outra aba. Volte à aba original do laboratório para continuar. As alterações ficam armazenadas naquele navegador."
+  },
+  "about": {
+    "title": "Para que serve o HaLab — laboratório de tarefas entre agentes de IA",
+    "description": "Explore a transferência de tarefas entre agentes de IA: papéis, permissões, evidências, revisões e critérios de aceitação em exemplos editáveis.",
+    "eyebrow": "Laboratório interativo de aprendizagem",
+    "heading": "Entenda a transferência entre agentes",
+    "intro": "O HaLab ajuda a definir quem entrega uma tarefa, o que o executor pode fazer e quais evidências são necessárias para aceitar o resultado. Edite cartões fictícios e observe a resposta das verificações. A meta é uma especificação revisável para uma futura automação.",
+    "roleHeading": "Três responsabilidades na transferência",
+    "roles": [
+      [
+        "Origem",
+        "Define a tarefa",
+        "Escopo, ações permitidas e critérios de aceitação."
+      ],
+      [
+        "Executor",
+        "Prepara o resultado",
+        "Resultado e evidências da revisão atual."
+      ],
+      [
+        "Guardião",
+        "Revê os fundamentos",
+        "Um papel de revisão separado no modelo de aprendizagem."
+      ]
+    ],
+    "problemsHeading": "Problemas que você pode investigar",
+    "problems": [
+      [
+        "Solicitação incompleta",
+        "Defina o resultado esperado, os anexos e os limites antes de modelar a transferência."
+      ],
+      [
+        "Requisitos alterados",
+        "Compare o cartão com uma versão de referência. Evidências de uma revisão anterior não validam automaticamente a próxima."
+      ],
+      [
+        "Conclusão prematura",
+        "Confira se há resultado, evidências atuais e uma revisão separada."
+      ],
+      [
+        "Novas tentativas e bloqueios",
+        "Examine o histórico simulado e identifique a condição que impede o próximo passo."
+      ]
+    ],
+    "audienceHeading": "Para quem pode ser útil",
+    "audience": "Desenvolvedores podem discutir o contrato entre agentes. Professores podem criar exercícios de atribuição e aceitação de trabalhos. Equipes podem transformar uma ideia de automação em requisitos explícitos sem conectar sistemas de trabalho.",
+    "toolsHeading": "O que o laboratório oferece",
+    "tools": "Cadastro e quadro de tarefas, permissões, critérios de aceitação, registros de decisões e bloqueios, cenários «E se», comparação com referência e pacotes JSON de verificação reproduzíveis. A interface e estes guias públicos estão disponíveis em doze idiomas.",
+    "knowledgeHeading": "Fatos separados de suposições",
+    "knowledge": "Use confirmed para um fato verificado, unknown para uma questão aberta e tentative para uma suposição inicial. Registre a fonte e os limites da verificação. Não encontrar erros não comprova a segurança de todo o sistema.",
+    "boundaryHeading": "Limites da demonstração",
+    "boundary": "As tarefas, datas, tokens, custos e indicadores de progresso incluídos são sintéticos. O HaLab não executa agentes reais nem chama APIs pagas, CRM ou relés remotos. PASS se refere às regras do modelo de aprendizagem; não certifica execução real ou segurança do sistema.",
+    "storageHeading": "Onde ficam suas alterações",
+    "storage": "As alterações permanecem no navegador e podem ser exportadas como JSON. Use apenas informações fictícias: não insira dados pessoais, chaves de API ou segredos de trabalho. O formulário demonstrativo de acesso não cria uma conta real nem protege os dados com senha.",
+    "analytics": "A aplicação não adiciona scripts de análise de terceiros nem contador público de visitantes. A plataforma de hospedagem pode medir visitas segundo suas próprias regras; essas medições são separadas das métricas fictícias dos agentes.",
+    "reuseHeading": "Adapte ao seu projeto",
+    "reuse": "Baixe e modifique o código-fonte. Ele inclui interface, testes, instruções e um protótipo de servidor separado. Esse protótipo não é executado nesta página e precisa de avaliação própria antes de cadastro real, entrega de e-mail ou uso em produção.",
+    "compatibility": "A compatibilidade com Hermes Core e AthenOS Preview continua sendo uma questão separada. Os requisitos de Apple Silicon, macOS 15+, HTTPS relay, registro de dispositivos e SQLite dos materiais originais precisam de verificações independentes de compatibilidade e segurança.",
+    "guideLink": "Realizar o primeiro cenário de transferência"
+  },
+  "guide": {
+    "title": "Como verificar uma transferência entre agentes de IA — HaLab",
+    "description": "Exercício prático no HaLab: revise escopo e permissões, questione evidências, compare revisões e explique o resultado PASS ou FAIL.",
+    "eyebrow": "Seu primeiro exercício",
+    "heading": "Verifique uma transferência passo a passo",
+    "intro": "Neste exercício, você investiga por que o estado de uma tarefa precisa se apoiar em condições e evidências. Tudo acontece com exemplos fictícios. O laboratório não contata agentes reais nem realiza a tarefa.",
+    "stepsHeading": "Uma revisão que pode ser reproduzida",
+    "steps": [
+      [
+        "Escolha um cartão",
+        "Identifique origem, executor, escopo e critérios de aceitação. Descreva o resultado esperado com suas palavras antes de executar a verificação."
+      ],
+      [
+        "Examine a transferência",
+        "Observe ações permitidas e bloqueadas, anexos e o grau de confirmação dos dados de entrada. Se houver bloqueio, leia o motivo indicado."
+      ],
+      [
+        "Experimente «E se»",
+        "Selecione um cenário que altere evidências ou condições de revisão. A ferramenta verifica uma cópia e preserva o cartão original. Compare os resultados antes e depois."
+      ],
+      [
+        "Compare revisões",
+        "Salve uma referência, edite um cartão fictício e abra a comparação. Decida quais confirmações anteriores precisam de nova revisão."
+      ],
+      [
+        "Revise a conclusão",
+        "Procure um resultado substancial, evidências da revisão atual e uma avaliação separada do Guardião. Um rótulo de estado não basta para aceitar o trabalho."
+      ],
+      [
+        "Exporte um pacote de verificação",
+        "Baixe o pacote JSON e carregue-o na ferramenta de verificação para refazer os cálculos. Um resultado reproduzível não identifica nem autentica seu autor."
+      ]
+    ],
+    "exampleHeading": "Um exemplo para discutir em equipe",
+    "example": "Um arquiteto solicita uma especificação a um executor fictício e depois altera o formato exigido. Qual revisão é válida agora? Qual requisito as evidências existentes sustentam? O que o Guardião precisa rever? Responda com base no cartão e no histórico e compare seu raciocínio com o modelo.",
+    "verdictHeading": "O significado de PASS e FAIL",
+    "verdict": "PASS significa que as condições da verificação selecionada são atendidas nos dados de aprendizagem. FAIL significa que pelo menos uma não é atendida. Transferência e conclusão têm condições diferentes: poder avançar não significa que o resultado final foi aceito.",
+    "integrity": "Um pacote com soma de verificação correta pode conter FAIL. A integridade do pacote e o sucesso da tarefa respondem a perguntas distintas. Se um pacote for rejeitado, leia o motivo e não considere o conteúdo verificado.",
+    "resultHeading": "O resultado útil",
+    "result": "Você deve conseguir explicar quem responde pela tarefa, qual condição impede o avanço e quais evidências justificariam o próximo passo. Use a explicação como rascunho da especificação. O exercício não promete economia medida nem agentes reais sem erros.",
+    "limits": "Use apenas dados fictícios. Datas, orçamentos e preços do cenário são exemplos. Os dados do navegador não são compartilhados com outros visitantes. Não há cadastro real, envio de mensagens ou integrações de trabalho.",
+    "aboutLink": "Conheça os recursos e os limites do HaLab"
+  }
+}

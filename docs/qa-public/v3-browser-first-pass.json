@@ -1,0 +1,10 @@
+{
+  "syntheticOnly": true,
+  "registrationCabinet": true,
+  "profilePreferenceAfterReload": true,
+  "uploadReadback": true,
+  "downloadExact": true,
+  "duplicateKeptSingleFile": true,
+  "unsupportedSvgRejected": true,
+  "scope": "local laboratory; email delivery disabled"
+}

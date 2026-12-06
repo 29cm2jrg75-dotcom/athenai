@@ -1,0 +1,257 @@
+[
+  {
+    "source": "Открытое демо",
+    "translations": {
+      "ru": "Открытое демо",
+      "en": "Public demo",
+      "es": "Demo pública",
+      "pt": "Demonstração pública",
+      "fr": "Démo publique",
+      "de": "Öffentliche Demo",
+      "it": "Demo pubblica",
+      "zh": "公开演示",
+      "ja": "公開デモ",
+      "ko": "공개 데모",
+      "ar": "عرض تجريبي عام",
+      "hi": "सार्वजनिक डेमो"
+    }
+  },
+  {
+    "source": "Все операционные данные вымышлены",
+    "translations": {
+      "ru": "Все операционные данные вымышлены",
+      "en": "All operational data is fictional",
+      "es": "Todos los datos operativos son ficticios",
+      "pt": "Todos os dados operacionais são fictícios",
+      "fr": "Toutes les données opérationnelles sont fictives",
+      "de": "Alle Betriebsdaten sind fiktiv",
+      "it": "Tutti i dati operativi sono fittizi",
+      "zh": "所有运行数据均为虚构",
+      "ja": "すべての運用データは架空です",
+      "ko": "모든 운영 데이터는 가상입니다",
+      "ar": "جميع البيانات التشغيلية خيالية",
+      "hi": "सभी परिचालन डेटा काल्पनिक हैं"
+    }
+  },
+  {
+    "source": "Бюджет, токены, время, роли и результаты — учебный сценарий. Реальных вызовов API нет.",
+    "translations": {
+      "ru": "Бюджет, токены, время, роли и результаты — учебный сценарий. Реальных вызовов API нет.",
+      "en": "Budget, tokens, time, roles and results are part of a learning scenario. There are no real API calls.",
+      "es": "Presupuesto, tokens, tiempo, roles y resultados forman parte de un escenario educativo. No hay llamadas reales a API.",
+      "pt": "Orçamento, tokens, tempo, papéis e resultados fazem parte de um cenário didático. Não há chamadas reais de API.",
+      "fr": "Budget, tokens, temps, rôles et résultats font partie d’un scénario pédagogique. Aucun appel API réel.",
+      "de": "Budget, Tokens, Zeit, Rollen und Ergebnisse gehören zu einem Lernszenario. Es gibt keine realen API-Aufrufe.",
+      "it": "Budget, token, tempo, ruoli e risultati fanno parte di uno scenario didattico. Non ci sono chiamate API reali.",
+      "zh": "预算、token、时间、角色和结果均属于教学场景。没有真实的 API 调用。",
+      "ja": "予算、トークン、時間、役割、結果は学習用シナリオの一部です。実際の API 呼び出しはありません。",
+      "ko": "예산, 토큰, 시간, 역할과 결과는 학습 시나리오의 일부입니다. 실제 API 호출은 없습니다.",
+      "ar": "الميزانية والرموز والوقت والأدوار والنتائج جزء من سيناريو تعليمي. لا توجد استدعاءات API حقيقية.",
+      "hi": "बजट, टोकन, समय, भूमिकाएँ और परिणाम एक सीखने के परिदृश्य का हिस्सा हैं। कोई वास्तविक API कॉल नहीं होती।"
+    }
+  },
+  {
+    "source": "О демо и данных",
+    "translations": {
+      "ru": "О демо и данных",
+      "en": "About the demo and data",
+      "es": "Acerca de la demo y los datos",
+      "pt": "Sobre a demonstração e os dados",
+      "fr": "À propos de la démo et des données",
+      "de": "Über Demo und Daten",
+      "it": "Informazioni sulla demo e sui dati",
+      "zh": "关于演示和数据",
+      "ja": "デモとデータについて",
+      "ko": "데모 및 데이터 안내",
+      "ar": "حول العرض التجريبي والبيانات",
+      "hi": "डेमो और डेटा के बारे में"
+    }
+  },
+  {
+    "source": "Как исследовать AthenOS",
+    "translations": {
+      "ru": "Как исследовать AthenOS",
+      "en": "How to explore AthenOS",
+      "es": "Cómo explorar AthenOS",
+      "pt": "Como explorar o AthenOS",
+      "fr": "Comment explorer AthenOS",
+      "de": "AthenOS erkunden",
+      "it": "Come esplorare AthenOS",
+      "zh": "如何探索 AthenOS",
+      "ja": "AthenOS の探索方法",
+      "ko": "AthenOS 살펴보기",
+      "ar": "كيفية استكشاف AthenOS",
+      "hi": "AthenOS को कैसे जानें"
+    }
+  },
+  {
+    "source": "Измените учебную карточку, проверьте её Стражем и сравните результат. Всё остаётся в вашем браузере.",
+    "translations": {
+      "ru": "Измените учебную карточку, проверьте её Стражем и сравните результат. Всё остаётся в вашем браузере.",
+      "en": "Edit a sample task, check it with the Guardian and compare the result. Everything stays in your browser.",
+      "es": "Edita una tarea de ejemplo, compruébala con el Guardián y compara el resultado. Todo permanece en tu navegador.",
+      "pt": "Edite uma tarefa de exemplo, verifique-a com o Guardião e compare o resultado. Tudo permanece no seu navegador.",
+      "fr": "Modifiez une tâche d’exemple, vérifiez-la avec le Gardien et comparez le résultat. Tout reste dans votre navigateur.",
+      "de": "Bearbeiten Sie eine Beispielaufgabe, prüfen Sie sie mit dem Wächter und vergleichen Sie das Ergebnis. Alles bleibt in Ihrem Browser.",
+      "it": "Modifica un’attività di esempio, verificala con il Guardiano e confronta il risultato. Tutto resta nel tuo browser.",
+      "zh": "编辑示例任务，让守卫检查并比较结果。所有内容都保留在你的浏览器中。",
+      "ja": "サンプルタスクを編集し、ガーディアンで確認して結果を比較してください。すべてブラウザー内に保存されます。",
+      "ko": "예시 작업을 수정하고 가디언으로 확인한 뒤 결과를 비교하세요. 모든 내용은 브라우저에 남습니다.",
+      "ar": "عدّل مهمة نموذجية، وتحقق منها مع الحارس، ثم قارن النتيجة. يبقى كل شيء في متصفحك.",
+      "hi": "एक उदाहरण कार्य बदलें, प्रहरी से उसकी जाँच करें और परिणाम की तुलना करें। सब कुछ आपके ब्राउज़र में रहता है।"
+    }
+  },
+  {
+    "source": "Открыть учебную задачу",
+    "translations": {
+      "ru": "Открыть учебную задачу",
+      "en": "Open sample task",
+      "es": "Abrir tarea de ejemplo",
+      "pt": "Abrir tarefa de exemplo",
+      "fr": "Ouvrir une tâche d’exemple",
+      "de": "Beispielaufgabe öffnen",
+      "it": "Apri attività di esempio",
+      "zh": "打开示例任务",
+      "ja": "サンプルタスクを開く",
+      "ko": "예시 작업 열기",
+      "ar": "فتح مهمة نموذجية",
+      "hi": "उदाहरण कार्य खोलें"
+    }
+  },
+  {
+    "source": "Восстановить примеры",
+    "translations": {
+      "ru": "Восстановить примеры",
+      "en": "Restore examples",
+      "es": "Restaurar ejemplos",
+      "pt": "Restaurar exemplos",
+      "fr": "Restaurer les exemples",
+      "de": "Beispiele wiederherstellen",
+      "it": "Ripristina esempi",
+      "zh": "恢复示例",
+      "ja": "サンプルを復元",
+      "ko": "예시 복원",
+      "ar": "استعادة الأمثلة",
+      "hi": "उदाहरण पुनर्स्थापित करें"
+    }
+  },
+  {
+    "source": "Сценарий 2030 · UTC",
+    "translations": {
+      "ru": "Сценарий 2030 · UTC",
+      "en": "Scenario 2030 · UTC",
+      "es": "Escenario 2030 · UTC",
+      "pt": "Cenário 2030 · UTC",
+      "fr": "Scénario 2030 · UTC",
+      "de": "Szenario 2030 · UTC",
+      "it": "Scenario 2030 · UTC",
+      "zh": "2030 场景 · UTC",
+      "ja": "シナリオ 2030 · UTC",
+      "ko": "2030 시나리오 · UTC",
+      "ar": "سيناريو 2030 · UTC",
+      "hi": "परिदृश्य 2030 · UTC"
+    }
+  },
+  {
+    "source": "Виртуальное время сценария",
+    "translations": {
+      "ru": "Виртуальное время сценария",
+      "en": "Virtual scenario time",
+      "es": "Tiempo virtual del escenario",
+      "pt": "Tempo virtual do cenário",
+      "fr": "Temps virtuel du scénario",
+      "de": "Virtuelle Szenariozeit",
+      "it": "Tempo virtuale dello scenario",
+      "zh": "场景虚拟时间",
+      "ja": "シナリオの仮想時間",
+      "ko": "시나리오 가상 시간",
+      "ar": "الوقت الافتراضي للسيناريو",
+      "hi": "परिदृश्य का आभासी समय"
+    }
+  },
+  {
+    "source": "Время изменяется внутри учебного сценария и не измеряет работу человека, агента или API.",
+    "translations": {
+      "ru": "Время изменяется внутри учебного сценария и не измеряет работу человека, агента или API.",
+      "en": "Time advances within the learning scenario and does not measure work by a person, agent or API.",
+      "es": "El tiempo avanza dentro del escenario educativo y no mide el trabajo de una persona, agente o API.",
+      "pt": "O tempo avança dentro do cenário didático e não mede o trabalho de uma pessoa, agente ou API.",
+      "fr": "Le temps avance dans le scénario pédagogique et ne mesure pas le travail d’une personne, d’un agent ou d’une API.",
+      "de": "Die Zeit läuft innerhalb des Lernszenarios und misst keine Arbeit von Menschen, Agenten oder APIs.",
+      "it": "Il tempo avanza nello scenario didattico e non misura il lavoro di persone, agenti o API.",
+      "zh": "时间仅在教学场景中推进，不衡量人员、代理或 API 的实际工作。",
+      "ja": "時間は学習用シナリオ内で進み、人間、エージェント、API の作業時間を測定しません。",
+      "ko": "시간은 학습 시나리오 안에서 진행되며 사람, 에이전트 또는 API의 작업 시간을 측정하지 않습니다.",
+      "ar": "يتقدم الوقت داخل السيناريو التعليمي ولا يقيس عمل إنسان أو وكيل أو API.",
+      "hi": "समय सीखने के परिदृश्य के भीतर आगे बढ़ता है और किसी व्यक्ति, एजेंट या API के काम को नहीं मापता।"
+    }
+  },
+  {
+    "source": "Используйте только вымышленные данные. Не вводите личные сведения, секреты и ключи API.",
+    "translations": {
+      "ru": "Используйте только вымышленные данные. Не вводите личные сведения, секреты и ключи API.",
+      "en": "Use fictional data only. Do not enter personal information, secrets or API keys.",
+      "es": "Usa solo datos ficticios. No introduzcas información personal, secretos ni claves API.",
+      "pt": "Use apenas dados fictícios. Não insira informações pessoais, segredos ou chaves de API.",
+      "fr": "Utilisez uniquement des données fictives. Ne saisissez aucune information personnelle, aucun secret ni aucune clé API.",
+      "de": "Verwenden Sie nur fiktive Daten. Geben Sie keine persönlichen Angaben, Geheimnisse oder API-Schlüssel ein.",
+      "it": "Usa solo dati fittizi. Non inserire informazioni personali, segreti o chiavi API.",
+      "zh": "请仅使用虚构数据。不要输入个人信息、秘密或 API 密钥。",
+      "ja": "架空のデータのみを使用してください。個人情報、秘密情報、API キーを入力しないでください。",
+      "ko": "가상의 데이터만 사용하세요. 개인정보, 비밀 정보 또는 API 키를 입력하지 마세요.",
+      "ar": "استخدم بيانات خيالية فقط. لا تُدخل معلومات شخصية أو أسرارًا أو مفاتيح API.",
+      "hi": "केवल काल्पनिक डेटा इस्तेमाल करें। निजी जानकारी, गोपनीय जानकारी या API कुंजियाँ दर्ज न करें।"
+    }
+  },
+  {
+    "source": "Локальное хранение",
+    "translations": {
+      "ru": "Локальное хранение",
+      "en": "Local storage",
+      "es": "Almacenamiento local",
+      "pt": "Armazenamento local",
+      "fr": "Stockage local",
+      "de": "Lokale Speicherung",
+      "it": "Archiviazione locale",
+      "zh": "本地存储",
+      "ja": "ローカル保存",
+      "ko": "로컬 저장",
+      "ar": "التخزين المحلي",
+      "hi": "स्थानीय संग्रहण"
+    }
+  },
+  {
+    "source": "Правки, язык и настройки сохраняются в localStorage этого браузера. Приложение не отправляет их на сервер; JSON скачивается по вашему действию.",
+    "translations": {
+      "ru": "Правки, язык и настройки сохраняются в хранилище этого браузера (localStorage). Статическое демо не отправляет их на сервер; JSON скачивается по вашему действию.",
+      "en": "Edits, language and settings are saved in this browser’s localStorage. The app does not send them to a server; JSON is downloaded only when you choose.",
+      "es": "Las ediciones, el idioma y los ajustes se guardan en localStorage de este navegador. La aplicación no los envía a un servidor; JSON se descarga solo cuando lo solicitas.",
+      "pt": "Edições, idioma e configurações são salvos no localStorage deste navegador. O aplicativo não os envia a um servidor; o JSON é baixado somente por sua ação.",
+      "fr": "Modifications, langue et réglages sont conservés dans le localStorage de ce navigateur. L’application ne les envoie pas à un serveur ; le JSON est téléchargé uniquement à votre demande.",
+      "de": "Änderungen, Sprache und Einstellungen werden im localStorage dieses Browsers gespeichert. Die App sendet sie nicht an einen Server; JSON wird nur auf Ihre Anforderung heruntergeladen.",
+      "it": "Modifiche, lingua e impostazioni vengono salvate nel localStorage di questo browser. L’app non le invia a un server; il JSON viene scaricato solo su tua richiesta.",
+      "zh": "修改、语言和设置保存在此浏览器的 localStorage 中。应用不会将其发送到服务器；只有你主动操作时才会下载 JSON。",
+      "ja": "編集内容、言語、設定はこのブラウザーの localStorage に保存されます。アプリはそれらをサーバーに送信しません。JSON はユーザーの操作でのみダウンロードされます。",
+      "ko": "수정 사항, 언어 및 설정은 이 브라우저의 localStorage에 저장됩니다. 앱은 이를 서버로 보내지 않으며 JSON은 사용자가 요청할 때만 다운로드됩니다.",
+      "ar": "تُحفظ التعديلات واللغة والإعدادات في localStorage لهذا المتصفح. لا يرسلها التطبيق إلى خادم؛ ولا يُنزّل JSON إلا بإجراء منك.",
+      "hi": "बदलाव, भाषा और सेटिंग इस ब्राउज़र के localStorage में सहेजे जाते हैं। ऐप उन्हें सर्वर पर नहीं भेजता; JSON केवल आपके अनुरोध पर डाउनलोड होता है।"
+    }
+  },
+  {
+    "source": "Данные демо не синхронизируются между посетителями. Хостинг OpenAI может обрабатывать технические данные по собственным условиям.",
+    "translations": {
+      "ru": "Данные демо не синхронизируются между посетителями. Хостинг OpenAI может обрабатывать технические данные по собственным условиям.",
+      "en": "Demo data is not synchronized between visitors. OpenAI hosting may process technical data under its own terms.",
+      "es": "Los datos de la demo no se sincronizan entre visitantes. El alojamiento de OpenAI puede tratar datos técnicos según sus propias condiciones.",
+      "pt": "Os dados da demonstração não são sincronizados entre visitantes. A hospedagem da OpenAI pode processar dados técnicos conforme seus próprios termos.",
+      "fr": "Les données de la démo ne sont pas synchronisées entre visiteurs. L’hébergement OpenAI peut traiter des données techniques selon ses propres conditions.",
+      "de": "Demodaten werden nicht zwischen Besuchern synchronisiert. Das Hosting von OpenAI kann technische Daten gemäß seinen eigenen Bedingungen verarbeiten.",
+      "it": "I dati della demo non vengono sincronizzati tra visitatori. L’hosting OpenAI può trattare dati tecnici secondo le proprie condizioni.",
+      "zh": "演示数据不会在访客之间同步。OpenAI 托管服务可能根据其自身条款处理技术数据。",
+      "ja": "デモデータは訪問者間で同期されません。OpenAI のホスティングは、独自の利用条件に従って技術データを処理する場合があります。",
+      "ko": "데모 데이터는 방문자 간에 동기화되지 않습니다. OpenAI 호스팅은 자체 약관에 따라 기술 데이터를 처리할 수 있습니다.",
+      "ar": "لا تُزامن بيانات العرض التجريبي بين الزوار. قد تعالج استضافة OpenAI البيانات التقنية وفقًا لشروطها الخاصة.",
+      "hi": "डेमो डेटा आगंतुकों के बीच सिंक नहीं होता। OpenAI होस्टिंग अपनी शर्तों के अनुसार तकनीकी डेटा संसाधित कर सकती है।"
+    }
+  }
+]

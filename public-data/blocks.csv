@@ -1,0 +1,3 @@
+"block_id","project_id","synthetic","task_id","revision","reason","record_scope","resolution_status"
+"BLOCK-HND-003-R1","HALAB-DEMO","true","HND-003","1","Синтетический отрицательный сценарий: содержимое вложения и его контрольная сумма не подтверждены. Требуется доступный учебный образец и отдельное доказательство проверки.","current_synthetic_task","unresolved_in_example"
+"BLOCK-HND-006-R1","HALAB-DEMO","true","HND-006","1","В учебном сценарии отсутствуют ссылка на предыдущую передачу и обоснование повтора. Исход предшествующей операции не подтверждён; автоматический повтор запрещён.","current_synthetic_task","unresolved_in_example"

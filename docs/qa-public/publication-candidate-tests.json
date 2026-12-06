@@ -1,0 +1,16 @@
+{
+  "scope": "Prepared publication candidate; local tests; not an external Guardian decision",
+  "date": "2026-12-05",
+  "command": "node --test --test-reporter=tap tests/*.test.mjs",
+  "result": "PASS",
+  "summary": {
+    "tests": 387,
+    "pass": 387,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "guardian_l3": "unknown",
+  "published_candidate": "unknown"
+}

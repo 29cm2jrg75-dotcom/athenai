@@ -1,0 +1,257 @@
+[
+  {
+    "source": "Демонстрационные расходы",
+    "translations": {
+      "ru": "Демонстрационные расходы",
+      "en": "Demo costs",
+      "es": "Costes de demostración",
+      "pt": "Custos de demonstração",
+      "fr": "Coûts de démonstration",
+      "de": "Demokosten",
+      "it": "Costi dimostrativi",
+      "zh": "演示费用",
+      "ja": "デモ用の費用",
+      "ko": "데모 비용",
+      "ar": "تكاليف توضيحية",
+      "hi": "डेमो लागत"
+    }
+  },
+  {
+    "source": "В этом демо разрешены только синтетические записи.",
+    "translations": {
+      "ru": "В этом демо разрешены только синтетические записи.",
+      "en": "Only synthetic records are allowed in this demo.",
+      "es": "En esta demostración solo se permiten registros sintéticos.",
+      "pt": "Esta demonstração permite apenas registros sintéticos.",
+      "fr": "Seules les entrées synthétiques sont autorisées dans cette démonstration.",
+      "de": "In dieser Demo sind nur synthetische Einträge zulässig.",
+      "it": "In questa demo sono consentiti solo record sintetici.",
+      "zh": "本演示仅允许模拟记录。",
+      "ja": "このデモでは合成データの記録のみが許可されます。",
+      "ko": "이 데모에서는 합성 데이터 기록만 허용됩니다.",
+      "ar": "لا يُسمح في هذا العرض التجريبي إلا بسجلات اصطناعية.",
+      "hi": "इस डेमो में केवल कृत्रिम रिकॉर्ड की अनुमति है।"
+    }
+  },
+  {
+    "source": "Приоритеты и роли можно редактировать локально; синтетическая метка и запреты на реальные действия сохраняются.",
+    "translations": {
+      "ru": "Приоритеты и роли можно редактировать локально; синтетическая метка и запреты на реальные действия сохраняются.",
+      "en": "Priorities and roles can be edited locally; the synthetic label and restrictions on real actions remain in place.",
+      "es": "Las prioridades y los roles se pueden editar localmente; se mantienen la etiqueta de datos sintéticos y las prohibiciones de acciones reales.",
+      "pt": "As prioridades e funções podem ser editadas localmente; a identificação de dados sintéticos e as proibições de ações reais são mantidas.",
+      "fr": "Les priorités et les rôles sont modifiables localement ; la mention de données synthétiques et les interdictions d’actions réelles restent en vigueur.",
+      "de": "Prioritäten und Rollen lassen sich lokal bearbeiten; die Kennzeichnung als synthetisch und die Verbote realer Aktionen bleiben bestehen.",
+      "it": "Priorità e ruoli possono essere modificati localmente; l’indicazione di dati sintetici e i divieti di azioni reali restano in vigore.",
+      "zh": "优先级和角色可在本地编辑；模拟数据标记和对实际操作的禁令保持不变。",
+      "ja": "優先度と役割はローカルで編集できます。合成データの表示と実際の操作に対する禁止事項は維持されます。",
+      "ko": "우선순위와 역할은 로컬에서 수정할 수 있습니다. 합성 데이터 표시와 실제 작업에 대한 금지는 유지됩니다.",
+      "ar": "يمكن تعديل الأولويات والأدوار محليًا؛ وتبقى علامة البيانات الاصطناعية والقيود التي تمنع الإجراءات الفعلية سارية.",
+      "hi": "प्राथमिकताएँ और भूमिकाएँ स्थानीय रूप से बदली जा सकती हैं; कृत्रिम डेटा का चिह्न और वास्तविक कार्रवाइयों पर रोक बनी रहती है।"
+    }
+  },
+  {
+    "source": "Синтетический профиль обязателен",
+    "translations": {
+      "ru": "Синтетический профиль обязателен",
+      "en": "Synthetic profile required",
+      "es": "Se requiere un perfil sintético",
+      "pt": "É necessário um perfil sintético",
+      "fr": "Un profil synthétique est requis",
+      "de": "Synthetisches Profil erforderlich",
+      "it": "È richiesto un profilo sintetico",
+      "zh": "必须使用模拟配置",
+      "ja": "合成プロフィールが必要です",
+      "ko": "합성 프로필이 필요합니다",
+      "ar": "يجب استخدام ملف تعريفي اصطناعي",
+      "hi": "कृत्रिम प्रोफ़ाइल आवश्यक है"
+    }
+  },
+  {
+    "source": "Время сценария задаётся в 2030 году, UTC.",
+    "translations": {
+      "ru": "Время сценария задаётся в 2030 году, UTC.",
+      "en": "Scenario times are set in 2030, UTC.",
+      "es": "El escenario se sitúa en 2030, en UTC.",
+      "pt": "Os horários do cenário são definidos no ano de 2030, em UTC.",
+      "fr": "Le scénario est daté de 2030, en UTC.",
+      "de": "Die Szenariozeiten liegen im Jahr 2030 und verwenden UTC.",
+      "it": "Le date e gli orari dello scenario sono impostati nel 2030, in UTC.",
+      "zh": "场景时间设定为2030年，时区为UTC。",
+      "ja": "シナリオの時刻は2030年、UTCで設定されます。",
+      "ko": "시나리오의 시간은 2030년, UTC 기준으로 설정됩니다.",
+      "ar": "تُحدَّد أوقات السيناريو في عام 2030 وفق توقيت UTC.",
+      "hi": "परिदृश्य का समय 2030 में UTC के अनुसार सेट किया जाता है।"
+    }
+  },
+  {
+    "source": "Показатели вымышлены. Цены не относятся к реальному провайдеру.",
+    "translations": {
+      "ru": "Показатели вымышлены. Цены не относятся к реальному провайдеру.",
+      "en": "The figures are fictional. Prices do not belong to any real provider.",
+      "es": "Las cifras son ficticias. Los precios no corresponden a ningún proveedor real.",
+      "pt": "Os indicadores são fictícios. Os preços não correspondem a nenhum provedor real.",
+      "fr": "Les chiffres sont fictifs. Les prix ne correspondent à aucun fournisseur réel.",
+      "de": "Die Kennzahlen sind fiktiv. Die Preise stammen von keinem realen Anbieter.",
+      "it": "I valori sono fittizi. I prezzi non corrispondono ad alcun fornitore reale.",
+      "zh": "指标均为虚构。价格不属于任何真实服务商。",
+      "ja": "数値は架空のものです。料金は実在するプロバイダーのものではありません。",
+      "ko": "지표는 가상의 값입니다. 요금은 실제 제공업체의 요금이 아닙니다.",
+      "ar": "المؤشرات وهمية. الأسعار لا تخص أي مزوّد فعلي.",
+      "hi": "आँकड़े काल्पनिक हैं। कीमतें किसी वास्तविक प्रदाता की नहीं हैं।"
+    }
+  },
+  {
+    "source": "Начать учебную сессию",
+    "translations": {
+      "ru": "Начать учебную сессию",
+      "en": "Start practice session",
+      "es": "Iniciar sesión de práctica",
+      "pt": "Iniciar sessão de prática",
+      "fr": "Démarrer une session d’exercice",
+      "de": "Übungssitzung starten",
+      "it": "Avvia sessione di esercitazione",
+      "zh": "开始练习会话",
+      "ja": "練習セッションを開始",
+      "ko": "연습 세션 시작",
+      "ar": "بدء جلسة تجريبية",
+      "hi": "अभ्यास सत्र शुरू करें"
+    }
+  },
+  {
+    "source": "Остановить учебную сессию",
+    "translations": {
+      "ru": "Остановить учебную сессию",
+      "en": "Stop practice session",
+      "es": "Detener sesión de práctica",
+      "pt": "Parar sessão de prática",
+      "fr": "Arrêter la session d’exercice",
+      "de": "Übungssitzung beenden",
+      "it": "Termina sessione di esercitazione",
+      "zh": "停止练习会话",
+      "ja": "練習セッションを停止",
+      "ko": "연습 세션 중지",
+      "ar": "إيقاف الجلسة التجريبية",
+      "hi": "अभ्यास सत्र रोकें"
+    }
+  },
+  {
+    "source": "Краткое руководство",
+    "translations": {
+      "ru": "Краткое руководство",
+      "en": "Quick guide",
+      "es": "Guía rápida",
+      "pt": "Guia rápido",
+      "fr": "Guide rapide",
+      "de": "Kurzanleitung",
+      "it": "Guida rapida",
+      "zh": "快速指南",
+      "ja": "クイックガイド",
+      "ko": "빠른 안내",
+      "ar": "دليل سريع",
+      "hi": "संक्षिप्त मार्गदर्शिका"
+    }
+  },
+  {
+    "source": "Исходный код",
+    "translations": {
+      "ru": "Исходный код",
+      "en": "Source code",
+      "es": "Código fuente",
+      "pt": "Código-fonte",
+      "fr": "Code source",
+      "de": "Quellcode",
+      "it": "Codice sorgente",
+      "zh": "源代码",
+      "ja": "ソースコード",
+      "ko": "소스 코드",
+      "ar": "الشيفرة المصدرية",
+      "hi": "स्रोत कोड"
+    }
+  },
+  {
+    "source": "Для самостоятельной доработки",
+    "translations": {
+      "ru": "Для самостоятельной доработки",
+      "en": "For your own modifications",
+      "es": "Para personalizarlo por tu cuenta",
+      "pt": "Para fazer suas próprias alterações",
+      "fr": "Pour vos propres modifications",
+      "de": "Für eigene Anpassungen",
+      "it": "Per apportare modifiche in autonomia",
+      "zh": "供自行修改和完善",
+      "ja": "自分でカスタマイズするには",
+      "ko": "직접 수정하기",
+      "ar": "لإجراء تعديلاتك الخاصة",
+      "hi": "स्वयं संशोधन करने के लिए"
+    }
+  },
+  {
+    "source": "Скачайте исходники, измените HTML, CSS, переводы или сценарии и запустите проверки. Внешние зависимости не требуются.",
+    "translations": {
+      "ru": "Скачайте исходники, измените HTML, CSS, переводы или сценарии и запустите проверки. Внешние зависимости не требуются.",
+      "en": "Download the source code, edit the HTML, CSS, translations or scenarios, and run the checks. No external dependencies are required.",
+      "es": "Descarga el código fuente, modifica el HTML, el CSS, las traducciones o los escenarios y ejecuta las comprobaciones. No se requieren dependencias externas.",
+      "pt": "Baixe o código-fonte, altere o HTML, o CSS, as traduções ou os cenários e execute as verificações. Não são necessárias dependências externas.",
+      "fr": "Téléchargez le code source, modifiez le HTML, le CSS, les traductions ou les scénarios, puis lancez les vérifications. Aucune dépendance externe n’est nécessaire.",
+      "de": "Laden Sie den Quellcode herunter, ändern Sie HTML, CSS, Übersetzungen oder Szenarien und führen Sie die Prüfungen aus. Externe Abhängigkeiten sind nicht erforderlich.",
+      "it": "Scarica il codice sorgente, modifica HTML, CSS, traduzioni o scenari ed esegui le verifiche. Non sono necessarie dipendenze esterne.",
+      "zh": "下载源代码，修改HTML、CSS、翻译或场景，然后运行检查。无需外部依赖。",
+      "ja": "ソースコードをダウンロードし、HTML、CSS、翻訳やシナリオを変更して、チェックを実行してください。外部依存関係は不要です。",
+      "ko": "소스 코드를 다운로드하고 HTML, CSS, 번역 또는 시나리오를 수정한 뒤 검사를 실행하세요. 외부 의존성은 필요하지 않습니다.",
+      "ar": "نزّل الشيفرة المصدرية، وعدّل HTML أو CSS أو الترجمات أو السيناريوهات، ثم شغّل الفحوصات. لا توجد حاجة إلى اعتماديات خارجية.",
+      "hi": "स्रोत कोड डाउनलोड करें, HTML, CSS, अनुवाद या परिदृश्य बदलें और जाँच चलाएँ। किसी बाहरी निर्भरता की आवश्यकता नहीं है।"
+    }
+  },
+  {
+    "source": "Руководство разработчика",
+    "translations": {
+      "ru": "Руководство разработчика",
+      "en": "Developer guide",
+      "es": "Guía para desarrolladores",
+      "pt": "Guia do desenvolvedor",
+      "fr": "Guide du développeur",
+      "de": "Entwicklerhandbuch",
+      "it": "Guida per sviluppatori",
+      "zh": "开发者指南",
+      "ja": "開発者ガイド",
+      "ko": "개발자 가이드",
+      "ar": "دليل المطوّر",
+      "hi": "डेवलपर मार्गदर्शिका"
+    }
+  },
+  {
+    "source": "Экспорт JSON содержит текущий учебный набор. Проверяйте свободный текст перед передачей файла другим людям.",
+    "translations": {
+      "ru": "Экспорт JSON содержит текущий учебный набор. Проверяйте свободный текст перед передачей файла другим людям.",
+      "en": "The JSON export contains the current practice dataset. Check free text before sharing the file with others.",
+      "es": "La exportación JSON contiene el conjunto de datos de práctica actual. Revisa el texto libre antes de compartir el archivo con otras personas.",
+      "pt": "A exportação JSON contém o conjunto de dados de prática atual. Revise o texto livre antes de compartilhar o arquivo com outras pessoas.",
+      "fr": "L’export JSON contient le jeu de données d’exercice actuel. Vérifiez le texte libre avant de transmettre le fichier à d’autres personnes.",
+      "de": "Der JSON-Export enthält den aktuellen Übungsdatensatz. Prüfen Sie Freitext, bevor Sie die Datei mit anderen Personen teilen.",
+      "it": "L’esportazione JSON contiene l’attuale insieme di dati di esercitazione. Controlla il testo libero prima di condividere il file con altre persone.",
+      "zh": "JSON导出包含当前练习数据集。向他人分享文件前，请检查自由输入的文本。",
+      "ja": "JSONエクスポートには現在の練習用データセットが含まれます。他の人にファイルを渡す前に、自由入力のテキストを確認してください。",
+      "ko": "JSON 내보내기에는 현재 연습용 데이터가 포함됩니다. 다른 사람에게 파일을 공유하기 전에 자유 입력 텍스트를 확인하세요.",
+      "ar": "يتضمن تصدير JSON مجموعة البيانات التجريبية الحالية. راجع النص الحر قبل مشاركة الملف مع الآخرين.",
+      "hi": "JSON निर्यात में वर्तमान अभ्यास डेटासेट शामिल है। फ़ाइल दूसरों के साथ साझा करने से पहले मुक्त पाठ की जाँच करें।"
+    }
+  },
+  {
+    "source": "Демо-пользователь",
+    "translations": {
+      "ru": "Демо-пользователь",
+      "en": "Demo user",
+      "es": "Usuario de demostración",
+      "pt": "Usuário de demonstração",
+      "fr": "Utilisateur de démonstration",
+      "de": "Demobenutzer",
+      "it": "Utente demo",
+      "zh": "演示用户",
+      "ja": "デモユーザー",
+      "ko": "데모 사용자",
+      "ar": "مستخدم تجريبي",
+      "hi": "डेमो उपयोगकर्ता"
+    }
+  }
+]

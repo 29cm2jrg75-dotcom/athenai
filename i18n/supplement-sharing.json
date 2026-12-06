@@ -1,0 +1,869 @@
+[
+  {
+    "source": "Поделиться AthenOS",
+    "translations": {
+      "ru": "Поделиться AthenOS",
+      "en": "Share AthenOS",
+      "es": "Compartir AthenOS",
+      "pt": "Compartilhar AthenOS",
+      "fr": "Partager AthenOS",
+      "de": "AthenOS teilen",
+      "it": "Condividi AthenOS",
+      "zh": "分享 AthenOS",
+      "ja": "AthenOSを共有",
+      "ko": "AthenOS 공유",
+      "ar": "مشاركة AthenOS",
+      "hi": "AthenOS साझा करें"
+    }
+  },
+  {
+    "source": "Помогло разобраться? Передайте дальше.",
+    "translations": {
+      "ru": "Помогло разобраться? Поделитесь с другими.",
+      "en": "Found it helpful? Share it with others.",
+      "es": "¿Le resultó útil? Compártalo con otras personas.",
+      "pt": "Foi útil? Compartilhe com outras pessoas.",
+      "fr": "Vous avez trouvé cela utile ? Partagez-le.",
+      "de": "War es hilfreich? Teilen Sie es mit anderen.",
+      "it": "Ti è stato utile? Condividilo con altri.",
+      "zh": "觉得有帮助？分享给其他人。",
+      "ja": "役に立ちましたか？ほかの人にも共有しましょう。",
+      "ko": "도움이 되었나요? 다른 사람에게도 공유해 보세요.",
+      "ar": "هل كان مفيداً؟ شاركه مع الآخرين.",
+      "hi": "क्या यह उपयोगी लगा? दूसरों के साथ साझा करें।"
+    }
+  },
+  {
+    "source": "Поделитесь инструментом для безопасных экспериментов с ИИ.",
+    "translations": {
+      "ru": "Поделитесь инструментом для безопасных экспериментов с ИИ.",
+      "en": "Share a tool for safe AI experiments.",
+      "es": "Comparta una herramienta para experimentar con IA de forma segura.",
+      "pt": "Compartilhe uma ferramenta para experimentos seguros com IA.",
+      "fr": "Partagez un outil d’expérimentation sûre avec l’IA.",
+      "de": "Teilen Sie ein Werkzeug für sichere KI-Experimente.",
+      "it": "Condividi uno strumento per esperimenti sicuri con l’IA.",
+      "zh": "分享用于安全开展 AI 实验的工具。",
+      "ja": "AIを安全に試すためのツールを共有しましょう。",
+      "ko": "안전한 AI 실험을 위한 도구를 공유하세요.",
+      "ar": "شارك أداة للتجارب الآمنة مع الذكاء الاصطناعي.",
+      "hi": "सुरक्षित AI प्रयोगों के लिए एक उपकरण साझा करें।"
+    }
+  },
+  {
+    "source": "Только описание проекта и публичная ссылка. Карточки, файлы и показатели не передаются.",
+    "translations": {
+      "ru": "Только описание проекта и публичная ссылка. Карточки, файлы и показатели не передаются.",
+      "en": "Only the project description and public link are shared. Task cards, files, and metrics are not included.",
+      "es": "Solo se comparten la descripción del proyecto y el enlace público. No se incluyen fichas, archivos ni métricas.",
+      "pt": "Apenas a descrição do projeto e o link público são compartilhados. Cartões, arquivos e métricas não são incluídos.",
+      "fr": "Seuls la description du projet et le lien public sont partagés. Les fiches, fichiers et indicateurs ne sont pas inclus.",
+      "de": "Geteilt werden nur die Projektbeschreibung und der öffentliche Link. Aufgabenkarten, Dateien und Kennzahlen werden nicht mitgegeben.",
+      "it": "Vengono condivisi solo la descrizione del progetto e il link pubblico. Schede, file e metriche non sono inclusi.",
+      "zh": "仅分享项目描述和公开链接，不包含任务卡片、文件或指标。",
+      "ja": "共有するのはプロジェクトの説明と公開リンクだけです。タスクカード、ファイル、指標は含まれません。",
+      "ko": "프로젝트 설명과 공개 링크만 공유합니다. 작업 카드, 파일 및 지표는 포함하지 않습니다.",
+      "ar": "تُشارك فقط نبذة المشروع والرابط العام. لا تُضمّن بطاقات المهام أو الملفات أو المؤشرات.",
+      "hi": "केवल परियोजना का विवरण और सार्वजनिक लिंक साझा होते हैं। कार्य कार्ड, फ़ाइलें और आँकड़े शामिल नहीं होते।"
+    }
+  },
+  {
+    "source": "Публичная ссылка появится после публикации",
+    "translations": {
+      "ru": "Публичная ссылка появится после публикации",
+      "en": "The public link will be available after publication",
+      "es": "El enlace público estará disponible después de la publicación",
+      "pt": "O link público estará disponível após a publicação",
+      "fr": "Le lien public sera disponible après la publication",
+      "de": "Der öffentliche Link wird nach der Veröffentlichung verfügbar sein",
+      "it": "Il link pubblico sarà disponibile dopo la pubblicazione",
+      "zh": "发布后才会提供公开链接",
+      "ja": "公開後に公開リンクが利用可能になります",
+      "ko": "게시 후 공개 링크를 사용할 수 있습니다",
+      "ar": "سيتوفر الرابط العام بعد النشر",
+      "hi": "प्रकाशन के बाद सार्वजनिक लिंक उपलब्ध होगा"
+    }
+  },
+  {
+    "source": "Публичная ссылка не прошла проверку. Распространение ссылки отключено.",
+    "translations": {
+      "ru": "Публичная ссылка не прошла проверку. Распространение ссылки отключено.",
+      "en": "The public link failed validation. Link sharing is disabled.",
+      "es": "El enlace público no superó la validación. La opción de compartirlo está desactivada.",
+      "pt": "O link público não passou na validação. O compartilhamento do link está desativado.",
+      "fr": "Le lien public n’a pas passé la validation. Le partage du lien est désactivé.",
+      "de": "Der öffentliche Link hat die Prüfung nicht bestanden. Das Teilen des Links ist deaktiviert.",
+      "it": "Il link pubblico non ha superato la verifica. La condivisione del link è disattivata.",
+      "zh": "公开链接未通过验证，链接分享已禁用。",
+      "ja": "公開リンクの検証に失敗しました。リンクの共有は無効です。",
+      "ko": "공개 링크가 검증을 통과하지 못했습니다. 링크 공유가 비활성화되었습니다.",
+      "ar": "لم يجتز الرابط العام التحقق. تم تعطيل مشاركة الرابط.",
+      "hi": "सार्वजनिक लिंक सत्यापन में सफल नहीं हुआ। लिंक साझा करना बंद है।"
+    }
+  },
+  {
+    "source": "Копировать ссылку",
+    "translations": {
+      "ru": "Копировать ссылку",
+      "en": "Copy link",
+      "es": "Copiar enlace",
+      "pt": "Copiar link",
+      "fr": "Copier le lien",
+      "de": "Link kopieren",
+      "it": "Copia link",
+      "zh": "复制链接",
+      "ja": "リンクをコピー",
+      "ko": "링크 복사",
+      "ar": "نسخ الرابط",
+      "hi": "लिंक कॉपी करें"
+    }
+  },
+  {
+    "source": "Копировать описание",
+    "translations": {
+      "ru": "Копировать описание",
+      "en": "Copy description",
+      "es": "Copiar descripción",
+      "pt": "Copiar descrição",
+      "fr": "Copier la description",
+      "de": "Beschreibung kopieren",
+      "it": "Copia descrizione",
+      "zh": "复制描述",
+      "ja": "説明をコピー",
+      "ko": "설명 복사",
+      "ar": "نسخ الوصف",
+      "hi": "विवरण कॉपी करें"
+    }
+  },
+  {
+    "source": "Поделиться через устройство",
+    "translations": {
+      "ru": "Поделиться через устройство",
+      "en": "Share via device",
+      "es": "Compartir desde el dispositivo",
+      "pt": "Compartilhar pelo dispositivo",
+      "fr": "Partager via l’appareil",
+      "de": "Über das Gerät teilen",
+      "it": "Condividi tramite il dispositivo",
+      "zh": "通过设备分享",
+      "ja": "デバイスから共有",
+      "ko": "기기를 통해 공유",
+      "ar": "المشاركة عبر الجهاز",
+      "hi": "डिवाइस से साझा करें"
+    }
+  },
+  {
+    "source": "Системное меню недоступно в этом браузере.",
+    "translations": {
+      "ru": "Системное меню недоступно в этом браузере.",
+      "en": "The system share menu is unavailable in this browser.",
+      "es": "El menú de compartir del sistema no está disponible en este navegador.",
+      "pt": "O menu de compartilhamento do sistema não está disponível neste navegador.",
+      "fr": "Le menu de partage du système n’est pas disponible dans ce navigateur.",
+      "de": "Das systemeigene Teilen-Menü ist in diesem Browser nicht verfügbar.",
+      "it": "Il menu di condivisione del sistema non è disponibile in questo browser.",
+      "zh": "此浏览器无法使用系统分享菜单。",
+      "ja": "このブラウザーではシステムの共有メニューを利用できません。",
+      "ko": "이 브라우저에서는 시스템 공유 메뉴를 사용할 수 없습니다.",
+      "ar": "قائمة المشاركة في النظام غير متاحة في هذا المتصفح.",
+      "hi": "इस ब्राउज़र में सिस्टम का साझा करने वाला मेनू उपलब्ध नहीं है।"
+    }
+  },
+  {
+    "source": "Откроется сайт сервиса. Публикацию или отправку вы подтверждаете самостоятельно.",
+    "translations": {
+      "ru": "Откроется сайт сервиса. Публикацию или отправку вы подтверждаете самостоятельно.",
+      "en": "The service’s website will open. You confirm publication or sending yourself.",
+      "es": "Se abrirá el sitio del servicio. Usted confirma la publicación o el envío.",
+      "pt": "O site do serviço será aberto. Você confirma a publicação ou o envio.",
+      "fr": "Le site du service s’ouvrira. Vous confirmez vous-même la publication ou l’envoi.",
+      "de": "Die Website des Dienstes wird geöffnet. Sie bestätigen die Veröffentlichung oder das Senden selbst.",
+      "it": "Si aprirà il sito del servizio. Confermerai personalmente la pubblicazione o l’invio.",
+      "zh": "将打开服务网站。发布或发送由您自行确认。",
+      "ja": "サービスのサイトが開きます。公開や送信はご自身で確定してください。",
+      "ko": "서비스 웹사이트가 열립니다. 게시하거나 보내는 것은 직접 확인해야 합니다.",
+      "ar": "سيفتح موقع الخدمة. تؤكد النشر أو الإرسال بنفسك.",
+      "hi": "सेवा की वेबसाइट खुलेगी। प्रकाशन या भेजने की पुष्टि आप स्वयं करेंगे।"
+    }
+  },
+  {
+    "source": "Было полезно",
+    "translations": {
+      "ru": "Было полезно",
+      "en": "Found it useful",
+      "es": "Me resultó útil",
+      "pt": "Foi útil",
+      "fr": "Cela m’a été utile",
+      "de": "War hilfreich",
+      "it": "Mi è stato utile",
+      "zh": "对我有帮助",
+      "ja": "役に立った",
+      "ko": "도움이 되었어요",
+      "ar": "كان مفيداً",
+      "hi": "उपयोगी लगा"
+    }
+  },
+  {
+    "source": "Отмечено на этом устройстве",
+    "translations": {
+      "ru": "Отмечено в этом браузере",
+      "en": "Marked in this browser",
+      "es": "Marcado en este navegador",
+      "pt": "Marcado neste navegador",
+      "fr": "Marqué dans ce navigateur",
+      "de": "In diesem Browser markiert",
+      "it": "Segnato in questo browser",
+      "zh": "已在此浏览器中标记",
+      "ja": "このブラウザーでマーク済み",
+      "ko": "이 브라우저에 표시됨",
+      "ar": "تم وضع العلامة في هذا المتصفح",
+      "hi": "इस ब्राउज़र में चिह्नित"
+    }
+  },
+  {
+    "source": "Личная отметка на этом устройстве, без общего счётчика и отправки на сервер.",
+    "translations": {
+      "ru": "Личная отметка в этом браузере, без общего счётчика и отправки на сервер.",
+      "en": "A personal mark in this browser, with no shared counter or server submission.",
+      "es": "Una marca personal en este navegador, sin contador compartido ni envío al servidor.",
+      "pt": "Uma marca pessoal neste navegador, sem contador compartilhado nem envio ao servidor.",
+      "fr": "Une marque personnelle dans ce navigateur, sans compteur partagé ni envoi au serveur.",
+      "de": "Eine persönliche Markierung in diesem Browser, ohne gemeinsamen Zähler oder Übertragung an einen Server.",
+      "it": "Una scelta personale in questo browser, senza contatore condiviso né invio al server.",
+      "zh": "这是此浏览器中的个人标记，没有公共计数，也不会发送到服务器。",
+      "ja": "このブラウザー内の個人的なマークです。共通カウンターやサーバーへの送信はありません。",
+      "ko": "이 브라우저에 저장하는 개인 표시입니다. 전체 사용자 집계나 서버 전송은 없습니다.",
+      "ar": "علامة شخصية في هذا المتصفح، دون عدّاد مشترك أو إرسال إلى الخادم.",
+      "hi": "इस ब्राउज़र में निजी चिह्न, बिना साझा गिनती या सर्वर को भेजे।"
+    }
+  },
+  {
+    "source": "Отметка сохранена на этом устройстве.",
+    "translations": {
+      "ru": "Отметка сохранена в этом браузере.",
+      "en": "Your mark was saved in this browser.",
+      "es": "La marca se guardó en este navegador.",
+      "pt": "A marca foi salva neste navegador.",
+      "fr": "Votre marque a été enregistrée dans ce navigateur.",
+      "de": "Ihre Markierung wurde in diesem Browser gespeichert.",
+      "it": "La tua scelta è stata salvata in questo browser.",
+      "zh": "标记已保存在此浏览器中。",
+      "ja": "マークをこのブラウザーに保存しました。",
+      "ko": "표시를 이 브라우저에 저장했습니다.",
+      "ar": "حُفظت العلامة في هذا المتصفح.",
+      "hi": "चिह्न इस ब्राउज़र में सहेजा गया।"
+    }
+  },
+  {
+    "source": "Отметка снята на этом устройстве.",
+    "translations": {
+      "ru": "Отметка снята в этом браузере.",
+      "en": "Your mark was removed in this browser.",
+      "es": "La marca se quitó en este navegador.",
+      "pt": "A marca foi removida neste navegador.",
+      "fr": "Votre marque a été retirée dans ce navigateur.",
+      "de": "Ihre Markierung wurde in diesem Browser entfernt.",
+      "it": "La tua scelta è stata rimossa in questo browser.",
+      "zh": "已在此浏览器中取消标记。",
+      "ja": "このブラウザーのマークを解除しました。",
+      "ko": "이 브라우저에서 표시를 해제했습니다.",
+      "ar": "أُزيلت العلامة في هذا المتصفح.",
+      "hi": "इस ब्राउज़र में चिह्न हटा दिया गया।"
+    }
+  },
+  {
+    "source": "Не удалось сохранить отметку на этом устройстве.",
+    "translations": {
+      "ru": "Не удалось сохранить отметку в этом браузере.",
+      "en": "Could not save your mark in this browser.",
+      "es": "No se pudo guardar la marca en este navegador.",
+      "pt": "Não foi possível salvar a marca neste navegador.",
+      "fr": "Impossible d’enregistrer votre marque dans ce navigateur.",
+      "de": "Ihre Markierung konnte in diesem Browser nicht gespeichert werden.",
+      "it": "Impossibile salvare la tua scelta in questo browser.",
+      "zh": "无法在此浏览器中保存标记。",
+      "ja": "このブラウザーにマークを保存できませんでした。",
+      "ko": "이 브라우저에 표시를 저장하지 못했습니다.",
+      "ar": "تعذر حفظ العلامة في هذا المتصفح.",
+      "hi": "इस ब्राउज़र में चिह्न सहेजा नहीं जा सका।"
+    }
+  },
+  {
+    "source": "Ссылка скопирована.",
+    "translations": {
+      "ru": "Ссылка скопирована.",
+      "en": "Link copied.",
+      "es": "Enlace copiado.",
+      "pt": "Link copiado.",
+      "fr": "Lien copié.",
+      "de": "Link kopiert.",
+      "it": "Link copiato.",
+      "zh": "链接已复制。",
+      "ja": "リンクをコピーしました。",
+      "ko": "링크를 복사했습니다.",
+      "ar": "تم نسخ الرابط.",
+      "hi": "लिंक कॉपी किया गया।"
+    }
+  },
+  {
+    "source": "Описание скопировано.",
+    "translations": {
+      "ru": "Описание скопировано.",
+      "en": "Description copied.",
+      "es": "Descripción copiada.",
+      "pt": "Descrição copiada.",
+      "fr": "Description copiée.",
+      "de": "Beschreibung kopiert.",
+      "it": "Descrizione copiata.",
+      "zh": "描述已复制。",
+      "ja": "説明をコピーしました。",
+      "ko": "설명을 복사했습니다.",
+      "ar": "تم نسخ الوصف.",
+      "hi": "विवरण कॉपी किया गया।"
+    }
+  },
+  {
+    "source": "Скопируйте текст вручную",
+    "translations": {
+      "ru": "Скопируйте текст вручную",
+      "en": "Copy the text manually",
+      "es": "Copie el texto manualmente",
+      "pt": "Copie o texto manualmente",
+      "fr": "Copiez le texte manuellement",
+      "de": "Kopieren Sie den Text manuell",
+      "it": "Copia il testo manualmente",
+      "zh": "请手动复制文本",
+      "ja": "テキストを手動でコピーしてください",
+      "ko": "텍스트를 직접 복사하세요",
+      "ar": "انسخ النص يدوياً",
+      "hi": "पाठ को मैन्युअल रूप से कॉपी करें"
+    }
+  },
+  {
+    "source": "Браузер не подтвердил копирование. Выделите текст и скопируйте его самостоятельно.",
+    "translations": {
+      "ru": "Браузер не подтвердил копирование. Выделите текст и скопируйте его самостоятельно.",
+      "en": "The browser did not confirm copying. Select the text and copy it manually.",
+      "es": "El navegador no confirmó la copia. Seleccione el texto y cópielo manualmente.",
+      "pt": "O navegador não confirmou a cópia. Selecione o texto e copie-o manualmente.",
+      "fr": "Le navigateur n’a pas confirmé la copie. Sélectionnez le texte et copiez-le manuellement.",
+      "de": "Der Browser hat das Kopieren nicht bestätigt. Markieren Sie den Text und kopieren Sie ihn manuell.",
+      "it": "Il browser non ha confermato la copia. Seleziona il testo e copialo manualmente.",
+      "zh": "浏览器未确认复制成功。请选择文本并手动复制。",
+      "ja": "ブラウザーがコピーの完了を確認できませんでした。テキストを選択して手動でコピーしてください。",
+      "ko": "브라우저에서 복사를 확인하지 못했습니다. 텍스트를 선택해 직접 복사하세요.",
+      "ar": "لم يؤكد المتصفح النسخ. حدد النص وانسخه يدوياً.",
+      "hi": "ब्राउज़र ने कॉपी होने की पुष्टि नहीं की। पाठ चुनें और स्वयं कॉपी करें।"
+    }
+  },
+  {
+    "source": "Текст для копирования",
+    "translations": {
+      "ru": "Текст для копирования",
+      "en": "Text to copy",
+      "es": "Texto para copiar",
+      "pt": "Texto para copiar",
+      "fr": "Texte à copier",
+      "de": "Text zum Kopieren",
+      "it": "Testo da copiare",
+      "zh": "待复制文本",
+      "ja": "コピーするテキスト",
+      "ko": "복사할 텍스트",
+      "ar": "النص المراد نسخه",
+      "hi": "कॉपी करने के लिए पाठ"
+    }
+  },
+  {
+    "source": "Закрыть",
+    "translations": {
+      "ru": "Закрыть",
+      "en": "Close",
+      "es": "Cerrar",
+      "pt": "Fechar",
+      "fr": "Fermer",
+      "de": "Schließen",
+      "it": "Chiudi",
+      "zh": "关闭",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "ar": "إغلاق",
+      "hi": "बंद करें"
+    }
+  },
+  {
+    "source": "Запрос передан системному меню. Отправка или публикация не подтверждены.",
+    "translations": {
+      "ru": "Запрос передан системному меню. Отправка или публикация не подтверждены.",
+      "en": "The request was passed to the system share menu. Sending or publication has not been confirmed.",
+      "es": "La solicitud se pasó al menú de compartir del sistema. El envío o la publicación no se han confirmado.",
+      "pt": "A solicitação foi encaminhada ao menu de compartilhamento do sistema. O envio ou a publicação não foram confirmados.",
+      "fr": "La demande a été transmise au menu de partage du système. L’envoi ou la publication ne sont pas confirmés.",
+      "de": "Die Anfrage wurde an das systemeigene Teilen-Menü übergeben. Senden oder Veröffentlichung sind nicht bestätigt.",
+      "it": "La richiesta è stata passata al menu di condivisione del sistema. L’invio o la pubblicazione non sono confermati.",
+      "zh": "请求已交给系统分享菜单。尚未确认已发送或发布。",
+      "ja": "リクエストをシステムの共有メニューに渡しました。送信や公開は確認されていません。",
+      "ko": "요청을 시스템 공유 메뉴로 전달했습니다. 전송이나 게시는 확인되지 않았습니다.",
+      "ar": "مُرر الطلب إلى قائمة المشاركة في النظام. لم يتم تأكيد الإرسال أو النشر.",
+      "hi": "अनुरोध सिस्टम के साझा करने वाले मेनू को दिया गया। भेजने या प्रकाशन की पुष्टि नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Публикация или отправка не подтверждены.",
+    "translations": {
+      "ru": "Публикация или отправка не подтверждены.",
+      "en": "Publication or sending has not been confirmed.",
+      "es": "La publicación o el envío no se han confirmado.",
+      "pt": "A publicação ou o envio não foram confirmados.",
+      "fr": "La publication ou l’envoi ne sont pas confirmés.",
+      "de": "Veröffentlichung oder Senden sind nicht bestätigt.",
+      "it": "La pubblicazione o l’invio non sono confermati.",
+      "zh": "尚未确认已发布或发送。",
+      "ja": "公開や送信は確認されていません。",
+      "ko": "게시나 전송은 확인되지 않았습니다.",
+      "ar": "لم يتم تأكيد النشر أو الإرسال.",
+      "hi": "प्रकाशन या भेजने की पुष्टि नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Не удалось открыть системное меню. Скопируйте ссылку или описание.",
+    "translations": {
+      "ru": "Не удалось открыть системное меню. Скопируйте ссылку или описание.",
+      "en": "Could not open the system share menu. Copy the link or description.",
+      "es": "No se pudo abrir el menú de compartir del sistema. Copie el enlace o la descripción.",
+      "pt": "Não foi possível abrir o menu de compartilhamento do sistema. Copie o link ou a descrição.",
+      "fr": "Impossible d’ouvrir le menu de partage du système. Copiez le lien ou la description.",
+      "de": "Das systemeigene Teilen-Menü konnte nicht geöffnet werden. Kopieren Sie den Link oder die Beschreibung.",
+      "it": "Impossibile aprire il menu di condivisione del sistema. Copia il link o la descrizione.",
+      "zh": "无法打开系统分享菜单。请复制链接或描述。",
+      "ja": "システムの共有メニューを開けませんでした。リンクまたは説明をコピーしてください。",
+      "ko": "시스템 공유 메뉴를 열지 못했습니다. 링크나 설명을 복사하세요.",
+      "ar": "تعذر فتح قائمة المشاركة في النظام. انسخ الرابط أو الوصف.",
+      "hi": "सिस्टम का साझा करने वाला मेनू नहीं खुल सका। लिंक या विवरण कॉपी करें।"
+    }
+  },
+  {
+    "source": "Поставить звезду на GitHub",
+    "translations": {
+      "ru": "Поставить звезду на GitHub",
+      "en": "Star on GitHub",
+      "es": "Dar una estrella en GitHub",
+      "pt": "Dar uma estrela no GitHub",
+      "fr": "Ajouter une étoile sur GitHub",
+      "de": "Auf GitHub einen Stern vergeben",
+      "it": "Metti una stella su GitHub",
+      "zh": "在 GitHub 上标星",
+      "ja": "GitHubでスターを付ける",
+      "ko": "GitHub에서 별표 추가",
+      "ar": "إضافة نجمة على GitHub",
+      "hi": "GitHub पर स्टार दें"
+    }
+  },
+  {
+    "source": "Подтверждённая ссылка на репозиторий пока не добавлена.",
+    "translations": {
+      "ru": "Подтверждённая ссылка на репозиторий пока не добавлена.",
+      "en": "A verified repository link has not been added yet.",
+      "es": "Aún no se ha añadido un enlace verificado al repositorio.",
+      "pt": "Um link verificado para o repositório ainda não foi adicionado.",
+      "fr": "Aucun lien vérifié vers le dépôt n’a encore été ajouté.",
+      "de": "Ein bestätigter Link zum Repository wurde noch nicht hinzugefügt.",
+      "it": "Non è ancora stato aggiunto un link verificato al repository.",
+      "zh": "尚未添加经过确认的仓库链接。",
+      "ja": "確認済みのリポジトリリンクはまだ追加されていません。",
+      "ko": "확인된 저장소 링크가 아직 추가되지 않았습니다.",
+      "ar": "لم يُضف رابط متحقق منه للمستودع بعد.",
+      "hi": "सत्यापित रिपॉज़िटरी लिंक अभी नहीं जोड़ा गया है।"
+    }
+  },
+  {
+    "source": "Ссылка на репозиторий не прошла проверку.",
+    "translations": {
+      "ru": "Ссылка на репозиторий не прошла проверку.",
+      "en": "The repository link failed validation.",
+      "es": "El enlace al repositorio no superó la validación.",
+      "pt": "O link do repositório não passou na validação.",
+      "fr": "Le lien vers le dépôt n’a pas passé la validation.",
+      "de": "Der Repository-Link hat die Prüfung nicht bestanden.",
+      "it": "Il link al repository non ha superato la verifica.",
+      "zh": "仓库链接未通过验证。",
+      "ja": "リポジトリリンクの検証に失敗しました。",
+      "ko": "저장소 링크가 검증을 통과하지 못했습니다.",
+      "ar": "لم يجتز رابط المستودع التحقق.",
+      "hi": "रिपॉज़िटरी लिंक सत्यापन में सफल नहीं हुआ।"
+    }
+  },
+  {
+    "source": "Откроется репозиторий. Звезду можно поставить самостоятельно в GitHub.",
+    "translations": {
+      "ru": "Откроется репозиторий. Звезду можно поставить самостоятельно в GitHub.",
+      "en": "The repository will open. You can star it yourself on GitHub.",
+      "es": "Se abrirá el repositorio. Puede darle una estrella en GitHub.",
+      "pt": "O repositório será aberto. Você pode dar uma estrela diretamente no GitHub.",
+      "fr": "Le dépôt s’ouvrira. Vous pourrez lui ajouter une étoile sur GitHub.",
+      "de": "Das Repository wird geöffnet. Sie können ihm auf GitHub selbst einen Stern geben.",
+      "it": "Si aprirà il repository. Potrai assegnargli una stella direttamente su GitHub.",
+      "zh": "将打开仓库。您可以自行在 GitHub 上标星。",
+      "ja": "リポジトリが開きます。GitHubでご自身でスターを付けられます。",
+      "ko": "저장소가 열립니다. GitHub에서 직접 별표를 추가할 수 있습니다.",
+      "ar": "سيفتح المستودع. يمكنك إضافة نجمة له بنفسك على GitHub.",
+      "hi": "रिपॉज़िटरी खुलेगी। आप GitHub पर स्वयं स्टार दे सकते हैं।"
+    }
+  },
+  {
+    "source": "AthenOS — открытая лаборатория безопасной передачи задач между ИИ-агентами. Синтетические данные, проверяемые сценарии и исходный код для самостоятельной доработки.",
+    "translations": {
+      "ru": "AthenOS — открытая лаборатория безопасных экспериментов с передачей задач между ИИ-агентами. Синтетические данные, проверяемые сценарии и исходный код для самостоятельной доработки.",
+      "en": "AthenOS is an open lab for safe AI agent handoff experiments. Synthetic data, verifiable scenarios, and source code you can adapt.",
+      "es": "AthenOS es un laboratorio abierto para experimentar de forma segura con transferencias entre agentes de IA. Datos sintéticos, escenarios verificables y código fuente que puede adaptar.",
+      "pt": "AthenOS é um laboratório aberto para experimentos seguros de transferência entre agentes de IA. Dados sintéticos, cenários verificáveis e código-fonte que você pode adaptar.",
+      "fr": "AthenOS est un laboratoire ouvert pour expérimenter en toute sécurité les transferts entre agents IA. Données synthétiques, scénarios vérifiables et code source à adapter.",
+      "de": "AthenOS ist ein offenes Labor für sichere Experimente mit Aufgabenübergaben zwischen KI-Agenten. Synthetische Daten, überprüfbare Szenarien und Quellcode zur eigenen Weiterentwicklung.",
+      "it": "AthenOS è un laboratorio aperto per esperimenti sicuri di trasferimento tra agenti IA. Dati sintetici, scenari verificabili e codice sorgente da adattare.",
+      "zh": "AthenOS 是用于安全开展 AI 代理任务交接实验的开放实验室，提供合成数据、可验证场景和可自行修改的源代码。",
+      "ja": "AthenOSは、AIエージェント間のタスク引き継ぎを安全に試すオープンなラボです。合成データ、検証可能なシナリオ、自由に改良できるソースコードを提供します。",
+      "ko": "AthenOS는 AI 에이전트 간 작업 전달을 안전하게 실험하는 개방형 실험실입니다. 합성 데이터, 검증 가능한 시나리오와 직접 수정할 수 있는 소스 코드를 제공합니다.",
+      "ar": "AthenOS مختبر مفتوح للتجارب الآمنة على تسليم المهام بين وكلاء الذكاء الاصطناعي. بيانات اصطناعية وسيناريوهات قابلة للتحقق وشيفرة مصدرية يمكنك تطويرها.",
+      "hi": "AthenOS, AI एजेंटों के बीच कार्य हस्तांतरण के सुरक्षित प्रयोगों की खुली प्रयोगशाला है। सिंथेटिक डेटा, सत्यापित किए जा सकने वाले परिदृश्य और स्वयं संशोधित करने योग्य स्रोत कोड।"
+    }
+  },
+  {
+    "source": "AthenOS — лаборатория безопасных экспериментов",
+    "translations": {
+      "ru": "AthenOS — лаборатория безопасных экспериментов",
+      "en": "AthenOS — a lab for safe experiments",
+      "es": "AthenOS — laboratorio de experimentos seguros",
+      "pt": "AthenOS — laboratório de experimentos seguros",
+      "fr": "AthenOS — laboratoire d’expérimentation sûre",
+      "de": "AthenOS — Labor für sichere Experimente",
+      "it": "AthenOS — laboratorio di esperimenti sicuri",
+      "zh": "AthenOS — 安全实验室",
+      "ja": "AthenOS — 安全な実験のためのラボ",
+      "ko": "AthenOS — 안전한 실험을 위한 실험실",
+      "ar": "AthenOS — مختبر التجارب الآمنة",
+      "hi": "AthenOS — सुरक्षित प्रयोगों की प्रयोगशाला"
+    }
+  },
+  {
+    "source": "Копирование…",
+    "translations": {
+      "ru": "Копирование…",
+      "en": "Copying…",
+      "es": "Copiando…",
+      "pt": "Copiando…",
+      "fr": "Copie…",
+      "de": "Wird kopiert…",
+      "it": "Copia in corso…",
+      "zh": "正在复制…",
+      "ja": "コピー中…",
+      "ko": "복사 중…",
+      "ar": "جارٍ النسخ…",
+      "hi": "कॉपी हो रहा है…"
+    }
+  },
+  {
+    "source": "Открываем системное меню…",
+    "translations": {
+      "ru": "Открываем системное меню…",
+      "en": "Opening the system share menu…",
+      "es": "Abriendo el menú de compartir del sistema…",
+      "pt": "Abrindo o menu de compartilhamento do sistema…",
+      "fr": "Ouverture du menu de partage du système…",
+      "de": "Das systemeigene Teilen-Menü wird geöffnet…",
+      "it": "Apertura del menu di condivisione del sistema…",
+      "zh": "正在打开系统分享菜单…",
+      "ja": "システムの共有メニューを開いています…",
+      "ko": "시스템 공유 메뉴를 여는 중…",
+      "ar": "جارٍ فتح قائمة المشاركة في النظام…",
+      "hi": "सिस्टम का साझा करने वाला मेनू खुल रहा है…"
+    }
+  },
+  {
+    "source": "Описание проекта",
+    "translations": {
+      "ru": "Описание проекта",
+      "en": "Project description",
+      "es": "Descripción del proyecto",
+      "pt": "Descrição do projeto",
+      "fr": "Description du projet",
+      "de": "Projektbeschreibung",
+      "it": "Descrizione del progetto",
+      "zh": "项目描述",
+      "ja": "プロジェクトの説明",
+      "ko": "프로젝트 설명",
+      "ar": "وصف المشروع",
+      "hi": "परियोजना का विवरण"
+    }
+  },
+  {
+    "source": "Никакие внешние сервисы не подключаются автоматически.",
+    "translations": {
+      "ru": "Никакие внешние сервисы не подключаются автоматически.",
+      "en": "No external services are connected automatically.",
+      "es": "No se conecta automáticamente ningún servicio externo.",
+      "pt": "Nenhum serviço externo é conectado automaticamente.",
+      "fr": "Aucun service externe n’est connecté automatiquement.",
+      "de": "Es werden keine externen Dienste automatisch verbunden.",
+      "it": "Nessun servizio esterno viene collegato automaticamente.",
+      "zh": "不会自动连接任何外部服务。",
+      "ja": "外部サービスには自動接続しません。",
+      "ko": "외부 서비스를 자동으로 연결하지 않습니다.",
+      "ar": "لا يتم الاتصال بأي خدمات خارجية تلقائياً.",
+      "hi": "कोई बाहरी सेवा अपने आप नहीं जोड़ी जाती।"
+    }
+  },
+  {
+    "source": "Поделиться в X",
+    "translations": {
+      "ru": "Поделиться в X",
+      "en": "Share on X",
+      "es": "Compartir en X",
+      "pt": "Compartilhar no X",
+      "fr": "Partager sur X",
+      "de": "Auf X teilen",
+      "it": "Condividi su X",
+      "zh": "分享到 X",
+      "ja": "Xで共有",
+      "ko": "X에 공유",
+      "ar": "المشاركة على X",
+      "hi": "X पर साझा करें"
+    }
+  },
+  {
+    "source": "Поделиться в LinkedIn",
+    "translations": {
+      "ru": "Поделиться в LinkedIn",
+      "en": "Share on LinkedIn",
+      "es": "Compartir en LinkedIn",
+      "pt": "Compartilhar no LinkedIn",
+      "fr": "Partager sur LinkedIn",
+      "de": "Auf LinkedIn teilen",
+      "it": "Condividi su LinkedIn",
+      "zh": "分享到 LinkedIn",
+      "ja": "LinkedInで共有",
+      "ko": "LinkedIn에 공유",
+      "ar": "المشاركة على LinkedIn",
+      "hi": "LinkedIn पर साझा करें"
+    }
+  },
+  {
+    "source": "Поделиться в Telegram",
+    "translations": {
+      "ru": "Поделиться в Telegram",
+      "en": "Share on Telegram",
+      "es": "Compartir en Telegram",
+      "pt": "Compartilhar no Telegram",
+      "fr": "Partager sur Telegram",
+      "de": "Auf Telegram teilen",
+      "it": "Condividi su Telegram",
+      "zh": "分享到 Telegram",
+      "ja": "Telegramで共有",
+      "ko": "Telegram에 공유",
+      "ar": "المشاركة على Telegram",
+      "hi": "Telegram पर साझा करें"
+    }
+  },
+  {
+    "source": "Поделиться в WhatsApp",
+    "translations": {
+      "ru": "Поделиться в WhatsApp",
+      "en": "Share on WhatsApp",
+      "es": "Compartir en WhatsApp",
+      "pt": "Compartilhar no WhatsApp",
+      "fr": "Partager sur WhatsApp",
+      "de": "Auf WhatsApp teilen",
+      "it": "Condividi su WhatsApp",
+      "zh": "分享到 WhatsApp",
+      "ja": "WhatsAppで共有",
+      "ko": "WhatsApp에 공유",
+      "ar": "المشاركة على WhatsApp",
+      "hi": "WhatsApp पर साझा करें"
+    }
+  },
+  {
+    "source": "О HaLab",
+    "translations": {
+      "ru": "О HaLab",
+      "en": "About HaLab",
+      "es": "Sobre HaLab",
+      "pt": "Sobre o HaLab",
+      "fr": "À propos de HaLab",
+      "de": "Über HaLab",
+      "it": "Informazioni su HaLab",
+      "zh": "关于 HaLab",
+      "ja": "HaLab について",
+      "ko": "HaLab 소개",
+      "ar": "عن HaLab",
+      "hi": "HaLab के बारे में"
+    }
+  },
+  {
+    "source": "Руководство",
+    "translations": {
+      "ru": "Руководство",
+      "en": "Guide",
+      "es": "Guía",
+      "pt": "Guia",
+      "fr": "Guide",
+      "de": "Anleitung",
+      "it": "Guida",
+      "zh": "指南",
+      "ja": "ガイド",
+      "ko": "안내서",
+      "ar": "الدليل",
+      "hi": "मार्गदर्शिका"
+    }
+  },
+  {
+    "source": "Выберите сервис",
+    "translations": {
+      "ru": "Выберите сервис",
+      "en": "Choose a service",
+      "es": "Elige un servicio",
+      "pt": "Escolha um serviço",
+      "fr": "Choisissez un service",
+      "de": "Dienst auswählen",
+      "it": "Scegli un servizio",
+      "zh": "选择服务",
+      "ja": "サービスを選ぶ",
+      "ko": "서비스 선택",
+      "ar": "اختر خدمة",
+      "hi": "सेवा चुनें"
+    }
+  },
+  {
+    "source": "Открыть форму",
+    "translations": {
+      "ru": "Открыть форму",
+      "en": "Open composer",
+      "es": "Abrir formulario",
+      "pt": "Abrir formulário",
+      "fr": "Ouvrir le formulaire",
+      "de": "Formular öffnen",
+      "it": "Apri il modulo",
+      "zh": "打开发布窗口",
+      "ja": "投稿画面を開く",
+      "ko": "작성 화면 열기",
+      "ar": "فتح نموذج النشر",
+      "hi": "पोस्ट फ़ॉर्म खोलें"
+    }
+  },
+  {
+    "source": "Копировать ссылку для {n0}",
+    "translations": {
+      "ru": "Копировать ссылку для {n0}",
+      "en": "Copy link for {n0}",
+      "es": "Copiar enlace para {n0}",
+      "pt": "Copiar link para {n0}",
+      "fr": "Copier le lien pour {n0}",
+      "de": "Link für {n0} kopieren",
+      "it": "Copia il link per {n0}",
+      "zh": "复制用于 {n0} 的链接",
+      "ja": "{n0} 用のリンクをコピー",
+      "ko": "{n0}용 링크 복사",
+      "ar": "نسخ الرابط لاستخدامه في {n0}",
+      "hi": "{n0} के लिए लिंक कॉपी करें"
+    }
+  },
+  {
+    "source": "Открыть форму для {n0}",
+    "translations": {
+      "ru": "Открыть форму для {n0}",
+      "en": "Open composer for {n0}",
+      "es": "Abrir formulario de {n0}",
+      "pt": "Abrir formulário do {n0}",
+      "fr": "Ouvrir le formulaire de {n0}",
+      "de": "Formular für {n0} öffnen",
+      "it": "Apri il modulo di {n0}",
+      "zh": "打开 {n0} 发布窗口",
+      "ja": "{n0} の投稿画面を開く",
+      "ko": "{n0} 작성 화면 열기",
+      "ar": "فتح نموذج النشر في {n0}",
+      "hi": "{n0} का पोस्ट फ़ॉर्म खोलें"
+    }
+  },
+  {
+    "source": "Открыть {n0}",
+    "translations": {
+      "ru": "Открыть {n0}",
+      "en": "Open {n0}",
+      "es": "Abrir {n0}",
+      "pt": "Abrir {n0}",
+      "fr": "Ouvrir {n0}",
+      "de": "{n0} öffnen",
+      "it": "Apri {n0}",
+      "zh": "打开 {n0}",
+      "ja": "{n0} を開く",
+      "ko": "{n0} 열기",
+      "ar": "فتح {n0}",
+      "hi": "{n0} खोलें"
+    }
+  },
+  {
+    "source": "Форма откроется с публичной ссылкой. Отправку или публикацию подтверждаете вы.",
+    "translations": {
+      "ru": "Форма откроется с публичной ссылкой. Отправку или публикацию подтверждаете вы.",
+      "en": "The composer opens with the public link. You confirm sending or publishing.",
+      "es": "El formulario se abre con el enlace público. Tú confirmas el envío o la publicación.",
+      "pt": "O formulário abre com o link público. Você confirma o envio ou a publicação.",
+      "fr": "Le formulaire s’ouvre avec le lien public. Vous confirmez l’envoi ou la publication.",
+      "de": "Das Formular öffnet sich mit dem öffentlichen Link. Sie bestätigen das Senden oder Veröffentlichen.",
+      "it": "Il modulo si apre con il link pubblico. Sei tu a confermare l’invio o la pubblicazione.",
+      "zh": "发布窗口会填入公开链接。发送或发布由您确认。",
+      "ja": "公開リンクを入力した投稿画面が開きます。送信や公開はご自身で確定してください。",
+      "ko": "공개 링크가 입력된 작성 화면이 열립니다. 전송이나 게시 여부는 직접 확인하세요.",
+      "ar": "يفتح نموذج النشر مع الرابط العام. أنت من يؤكد الإرسال أو النشر.",
+      "hi": "पोस्ट फ़ॉर्म में सार्वजनिक लिंक होगा। भेजने या प्रकाशित करने की पुष्टि आप करेंगे।"
+    }
+  },
+  {
+    "source": "Вставьте скопированную ссылку там, где сервис это разрешает. Открытие сервиса — отдельное действие.",
+    "translations": {
+      "ru": "Вставьте скопированную ссылку там, где сервис это разрешает. Открытие сервиса — отдельное действие.",
+      "en": "Paste the copied link where the service permits it. Opening the service is a separate action.",
+      "es": "Pega el enlace copiado donde el servicio lo permita. Abrir el servicio es una acción aparte.",
+      "pt": "Cole o link copiado onde o serviço permitir. Abrir o serviço é uma ação separada.",
+      "fr": "Collez le lien copié là où le service le permet. L’ouverture du service est une action distincte.",
+      "de": "Fügen Sie den kopierten Link dort ein, wo der Dienst es erlaubt. Den Dienst öffnen Sie in einem separaten Schritt.",
+      "it": "Incolla il link copiato dove il servizio lo consente. L’apertura del servizio è un’azione separata.",
+      "zh": "请在服务允许的位置粘贴复制的链接。打开该服务需另行操作。",
+      "ja": "サービスで許可された場所にリンクを貼り付けてください。サービスを開く操作は別途必要です。",
+      "ko": "서비스에서 허용하는 위치에 복사한 링크를 붙여 넣으세요. 서비스 열기는 별도 동작입니다.",
+      "ar": "ألصق الرابط المنسوخ حيث تسمح الخدمة بذلك. فتح الخدمة إجراء منفصل.",
+      "hi": "कॉपी किया गया लिंक वहीं पेस्ट करें जहाँ सेवा इसकी अनुमति देती है। सेवा खोलना एक अलग कार्रवाई है।"
+    }
+  },
+  {
+    "source": "Это способы поделиться ссылкой, а не аккаунты AthenOS в соцсетях.",
+    "translations": {
+      "ru": "Это способы поделиться ссылкой, а не аккаунты AthenOS в соцсетях.",
+      "en": "These are ways to share the link, not AthenOS social media accounts.",
+      "es": "Son formas de compartir el enlace, no cuentas de AthenOS en redes sociales.",
+      "pt": "Estas são formas de compartilhar o link, não contas do AthenOS nas redes sociais.",
+      "fr": "Ce sont des moyens de partager le lien, pas des comptes AthenOS sur les réseaux sociaux.",
+      "de": "Dies sind Möglichkeiten zum Teilen des Links, keine Social-Media-Konten von AthenOS.",
+      "it": "Sono modi per condividere il link, non account social di AthenOS.",
+      "zh": "这些选项用于分享链接，并非 AthenOS 的社交账号。",
+      "ja": "これらはリンクを共有する方法であり、AthenOS の公式アカウントではありません。",
+      "ko": "링크를 공유하는 방법이며 AthenOS의 소셜 미디어 계정이 아닙니다.",
+      "ar": "هذه طرق لمشاركة الرابط، وليست حسابات AthenOS على وسائل التواصل.",
+      "hi": "ये लिंक साझा करने के तरीके हैं, AthenOS के सोशल मीडिया खाते नहीं।"
+    }
+  },
+  {
+    "source": "Ссылка скопирована. Вставьте её в выбранном сервисе; публикация не подтверждена.",
+    "translations": {
+      "ru": "Ссылка скопирована. Вставьте её в выбранном сервисе; публикация не подтверждена.",
+      "en": "Link copied. Paste it into the chosen service; publication is not confirmed.",
+      "es": "Enlace copiado. Pégalo en el servicio elegido; la publicación no está confirmada.",
+      "pt": "Link copiado. Cole-o no serviço escolhido; a publicação não está confirmada.",
+      "fr": "Lien copié. Collez-le dans le service choisi ; la publication n’est pas confirmée.",
+      "de": "Link kopiert. Fügen Sie ihn im gewählten Dienst ein; eine Veröffentlichung ist nicht bestätigt.",
+      "it": "Link copiato. Incollalo nel servizio scelto; la pubblicazione non è confermata.",
+      "zh": "链接已复制。请粘贴到所选服务中；尚未确认发布。",
+      "ja": "リンクをコピーしました。選択したサービスに貼り付けてください。公開は確認されていません。",
+      "ko": "링크를 복사했습니다. 선택한 서비스에 붙여 넣으세요. 게시는 확인되지 않았습니다.",
+      "ar": "تم نسخ الرابط. ألصقه في الخدمة المختارة؛ لم يتم تأكيد النشر.",
+      "hi": "लिंक कॉपी हो गया। इसे चुनी गई सेवा में पेस्ट करें; प्रकाशन की पुष्टि नहीं हुई है।"
+    }
+  }
+]

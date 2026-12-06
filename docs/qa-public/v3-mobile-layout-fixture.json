@@ -1,0 +1,55 @@
+{
+  "kind": "layout-only read-only synthetic API fixture",
+  "frameWidth": 390,
+  "frameHeight": 844,
+  "results": [
+    {
+      "language": "ru",
+      "view": "access",
+      "client": 375,
+      "dir": "ltr",
+      "lang": "ru",
+      "scroll": 375
+    },
+    {
+      "language": "ru",
+      "view": "files",
+      "client": 375,
+      "dir": "ltr",
+      "lang": "ru",
+      "scroll": 375
+    },
+    {
+      "language": "ru",
+      "view": "events",
+      "client": 375,
+      "dir": "ltr",
+      "lang": "ru",
+      "scroll": 375
+    },
+    {
+      "language": "ar",
+      "view": "access",
+      "client": 375,
+      "dir": "rtl",
+      "lang": "ar",
+      "scroll": 375
+    },
+    {
+      "language": "ar",
+      "view": "files",
+      "client": 375,
+      "dir": "rtl",
+      "lang": "ar",
+      "scroll": 375
+    },
+    {
+      "language": "ar",
+      "view": "events",
+      "client": 375,
+      "dir": "rtl",
+      "lang": "ar",
+      "scroll": 375
+    }
+  ]
+}

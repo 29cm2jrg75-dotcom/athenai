@@ -1,0 +1,1073 @@
+[
+  {
+    "source": "Подтвердите, что файл содержит только вымышленные данные.",
+    "translations": {
+      "ru": "Подтвердите, что файл содержит только вымышленные данные.",
+      "en": "Confirm that the file contains only fictional data.",
+      "es": "Confirme que el archivo contiene solo datos ficticios.",
+      "pt": "Confirme que o arquivo contém apenas dados fictícios.",
+      "fr": "Confirmez que le fichier ne contient que des données fictives.",
+      "de": "Bestätigen Sie, dass die Datei nur fiktive Daten enthält.",
+      "it": "Conferma che il file contenga solo dati fittizi.",
+      "zh": "请确认文件仅包含虚构数据。",
+      "ja": "ファイルに架空のデータのみが含まれることを確認してください。",
+      "ko": "파일에 가상 데이터만 포함되어 있는지 확인하세요.",
+      "ar": "أكد أن الملف يحتوي على بيانات خيالية فقط.",
+      "hi": "पुष्टि करें कि फ़ाइल में केवल काल्पनिक डेटा है।"
+    }
+  },
+  {
+    "source": "Имя файла или расширение не поддерживается.",
+    "translations": {
+      "ru": "Имя файла или расширение не поддерживается.",
+      "en": "The filename or extension is not supported.",
+      "es": "El nombre o la extensión del archivo no es compatible.",
+      "pt": "O nome ou a extensão do arquivo não é compatível.",
+      "fr": "Le nom ou l’extension du fichier n’est pas pris en charge.",
+      "de": "Dateiname oder Erweiterung wird nicht unterstützt.",
+      "it": "Il nome o l’estensione del file non è supportato.",
+      "zh": "不支持此文件名或扩展名。",
+      "ja": "ファイル名または拡張子に対応していません。",
+      "ko": "파일 이름 또는 확장자를 지원하지 않습니다.",
+      "ar": "اسم الملف أو امتداده غير مدعوم.",
+      "hi": "फ़ाइल का नाम या एक्सटेंशन समर्थित नहीं है।"
+    }
+  },
+  {
+    "source": "Разрешены только TXT, MD, CSV и JSON.",
+    "translations": {
+      "ru": "Разрешены только TXT, MD, CSV и JSON.",
+      "en": "Only TXT, MD, CSV and JSON are allowed.",
+      "es": "Solo se permiten TXT, MD, CSV y JSON.",
+      "pt": "Somente TXT, MD, CSV e JSON são permitidos.",
+      "fr": "Seuls TXT, MD, CSV et JSON sont autorisés.",
+      "de": "Nur TXT, MD, CSV und JSON sind erlaubt.",
+      "it": "Sono ammessi solo TXT, MD, CSV e JSON.",
+      "zh": "仅允许 TXT、MD、CSV 和 JSON。",
+      "ja": "TXT、MD、CSV、JSON のみ使用できます。",
+      "ko": "TXT, MD, CSV, JSON만 허용됩니다.",
+      "ar": "يسمح فقط بـ TXT وMD وCSV وJSON.",
+      "hi": "केवल TXT, MD, CSV और JSON की अनुमति है।"
+    }
+  },
+  {
+    "source": "Файл пуст или превышает ограничение размера.",
+    "translations": {
+      "ru": "Файл пуст или превышает ограничение размера.",
+      "en": "The file is empty or exceeds the size limit.",
+      "es": "El archivo está vacío o supera el límite de tamaño.",
+      "pt": "O arquivo está vazio ou excede o limite de tamanho.",
+      "fr": "Le fichier est vide ou dépasse la taille maximale.",
+      "de": "Die Datei ist leer oder überschreitet die Größenbegrenzung.",
+      "it": "Il file è vuoto o supera il limite di dimensione.",
+      "zh": "文件为空或超过大小限制。",
+      "ja": "ファイルが空か、サイズ上限を超えています。",
+      "ko": "파일이 비어 있거나 크기 제한을 초과했습니다.",
+      "ar": "الملف فارغ أو يتجاوز حد الحجم.",
+      "hi": "फ़ाइल खाली है या आकार सीमा से बड़ी है।"
+    }
+  },
+  {
+    "source": "Нужен текст UTF-8 без управляющих символов.",
+    "translations": {
+      "ru": "Нужен текст UTF-8 без управляющих символов.",
+      "en": "UTF-8 text without control characters is required.",
+      "es": "Se requiere texto UTF-8 sin caracteres de control.",
+      "pt": "É necessário texto UTF-8 sem caracteres de controle.",
+      "fr": "Un texte UTF-8 sans caractères de contrôle est requis.",
+      "de": "UTF-8-Text ohne Steuerzeichen ist erforderlich.",
+      "it": "È richiesto testo UTF-8 senza caratteri di controllo.",
+      "zh": "需要不含控制字符的 UTF-8 文本。",
+      "ja": "制御文字を含まない UTF-8 テキストが必要です。",
+      "ko": "제어 문자가 없는 UTF-8 텍스트가 필요합니다.",
+      "ar": "يلزم نص UTF-8 دون محارف تحكم.",
+      "hi": "नियंत्रण वर्णों के बिना UTF-8 टेक्स्ट आवश्यक है।"
+    }
+  },
+  {
+    "source": "JSON некорректен, слишком сложен или содержит запрещённые ключи.",
+    "translations": {
+      "ru": "JSON некорректен, слишком сложен или содержит запрещённые ключи.",
+      "en": "JSON is invalid, too complex or contains forbidden keys.",
+      "es": "El JSON no es válido, es demasiado complejo o contiene claves prohibidas.",
+      "pt": "O JSON é inválido, complexo demais ou contém chaves proibidas.",
+      "fr": "Le JSON est invalide, trop complexe ou contient des clés interdites.",
+      "de": "JSON ist ungültig, zu komplex oder enthält verbotene Schlüssel.",
+      "it": "Il JSON non è valido, è troppo complesso o contiene chiavi vietate.",
+      "zh": "JSON 无效、过于复杂或包含禁止的键。",
+      "ja": "JSON が無効、複雑すぎる、または禁止キーを含んでいます。",
+      "ko": "JSON이 잘못되었거나 너무 복잡하거나 금지된 키가 있습니다.",
+      "ar": "JSON غير صالح أو معقد جدًا أو يحتوي على مفاتيح ممنوعة.",
+      "hi": "JSON अमान्य, बहुत जटिल है या उसमें प्रतिबंधित कुंजियाँ हैं।"
+    }
+  },
+  {
+    "source": "В JSON нужен корневой маркер synthetic: true или public_demo: true.",
+    "translations": {
+      "ru": "В JSON нужен корневой маркер synthetic: true или public_demo: true.",
+      "en": "JSON needs a root marker synthetic: true or public_demo: true.",
+      "es": "El JSON necesita el marcador raíz synthetic: true o public_demo: true.",
+      "pt": "O JSON precisa do marcador raiz synthetic: true ou public_demo: true.",
+      "fr": "Le JSON nécessite le marqueur racine synthetic: true ou public_demo: true.",
+      "de": "JSON benötigt die Wurzelmarkierung synthetic: true oder public_demo: true.",
+      "it": "Il JSON richiede il marcatore radice synthetic: true o public_demo: true.",
+      "zh": "JSON 根对象必须标记 synthetic: true 或 public_demo: true。",
+      "ja": "JSON のルートに synthetic: true または public_demo: true が必要です。",
+      "ko": "JSON 루트에 synthetic: true 또는 public_demo: true 표시가 필요합니다.",
+      "ar": "يحتاج JSON إلى الوسم الجذري synthetic: true أو public_demo: true.",
+      "hi": "JSON के मूल में synthetic: true या public_demo: true चिह्न चाहिए।"
+    }
+  },
+  {
+    "source": "CSV некорректен или содержит формулу. Используйте обычный текст в ячейках.",
+    "translations": {
+      "ru": "CSV некорректен или содержит формулу. Используйте обычный текст в ячейках.",
+      "en": "CSV is invalid or contains a formula. Use plain text in cells.",
+      "es": "El CSV no es válido o contiene una fórmula. Use texto simple en las celdas.",
+      "pt": "O CSV é inválido ou contém fórmula. Use texto simples nas células.",
+      "fr": "Le CSV est invalide ou contient une formule. Utilisez du texte simple dans les cellules.",
+      "de": "CSV ist ungültig oder enthält eine Formel. Verwenden Sie einfachen Text in Zellen.",
+      "it": "Il CSV non è valido o contiene una formula. Usa testo semplice nelle celle.",
+      "zh": "CSV 无效或包含公式。请在单元格中使用纯文本。",
+      "ja": "CSV が無効か数式を含んでいます。セルには通常のテキストを使用してください。",
+      "ko": "CSV가 잘못되었거나 수식을 포함합니다. 셀에는 일반 텍스트를 사용하세요.",
+      "ar": "CSV غير صالح أو يحتوي على صيغة. استخدم نصًا عاديًا في الخلايا.",
+      "hi": "CSV अमान्य है या उसमें फ़ॉर्मूला है। सेल में सादा टेक्स्ट रखें।"
+    }
+  },
+  {
+    "source": "Обнаружен похожий на секрет фрагмент. Используйте только вымышленный пример.",
+    "translations": {
+      "ru": "Обнаружен фрагмент, похожий на секретные данные. Используйте только вымышленный пример.",
+      "en": "A secret-like fragment was detected. Use a fictional example only.",
+      "es": "Se detectó un fragmento parecido a un secreto. Use solo un ejemplo ficticio.",
+      "pt": "Foi detectado um trecho parecido com segredo. Use apenas um exemplo fictício.",
+      "fr": "Un fragment ressemblant à un secret a été détecté. Utilisez uniquement un exemple fictif.",
+      "de": "Ein Fragment ähnelt einem Geheimnis. Verwenden Sie nur ein fiktives Beispiel.",
+      "it": "È stato rilevato un frammento simile a un segreto. Usa solo un esempio fittizio.",
+      "zh": "检测到疑似机密信息的片段。请仅使用虚构示例。",
+      "ja": "秘密情報に似た断片を検出しました。架空の例のみ使用してください。",
+      "ko": "비밀 정보와 유사한 부분을 발견했습니다. 가상 예시만 사용하세요.",
+      "ar": "اكتُشف جزء يشبه معلومة سرية. استخدم مثالًا خياليًا فقط.",
+      "hi": "गोपनीय जानकारी जैसा अंश मिला। केवल काल्पनिक उदाहरण उपयोग करें।"
+    }
+  },
+  {
+    "source": "Достигнут лимит файлов в этой вкладке.",
+    "translations": {
+      "ru": "Достигнут лимит файлов в этой вкладке.",
+      "en": "This tab has reached its file limit.",
+      "es": "Se alcanzó el límite de archivos de esta pestaña.",
+      "pt": "O limite de arquivos desta aba foi atingido.",
+      "fr": "La limite de fichiers de cet onglet est atteinte.",
+      "de": "Das Dateilimit dieses Tabs ist erreicht.",
+      "it": "È stato raggiunto il limite di file di questa scheda.",
+      "zh": "已达到此标签页的文件数量上限。",
+      "ja": "このタブのファイル数上限に達しました。",
+      "ko": "이 탭의 파일 수 제한에 도달했습니다.",
+      "ar": "تم بلوغ حد الملفات في علامة التبويب هذه.",
+      "hi": "इस टैब में फ़ाइलों की सीमा पूरी हो गई है।"
+    }
+  },
+  {
+    "source": "Превышен общий объём файлов в этой вкладке.",
+    "translations": {
+      "ru": "Превышен общий объём файлов в этой вкладке.",
+      "en": "The total file size limit for this tab was exceeded.",
+      "es": "Se superó el límite de tamaño total de los archivos de esta pestaña.",
+      "pt": "O limite de tamanho total dos arquivos desta aba foi excedido.",
+      "fr": "La taille totale des fichiers de cet onglet dépasse la limite autorisée.",
+      "de": "Das Gesamtgrößenlimit für Dateien in diesem Tab wurde überschritten.",
+      "it": "È stato superato il limite di dimensione totale dei file di questa scheda.",
+      "zh": "此标签页的文件总大小超限。",
+      "ja": "このタブのファイル合計サイズが上限を超えています。",
+      "ko": "이 탭의 전체 파일 크기 제한을 초과했습니다.",
+      "ar": "تم تجاوز الحجم الإجمالي للملفات في علامة التبويب هذه.",
+      "hi": "इस टैब की कुल फ़ाइल आकार सीमा पार हो गई है।"
+    }
+  },
+  {
+    "source": "Не удалось проверить SHA-256. Файл не добавлен.",
+    "translations": {
+      "ru": "Не удалось проверить SHA-256. Файл не добавлен.",
+      "en": "SHA-256 could not be verified. The file was not added.",
+      "es": "No se pudo verificar SHA-256. El archivo no se añadió.",
+      "pt": "Não foi possível verificar SHA-256. O arquivo não foi adicionado.",
+      "fr": "Impossible de vérifier SHA-256. Le fichier n’a pas été ajouté.",
+      "de": "SHA-256 konnte nicht geprüft werden. Die Datei wurde nicht hinzugefügt.",
+      "it": "Impossibile verificare SHA-256. Il file non è stato aggiunto.",
+      "zh": "无法验证 SHA-256。文件未添加。",
+      "ja": "SHA-256 を検証できませんでした。ファイルは追加されていません。",
+      "ko": "SHA-256을 확인할 수 없습니다. 파일을 추가하지 않았습니다.",
+      "ar": "تعذر التحقق من SHA-256. لم يُضف الملف.",
+      "hi": "SHA-256 सत्यापित नहीं हुआ। फ़ाइल नहीं जोड़ी गई।"
+    }
+  },
+  {
+    "source": "Содержимое изменилось: проверка SHA-256 не пройдена.",
+    "translations": {
+      "ru": "Содержимое изменилось: проверка SHA-256 не пройдена.",
+      "en": "Content changed: SHA-256 verification failed.",
+      "es": "El contenido cambió: falló la verificación SHA-256.",
+      "pt": "O conteúdo mudou: a verificação SHA-256 falhou.",
+      "fr": "Le contenu a changé : la vérification SHA-256 a échoué.",
+      "de": "Inhalt geändert: SHA-256-Prüfung fehlgeschlagen.",
+      "it": "Il contenuto è cambiato: verifica SHA-256 non riuscita.",
+      "zh": "内容已更改：SHA-256 验证失败。",
+      "ja": "内容が変更されています。SHA-256 検証に失敗しました。",
+      "ko": "내용이 변경되어 SHA-256 검증에 실패했습니다.",
+      "ar": "تغير المحتوى: فشل التحقق من SHA-256.",
+      "hi": "सामग्री बदल गई: SHA-256 सत्यापन विफल रहा।"
+    }
+  },
+  {
+    "source": "Для файла нужна дата виртуального сценария 2030.",
+    "translations": {
+      "ru": "Для файла нужна дата виртуального сценария 2030 года.",
+      "en": "The file needs a date in the virtual 2030 scenario.",
+      "es": "El archivo necesita una fecha del escenario virtual de 2030.",
+      "pt": "O arquivo precisa de uma data do cenário virtual de 2030.",
+      "fr": "Le fichier nécessite une date du scénario virtuel de 2030.",
+      "de": "Die Datei benötigt ein Datum im virtuellen Szenario 2030.",
+      "it": "Il file richiede una data dello scenario virtuale 2030.",
+      "zh": "文件需要虚拟 2030 年场景中的日期。",
+      "ja": "ファイルには仮想シナリオ 2030 年の日付が必要です。",
+      "ko": "파일에는 가상 2030년 시나리오 날짜가 필요합니다.",
+      "ar": "يحتاج الملف إلى تاريخ ضمن السيناريو الافتراضي لعام 2030.",
+      "hi": "फ़ाइल को आभासी 2030 परिदृश्य की तारीख चाहिए।"
+    }
+  },
+  {
+    "source": "Номер учебного файла некорректен.",
+    "translations": {
+      "ru": "Номер учебного файла некорректен.",
+      "en": "The demo file number is invalid.",
+      "es": "El número de archivo de demostración no es válido.",
+      "pt": "O número do arquivo de demonstração é inválido.",
+      "fr": "Le numéro du fichier de démonstration est invalide.",
+      "de": "Die Nummer der Demodatei ist ungültig.",
+      "it": "Il numero del file dimostrativo non è valido.",
+      "zh": "演示文件编号无效。",
+      "ja": "デモファイルの番号が無効です。",
+      "ko": "데모 파일 번호가 잘못되었습니다.",
+      "ar": "رقم الملف التجريبي غير صالح.",
+      "hi": "डेमो फ़ाइल संख्या अमान्य है।"
+    }
+  },
+  {
+    "source": "{n0} КиБ",
+    "translations": {
+      "ru": "{n0} КиБ",
+      "en": "{n0} KiB",
+      "es": "{n0} KiB",
+      "pt": "{n0} KiB",
+      "fr": "{n0} Kio",
+      "de": "{n0} KiB",
+      "it": "{n0} KiB",
+      "zh": "{n0} KiB",
+      "ja": "{n0} KiB",
+      "ko": "{n0} KiB",
+      "ar": "{n0} KiB",
+      "hi": "{n0} KiB"
+    }
+  },
+  {
+    "source": "Файлы и обмен",
+    "translations": {
+      "ru": "Файлы и обмен",
+      "en": "Files and exchange",
+      "es": "Archivos e intercambio",
+      "pt": "Arquivos e troca",
+      "fr": "Fichiers et échanges",
+      "de": "Dateien und Austausch",
+      "it": "File e scambio",
+      "zh": "文件与交换",
+      "ja": "ファイルと受け渡し",
+      "ko": "파일과 교환",
+      "ar": "الملفات والتبادل",
+      "hi": "फ़ाइलें और आदान-प्रदान"
+    }
+  },
+  {
+    "source": "Учебные вложения, текстовый просмотр и проверяемые скачивания.",
+    "translations": {
+      "ru": "Учебные вложения, текстовый просмотр и проверяемые скачивания.",
+      "en": "Demo attachments, text previews and verified download preparation.",
+      "es": "Adjuntos de prueba, vista de texto y preparación verificada de descargas.",
+      "pt": "Anexos de demonstração, visualização de texto e preparação verificada de downloads.",
+      "fr": "Pièces jointes de démonstration, aperçu texte et préparation vérifiée des téléchargements.",
+      "de": "Demoanhänge, Textvorschau und geprüfte Downloadvorbereitung.",
+      "it": "Allegati dimostrativi, anteprima testuale e preparazione verificata dei download.",
+      "zh": "演示附件、文本预览和经过验证的下载准备。",
+      "ja": "デモ添付、テキストプレビュー、検証付きダウンロード準備。",
+      "ko": "데모 첨부 파일, 텍스트 미리보기, 검증된 다운로드 준비.",
+      "ar": "مرفقات تجريبية ومعاينة نصية وإعداد تنزيلات مع التحقق.",
+      "hi": "डेमो संलग्नक, टेक्स्ट पूर्वावलोकन और सत्यापित डाउनलोड तैयारी।"
+    }
+  },
+  {
+    "source": "Только эта вкладка",
+    "translations": {
+      "ru": "Только эта вкладка",
+      "en": "This tab only",
+      "es": "Solo esta pestaña",
+      "pt": "Somente esta aba",
+      "fr": "Cet onglet uniquement",
+      "de": "Nur dieser Tab",
+      "it": "Solo questa scheda",
+      "zh": "仅限此标签页",
+      "ja": "このタブのみ",
+      "ko": "이 탭에서만",
+      "ar": "علامة التبويب هذه فقط",
+      "hi": "केवल यह टैब"
+    }
+  },
+  {
+    "source": "Данные остаются в памяти вкладки",
+    "translations": {
+      "ru": "Данные остаются в памяти вкладки",
+      "en": "Data stays in this tab’s memory",
+      "es": "Los datos quedan en la memoria de esta pestaña",
+      "pt": "Os dados ficam na memória desta aba",
+      "fr": "Les données restent dans la mémoire de cet onglet",
+      "de": "Daten bleiben im Speicher dieses Tabs",
+      "it": "I dati restano nella memoria di questa scheda",
+      "zh": "数据保留在此标签页的内存中",
+      "ja": "データはこのタブのメモリ内に保持されます",
+      "ko": "데이터는 이 탭의 메모리에 유지됩니다",
+      "ar": "تبقى البيانات في ذاكرة علامة التبويب",
+      "hi": "डेटा इस टैब की मेमोरी में रहता है"
+    }
+  },
+  {
+    "source": "На сервер файлы не отправляются. После обновления страницы они исчезнут. Скачайте нужные материалы заранее.",
+    "translations": {
+      "ru": "На сервер файлы не отправляются. После обновления страницы они исчезнут. Скачайте нужные материалы заранее.",
+      "en": "Files are not sent to a server. They disappear after a page refresh. Download anything you need first.",
+      "es": "Los archivos no se envían a un servidor. Desaparecen al recargar la página. Descargue antes lo que necesite.",
+      "pt": "Os arquivos não são enviados a um servidor. Eles desaparecem ao recarregar a página. Baixe antes o que precisar.",
+      "fr": "Les fichiers ne sont pas envoyés à un serveur. Ils disparaissent après actualisation. Téléchargez d’abord ce qui vous est utile.",
+      "de": "Dateien werden nicht an einen Server gesendet. Beim Neuladen verschwinden sie. Laden Sie benötigte Inhalte vorher herunter.",
+      "it": "I file non vengono inviati a un server. Scompaiono ricaricando la pagina. Scarica prima ciò che ti serve.",
+      "zh": "文件不会发送到服务器。刷新页面后文件会消失。请提前下载需要保留的内容。",
+      "ja": "ファイルはサーバーに送信されません。ページ更新後に消えます。必要なものは先にダウンロードしてください。",
+      "ko": "파일은 서버로 전송되지 않습니다. 새로고침하면 사라집니다. 필요한 자료는 미리 다운로드하세요.",
+      "ar": "لا تُرسل الملفات إلى خادم. تختفي بعد تحديث الصفحة. نزّل المواد التي تحتاجها مسبقًا.",
+      "hi": "फ़ाइलें सर्वर पर नहीं भेजी जातीं। पेज रीफ़्रेश करने पर वे गायब हो जाती हैं। ज़रूरी सामग्री पहले डाउनलोड करें।"
+    }
+  },
+  {
+    "source": "Добавить учебный файл",
+    "translations": {
+      "ru": "Добавить учебный файл",
+      "en": "Add a demo file",
+      "es": "Añadir archivo de prueba",
+      "pt": "Adicionar arquivo de demonstração",
+      "fr": "Ajouter un fichier de démonstration",
+      "de": "Demodatei hinzufügen",
+      "it": "Aggiungi file dimostrativo",
+      "zh": "添加演示文件",
+      "ja": "デモファイルを追加",
+      "ko": "데모 파일 추가",
+      "ar": "إضافة ملف تجريبي",
+      "hi": "डेमो फ़ाइल जोड़ें"
+    }
+  },
+  {
+    "source": "Я использую только вымышленные данные без личных сведений и секретов.",
+    "translations": {
+      "ru": "Я использую только вымышленные данные без личных сведений и секретов.",
+      "en": "I use only fictional data without personal information or secrets.",
+      "es": "Uso solo datos ficticios sin información personal ni secretos.",
+      "pt": "Uso somente dados fictícios sem informações pessoais ou segredos.",
+      "fr": "J’utilise uniquement des données fictives sans informations personnelles ni secrets.",
+      "de": "Ich verwende nur fiktive Daten ohne persönliche Angaben oder Geheimnisse.",
+      "it": "Uso solo dati fittizi senza informazioni personali o segreti.",
+      "zh": "我仅使用不含个人信息或机密信息的虚构数据。",
+      "ja": "個人情報や秘密情報を含まない架空のデータのみ使用します。",
+      "ko": "개인 정보나 비밀 정보가 없는 가상 데이터만 사용합니다.",
+      "ar": "أستخدم بيانات خيالية فقط دون معلومات شخصية أو أسرار.",
+      "hi": "मैं केवल काल्पनिक डेटा उपयोग करता हूँ जिसमें निजी जानकारी या रहस्य नहीं हैं।"
+    }
+  },
+  {
+    "source": "Выберите или перетащите файл",
+    "translations": {
+      "ru": "Выберите или перетащите файл",
+      "en": "Choose or drop a file",
+      "es": "Elija o arrastre un archivo",
+      "pt": "Escolha ou arraste um arquivo",
+      "fr": "Choisissez ou déposez un fichier",
+      "de": "Datei auswählen oder hier ablegen",
+      "it": "Scegli o trascina un file",
+      "zh": "选择或拖入文件",
+      "ja": "ファイルを選択またはドロップ",
+      "ko": "파일을 선택하거나 끌어놓으세요",
+      "ar": "اختر ملفًا أو اسحبه هنا",
+      "hi": "फ़ाइल चुनें या यहाँ छोड़ें"
+    }
+  },
+  {
+    "source": "До 512 КиБ на файл. Только текст UTF-8.",
+    "translations": {
+      "ru": "До 512 КиБ на файл. Только текст UTF-8.",
+      "en": "Up to 512 KiB per file. UTF-8 text only.",
+      "es": "Hasta 512 KiB por archivo. Solo texto UTF-8.",
+      "pt": "Até 512 KiB por arquivo. Somente texto UTF-8.",
+      "fr": "Jusqu’à 512 Kio par fichier. Texte UTF-8 uniquement.",
+      "de": "Bis zu 512 KiB pro Datei. Nur UTF-8-Text.",
+      "it": "Fino a 512 KiB per file. Solo testo UTF-8.",
+      "zh": "每个文件最多 512 KiB。仅限 UTF-8 文本。",
+      "ja": "1 ファイル最大 512 KiB。UTF-8 テキストのみ。",
+      "ko": "파일당 최대 512 KiB. UTF-8 텍스트만 가능합니다.",
+      "ar": "حتى 512 KiB لكل ملف. نص UTF-8 فقط.",
+      "hi": "हर फ़ाइल अधिकतम 512 KiB। केवल UTF-8 टेक्स्ट।"
+    }
+  },
+  {
+    "source": "Выбрать файлы",
+    "translations": {
+      "ru": "Выбрать файлы",
+      "en": "Choose files",
+      "es": "Elegir archivos",
+      "pt": "Escolher arquivos",
+      "fr": "Choisir des fichiers",
+      "de": "Dateien auswählen",
+      "it": "Scegli file",
+      "zh": "选择文件",
+      "ja": "ファイルを選択",
+      "ko": "파일 선택",
+      "ar": "اختيار ملفات",
+      "hi": "फ़ाइलें चुनें"
+    }
+  },
+  {
+    "source": "Выбрать учебные файлы",
+    "translations": {
+      "ru": "Выбрать учебные файлы",
+      "en": "Choose demo files",
+      "es": "Elegir archivos de prueba",
+      "pt": "Escolher arquivos de demonstração",
+      "fr": "Choisir des fichiers de démonstration",
+      "de": "Demodateien auswählen",
+      "it": "Scegli file dimostrativi",
+      "zh": "选择演示文件",
+      "ja": "デモファイルを選択",
+      "ko": "데모 파일 선택",
+      "ar": "اختيار ملفات تجريبية",
+      "hi": "डेमो फ़ाइलें चुनें"
+    }
+  },
+  {
+    "source": "Имена заменяются на учебные. Содержимое автоматически не обезличивается: перед добавлением проверьте его самостоятельно.",
+    "translations": {
+      "ru": "Имена заменяются на учебные. Содержимое автоматически не обезличивается: перед добавлением проверьте его самостоятельно.",
+      "en": "Names are replaced with demo names. Content is not automatically anonymized: check it yourself before adding.",
+      "es": "Los nombres se sustituyen por nombres de prueba. El contenido no se anonimiza automáticamente: revíselo antes de añadirlo.",
+      "pt": "Os nomes são substituídos por nomes de demonstração. O conteúdo não é anonimizado automaticamente: confira antes de adicionar.",
+      "fr": "Les noms sont remplacés par des noms de démonstration. Le contenu n’est pas anonymisé automatiquement : vérifiez-le avant l’ajout.",
+      "de": "Namen werden durch Demonamen ersetzt. Inhalte werden nicht automatisch anonymisiert: Prüfen Sie sie vor dem Hinzufügen.",
+      "it": "I nomi vengono sostituiti con nomi dimostrativi. Il contenuto non viene anonimizzato automaticamente: controllalo prima di aggiungerlo.",
+      "zh": "文件名会替换为演示名称。内容不会自动匿名化：添加前请自行检查。",
+      "ja": "名前はデモ用の名前に置き換えられます。内容は自動で匿名化されません。追加前にご自身で確認してください。",
+      "ko": "이름은 데모 이름으로 바뀝니다. 내용은 자동 익명화되지 않으므로 추가 전에 직접 확인하세요.",
+      "ar": "تُستبدل الأسماء بأسماء تجريبية. لا تُزال هوية المحتوى تلقائيًا: افحصه بنفسك قبل إضافته.",
+      "hi": "नाम डेमो नामों से बदले जाते हैं। सामग्री अपने-आप अनाम नहीं होती: जोड़ने से पहले स्वयं जाँचें।"
+    }
+  },
+  {
+    "source": "Правила проверки",
+    "translations": {
+      "ru": "Правила проверки",
+      "en": "Validation rules",
+      "es": "Reglas de validación",
+      "pt": "Regras de validação",
+      "fr": "Règles de validation",
+      "de": "Prüfregeln",
+      "it": "Regole di verifica",
+      "zh": "验证规则",
+      "ja": "検証ルール",
+      "ko": "검증 규칙",
+      "ar": "قواعد التحقق",
+      "hi": "सत्यापन नियम"
+    }
+  },
+  {
+    "source": "Не более 12 файлов и 2 МиБ суммарно.",
+    "translations": {
+      "ru": "Не более 12 файлов и 2 МиБ суммарно.",
+      "en": "Up to 12 files and 2 MiB in total.",
+      "es": "Hasta 12 archivos y 2 MiB en total.",
+      "pt": "Até 12 arquivos e 2 MiB no total.",
+      "fr": "Jusqu’à 12 fichiers et 2 Mio au total.",
+      "de": "Bis zu 12 Dateien und insgesamt 2 MiB.",
+      "it": "Fino a 12 file e 2 MiB totali.",
+      "zh": "最多 12 个文件，总计 2 MiB。",
+      "ja": "最大 12 ファイル、合計 2 MiB。",
+      "ko": "최대 12개 파일, 총 2 MiB.",
+      "ar": "حتى 12 ملفًا و2 MiB إجمالًا.",
+      "hi": "अधिकतम 12 फ़ाइलें और कुल 2 MiB।"
+    }
+  },
+  {
+    "source": "HTML, SVG, архивы, исполняемые и двоичные файлы не принимаются.",
+    "translations": {
+      "ru": "HTML, SVG, архивы, исполняемые и двоичные файлы не принимаются.",
+      "en": "HTML, SVG, archives, executable and binary files are not accepted.",
+      "es": "No se aceptan HTML, SVG, archivos comprimidos, ejecutables ni binarios.",
+      "pt": "HTML, SVG, arquivos compactados, executáveis e binários não são aceitos.",
+      "fr": "HTML, SVG, archives, fichiers exécutables et binaires sont refusés.",
+      "de": "HTML, SVG, Archive, ausführbare und binäre Dateien werden nicht angenommen.",
+      "it": "HTML, SVG, archivi, file eseguibili e binari non sono accettati.",
+      "zh": "不接受 HTML、SVG、压缩包、可执行文件和二进制文件。",
+      "ja": "HTML、SVG、アーカイブ、実行可能ファイル、バイナリファイルは受け付けません。",
+      "ko": "HTML, SVG, 압축 파일, 실행 파일, 바이너리 파일은 허용하지 않습니다.",
+      "ar": "لا تُقبل ملفات HTML وSVG والأرشيفات والملفات التنفيذية والثنائية.",
+      "hi": "HTML, SVG, आर्काइव, निष्पादन योग्य और बाइनरी फ़ाइलें स्वीकार नहीं होतीं।"
+    }
+  },
+  {
+    "source": "JSON должен содержать synthetic: true или public_demo: true. Формулы в CSV отклоняются.",
+    "translations": {
+      "ru": "JSON должен содержать synthetic: true или public_demo: true. Формулы в CSV отклоняются.",
+      "en": "JSON must contain synthetic: true or public_demo: true. CSV formulas are rejected.",
+      "es": "El JSON debe contener synthetic: true o public_demo: true. Se rechazan las fórmulas CSV.",
+      "pt": "O JSON deve conter synthetic: true ou public_demo: true. Fórmulas em CSV são rejeitadas.",
+      "fr": "Le JSON doit contenir synthetic: true ou public_demo: true. Les formules CSV sont refusées.",
+      "de": "JSON muss synthetic: true oder public_demo: true enthalten. CSV-Formeln werden abgelehnt.",
+      "it": "Il JSON deve contenere synthetic: true o public_demo: true. Le formule CSV vengono rifiutate.",
+      "zh": "JSON 必须包含 synthetic: true 或 public_demo: true。拒绝 CSV 公式。",
+      "ja": "JSON には synthetic: true または public_demo: true が必要です。CSV 数式は拒否されます。",
+      "ko": "JSON에 synthetic: true 또는 public_demo: true가 있어야 합니다. CSV 수식은 거부됩니다.",
+      "ar": "يجب أن يحتوي JSON على synthetic: true أو public_demo: true. تُرفض صيغ CSV.",
+      "hi": "JSON में synthetic: true या public_demo: true होना चाहिए। CSV फ़ॉर्मूले अस्वीकार होते हैं।"
+    }
+  },
+  {
+    "source": "SHA-256 проверяет целостность, но не подтверждает безопасность или отсутствие личных данных.",
+    "translations": {
+      "ru": "SHA-256 проверяет целостность, но не подтверждает безопасность или отсутствие личных данных.",
+      "en": "SHA-256 checks integrity but does not confirm safety or the absence of personal data.",
+      "es": "SHA-256 comprueba la integridad, pero no confirma la seguridad ni la ausencia de datos personales.",
+      "pt": "SHA-256 verifica a integridade, mas não confirma a segurança nem a ausência de dados pessoais.",
+      "fr": "SHA-256 vérifie l’intégrité, mais ne confirme ni la sécurité ni l’absence de données personnelles.",
+      "de": "SHA-256 prüft die Integrität, bestätigt aber weder Sicherheit noch das Fehlen persönlicher Daten.",
+      "it": "SHA-256 verifica l’integrità, ma non conferma la sicurezza né l’assenza di dati personali.",
+      "zh": "SHA-256 用于校验完整性，并不证明内容安全或不含个人数据。",
+      "ja": "SHA-256 は整合性を検証しますが、安全性や個人情報がないことを保証しません。",
+      "ko": "SHA-256은 무결성을 확인하지만 안전성이나 개인 정보의 부재를 보장하지 않습니다.",
+      "ar": "يتحقق SHA-256 من سلامة المحتوى، لكنه لا يؤكد أمانه أو خلوه من البيانات الشخصية.",
+      "hi": "SHA-256 अखंडता जाँचता है, लेकिन सुरक्षा या निजी डेटा के न होने की पुष्टि नहीं करता।"
+    }
+  },
+  {
+    "source": "Начните с вымышленного примера",
+    "translations": {
+      "ru": "Начните с вымышленного примера",
+      "en": "Start with a fictional example",
+      "es": "Comience con un ejemplo ficticio",
+      "pt": "Comece com um exemplo fictício",
+      "fr": "Commencez par un exemple fictif",
+      "de": "Mit einem fiktiven Beispiel beginnen",
+      "it": "Inizia con un esempio fittizio",
+      "zh": "从虚构示例开始",
+      "ja": "架空の例から始める",
+      "ko": "가상 예시로 시작",
+      "ar": "ابدأ بمثال خيالي",
+      "hi": "काल्पनिक उदाहरण से शुरू करें"
+    }
+  },
+  {
+    "source": "Добавить пример",
+    "translations": {
+      "ru": "Добавить пример",
+      "en": "Add example",
+      "es": "Añadir ejemplo",
+      "pt": "Adicionar exemplo",
+      "fr": "Ajouter un exemple",
+      "de": "Beispiel hinzufügen",
+      "it": "Aggiungi esempio",
+      "zh": "添加示例",
+      "ja": "例を追加",
+      "ko": "예시 추가",
+      "ar": "إضافة مثال",
+      "hi": "उदाहरण जोड़ें"
+    }
+  },
+  {
+    "source": "Файлы в этой вкладке",
+    "translations": {
+      "ru": "Файлы в этой вкладке",
+      "en": "Files in this tab",
+      "es": "Archivos de esta pestaña",
+      "pt": "Arquivos nesta aba",
+      "fr": "Fichiers dans cet onglet",
+      "de": "Dateien in diesem Tab",
+      "it": "File in questa scheda",
+      "zh": "此标签页中的文件",
+      "ja": "このタブのファイル",
+      "ko": "이 탭의 파일",
+      "ar": "ملفات علامة التبويب",
+      "hi": "इस टैब की फ़ाइलें"
+    }
+  },
+  {
+    "source": "{n0} из {n1} файлов",
+    "translations": {
+      "ru": "Файлы: {n0} из {n1}",
+      "en": "{n0} of {n1} files",
+      "es": "{n0} de {n1} archivos",
+      "pt": "{n0} de {n1} arquivos",
+      "fr": "{n0} fichiers sur {n1}",
+      "de": "{n0} von {n1} Dateien",
+      "it": "{n0} di {n1} file",
+      "zh": "{n0} / {n1} 个文件",
+      "ja": "{n1} ファイル中 {n0}",
+      "ko": "{n1}개 중 {n0}개 파일",
+      "ar": "الملفات: {n0} من {n1}",
+      "hi": "{n1} में से {n0} फ़ाइलें"
+    }
+  },
+  {
+    "source": "Очистить",
+    "translations": {
+      "ru": "Очистить",
+      "en": "Clear",
+      "es": "Vaciar",
+      "pt": "Limpar",
+      "fr": "Vider",
+      "de": "Leeren",
+      "it": "Svuota",
+      "zh": "清空",
+      "ja": "空にする",
+      "ko": "비우기",
+      "ar": "إفراغ",
+      "hi": "खाली करें"
+    }
+  },
+  {
+    "source": "Заявлено: synthetic",
+    "translations": {
+      "ru": "Заявлено: синтетические данные",
+      "en": "Declared: synthetic",
+      "es": "Declarado: synthetic",
+      "pt": "Declarado: synthetic",
+      "fr": "Déclaré : synthetic",
+      "de": "Deklariert: synthetic",
+      "it": "Dichiarato: synthetic",
+      "zh": "声明：synthetic",
+      "ja": "申告：synthetic",
+      "ko": "선언: synthetic",
+      "ar": "التصريح: synthetic",
+      "hi": "घोषित: synthetic"
+    }
+  },
+  {
+    "source": "Вкладка пока пуста",
+    "translations": {
+      "ru": "Вкладка пока пуста",
+      "en": "This tab is empty",
+      "es": "Esta pestaña está vacía",
+      "pt": "Esta aba está vazia",
+      "fr": "Cet onglet est vide",
+      "de": "Dieser Tab ist leer",
+      "it": "Questa scheda è vuota",
+      "zh": "此标签页暂无文件",
+      "ja": "このタブは空です",
+      "ko": "이 탭은 비어 있습니다",
+      "ar": "علامة التبويب فارغة",
+      "hi": "यह टैब खाली है"
+    }
+  },
+  {
+    "source": "Добавьте вымышленный пример или выберите локальный текстовый файл.",
+    "translations": {
+      "ru": "Добавьте вымышленный пример или выберите локальный текстовый файл.",
+      "en": "Add a fictional example or choose a local text file.",
+      "es": "Añada un ejemplo ficticio o elija un archivo de texto local.",
+      "pt": "Adicione um exemplo fictício ou escolha um arquivo de texto local.",
+      "fr": "Ajoutez un exemple fictif ou choisissez un fichier texte local.",
+      "de": "Fügen Sie ein fiktives Beispiel hinzu oder wählen Sie eine lokale Textdatei.",
+      "it": "Aggiungi un esempio fittizio o scegli un file di testo locale.",
+      "zh": "添加虚构示例或选择本地文本文件。",
+      "ja": "架空の例を追加するか、ローカルのテキストファイルを選択してください。",
+      "ko": "가상 예시를 추가하거나 로컬 텍스트 파일을 선택하세요.",
+      "ar": "أضف مثالًا خياليًا أو اختر ملفًا نصيًا محليًا.",
+      "hi": "काल्पनिक उदाहरण जोड़ें या स्थानीय टेक्स्ट फ़ाइल चुनें।"
+    }
+  },
+  {
+    "source": "Проверяем формат и целостность…",
+    "translations": {
+      "ru": "Проверяем формат и целостность…",
+      "en": "Checking format and integrity…",
+      "es": "Comprobando formato e integridad…",
+      "pt": "Verificando formato e integridade…",
+      "fr": "Vérification du format et de l’intégrité…",
+      "de": "Format und Integrität werden geprüft…",
+      "it": "Verifica di formato e integrità…",
+      "zh": "正在检查格式和完整性…",
+      "ja": "形式と整合性を検証中…",
+      "ko": "형식과 무결성 확인 중…",
+      "ar": "جارٍ فحص التنسيق وسلامة المحتوى…",
+      "hi": "फ़ॉर्मैट और अखंडता जाँची जा रही है…"
+    }
+  },
+  {
+    "source": "Подтверждение удаления",
+    "translations": {
+      "ru": "Подтверждение удаления",
+      "en": "Confirm removal",
+      "es": "Confirmar eliminación",
+      "pt": "Confirmar remoção",
+      "fr": "Confirmer la suppression",
+      "de": "Entfernung bestätigen",
+      "it": "Conferma rimozione",
+      "zh": "确认删除",
+      "ja": "削除の確認",
+      "ko": "삭제 확인",
+      "ar": "تأكيد الحذف",
+      "hi": "हटाने की पुष्टि"
+    }
+  },
+  {
+    "source": "Очистить все файлы из памяти этой вкладки?",
+    "translations": {
+      "ru": "Очистить все файлы из памяти этой вкладки?",
+      "en": "Clear all files from this tab’s memory?",
+      "es": "¿Eliminar todos los archivos de la memoria de esta pestaña?",
+      "pt": "Limpar todos os arquivos da memória desta aba?",
+      "fr": "Supprimer tous les fichiers de la mémoire de cet onglet ?",
+      "de": "Alle Dateien aus dem Speicher dieses Tabs entfernen?",
+      "it": "Rimuovere tutti i file dalla memoria di questa scheda?",
+      "zh": "清空此标签页内存中的所有文件？",
+      "ja": "このタブのメモリから全ファイルを削除しますか？",
+      "ko": "이 탭의 메모리에서 모든 파일을 비울까요?",
+      "ar": "هل تريد إفراغ كل الملفات من ذاكرة علامة التبويب؟",
+      "hi": "इस टैब की मेमोरी से सभी फ़ाइलें हटाएँ?"
+    }
+  },
+  {
+    "source": "Удалить выбранный файл из памяти вкладки?",
+    "translations": {
+      "ru": "Удалить выбранный файл из памяти вкладки?",
+      "en": "Remove the selected file from this tab’s memory?",
+      "es": "¿Eliminar el archivo seleccionado de la memoria de esta pestaña?",
+      "pt": "Remover o arquivo selecionado da memória desta aba?",
+      "fr": "Supprimer le fichier sélectionné de la mémoire de cet onglet ?",
+      "de": "Ausgewählte Datei aus dem Speicher dieses Tabs entfernen?",
+      "it": "Rimuovere il file selezionato dalla memoria di questa scheda?",
+      "zh": "从此标签页内存中删除选定文件？",
+      "ja": "選択したファイルをこのタブのメモリから削除しますか？",
+      "ko": "선택한 파일을 이 탭의 메모리에서 삭제할까요?",
+      "ar": "هل تريد حذف الملف المحدد من ذاكرة علامة التبويب؟",
+      "hi": "चुनी गई फ़ाइल इस टैब की मेमोरी से हटाएँ?"
+    }
+  },
+  {
+    "source": "Подтвердить удаление",
+    "translations": {
+      "ru": "Подтвердить удаление",
+      "en": "Confirm removal",
+      "es": "Confirmar eliminación",
+      "pt": "Confirmar remoção",
+      "fr": "Confirmer la suppression",
+      "de": "Entfernung bestätigen",
+      "it": "Conferma rimozione",
+      "zh": "确认删除",
+      "ja": "削除を確認",
+      "ko": "삭제 확인",
+      "ar": "تأكيد الحذف",
+      "hi": "हटाने की पुष्टि करें"
+    }
+  },
+  {
+    "source": "Отмена",
+    "translations": {
+      "ru": "Отмена",
+      "en": "Cancel",
+      "es": "Cancelar",
+      "pt": "Cancelar",
+      "fr": "Annuler",
+      "de": "Abbrechen",
+      "it": "Annulla",
+      "zh": "取消",
+      "ja": "キャンセル",
+      "ko": "취소",
+      "ar": "إلغاء",
+      "hi": "रद्द करें"
+    }
+  },
+  {
+    "source": "Текстовый просмотр",
+    "translations": {
+      "ru": "Текстовый просмотр",
+      "en": "Text preview",
+      "es": "Vista de texto",
+      "pt": "Visualização de texto",
+      "fr": "Aperçu texte",
+      "de": "Textvorschau",
+      "it": "Anteprima testuale",
+      "zh": "文本预览",
+      "ja": "テキストプレビュー",
+      "ko": "텍스트 미리보기",
+      "ar": "معاينة نصية",
+      "hi": "टेक्स्ट पूर्वावलोकन"
+    }
+  },
+  {
+    "source": "Скачать файл",
+    "translations": {
+      "ru": "Скачать файл",
+      "en": "Download file",
+      "es": "Descargar archivo",
+      "pt": "Baixar arquivo",
+      "fr": "Télécharger le fichier",
+      "de": "Datei herunterladen",
+      "it": "Scarica file",
+      "zh": "下载文件",
+      "ja": "ファイルをダウンロード",
+      "ko": "파일 다운로드",
+      "ar": "تنزيل الملف",
+      "hi": "फ़ाइल डाउनलोड करें"
+    }
+  },
+  {
+    "source": "Удалить",
+    "translations": {
+      "ru": "Удалить",
+      "en": "Remove",
+      "es": "Eliminar",
+      "pt": "Remover",
+      "fr": "Supprimer",
+      "de": "Entfernen",
+      "it": "Rimuovi",
+      "zh": "删除",
+      "ja": "削除",
+      "ko": "삭제",
+      "ar": "حذف",
+      "hi": "हटाएँ"
+    }
+  },
+  {
+    "source": "Содержимое показывается как текст. Ссылки, разметка и код не исполняются.",
+    "translations": {
+      "ru": "Содержимое показывается как текст. Ссылки, разметка и код не исполняются.",
+      "en": "Content is shown as text. Links, markup and code are not executed.",
+      "es": "El contenido se muestra como texto. Los enlaces, el marcado y el código no se ejecutan.",
+      "pt": "O conteúdo é exibido como texto. Links, marcação e código não são executados.",
+      "fr": "Le contenu s’affiche en texte. Les liens, le balisage et le code ne sont pas exécutés.",
+      "de": "Inhalte werden als Text angezeigt. Links, Auszeichnung und Code werden nicht ausgeführt.",
+      "it": "Il contenuto viene mostrato come testo. Link, formattazione e codice non vengono eseguiti.",
+      "zh": "内容仅作为文本显示，不执行链接、标记或代码。",
+      "ja": "内容はテキストとして表示されます。リンク、マークアップ、コードは実行されません。",
+      "ko": "내용은 텍스트로 표시됩니다. 링크, 마크업, 코드는 실행되지 않습니다.",
+      "ar": "يُعرض المحتوى كنص. لا تُنفّذ الروابط أو التنسيقات أو الشيفرة.",
+      "hi": "सामग्री टेक्स्ट के रूप में दिखाई जाती है। लिंक, मार्कअप और कोड निष्पादित नहीं होते।"
+    }
+  },
+  {
+    "source": "Содержимое учебного файла",
+    "translations": {
+      "ru": "Содержимое учебного файла",
+      "en": "Demo file content",
+      "es": "Contenido del archivo de prueba",
+      "pt": "Conteúdo do arquivo de demonstração",
+      "fr": "Contenu du fichier de démonstration",
+      "de": "Inhalt der Demodatei",
+      "it": "Contenuto del file dimostrativo",
+      "zh": "演示文件内容",
+      "ja": "デモファイルの内容",
+      "ko": "데모 파일 내용",
+      "ar": "محتوى الملف التجريبي",
+      "hi": "डेमो फ़ाइल की सामग्री"
+    }
+  },
+  {
+    "source": "Просмотр сокращён. При скачивании сохраняется весь проверенный файл.",
+    "translations": {
+      "ru": "Просмотр сокращён. При скачивании сохраняется весь проверенный файл.",
+      "en": "Preview is shortened. The complete verified file is retained for download.",
+      "es": "Vista abreviada. La descarga conserva todo el archivo verificado.",
+      "pt": "Visualização reduzida. O download preserva todo o arquivo verificado.",
+      "fr": "Aperçu abrégé. Le téléchargement conserve l’intégralité du fichier vérifié.",
+      "de": "Vorschau gekürzt. Der Download enthält die vollständige geprüfte Datei.",
+      "it": "Anteprima abbreviata. Il download conserva l’intero file verificato.",
+      "zh": "预览已截短。下载时保留完整且已验证的文件。",
+      "ja": "プレビューは省略されています。ダウンロードには検証済みの全内容が含まれます。",
+      "ko": "미리보기가 축약되었습니다. 다운로드에는 검증된 전체 파일이 유지됩니다.",
+      "ar": "المعاينة مختصرة. يحتفظ التنزيل بالملف الكامل الذي تم التحقق منه.",
+      "hi": "पूर्वावलोकन छोटा किया गया है। डाउनलोड में पूरी सत्यापित फ़ाइल रहती है।"
+    }
+  },
+  {
+    "source": "Это локальный учебный обмен, а не защищённое облачное хранилище. Личный кабинет не ограничивает доступ к файлам этой вкладки.",
+    "translations": {
+      "ru": "Это локальный учебный обмен, а не защищённое облачное хранилище. Личный кабинет не ограничивает доступ к файлам этой вкладки.",
+      "en": "This is local demo exchange, not protected cloud storage. The personal dashboard does not restrict access to this tab’s files.",
+      "es": "Es un intercambio local de prueba, no almacenamiento protegido en la nube. El área personal no restringe el acceso a los archivos de esta pestaña.",
+      "pt": "Esta é uma troca local de demonstração, não armazenamento protegido na nuvem. A área pessoal não restringe o acesso aos arquivos desta aba.",
+      "fr": "Il s’agit d’un échange local de démonstration, pas d’un stockage cloud protégé. L’espace personnel ne limite pas l’accès aux fichiers de cet onglet.",
+      "de": "Dies ist ein lokaler Demoaustausch, kein geschützter Cloudspeicher. Der persönliche Bereich begrenzt den Zugriff auf Dateien dieses Tabs nicht.",
+      "it": "È uno scambio dimostrativo locale, non un archivio cloud protetto. L’area personale non limita l’accesso ai file di questa scheda.",
+      "zh": "这是本地演示交换，不是受保护的云存储。个人空间不会限制对此标签页文件的访问。",
+      "ja": "これはローカルのデモ受け渡しであり、保護されたクラウドストレージではありません。個人ページはこのタブのファイルへのアクセスを制限しません。",
+      "ko": "이는 로컬 데모 교환이며 보호된 클라우드 저장소가 아닙니다. 개인 공간은 이 탭의 파일 접근을 제한하지 않습니다.",
+      "ar": "هذا تبادل تجريبي محلي وليس تخزينًا سحابيًا محميًا. لا تقيد المساحة الشخصية الوصول إلى ملفات علامة التبويب.",
+      "hi": "यह स्थानीय डेमो आदान-प्रदान है, सुरक्षित क्लाउड स्टोरेज नहीं। निजी क्षेत्र इस टैब की फ़ाइलों तक पहुँच सीमित नहीं करता।"
+    }
+  },
+  {
+    "source": "Часть файлов добавлена. Отклонённые файлы не сохранены.",
+    "translations": {
+      "ru": "Часть файлов добавлена. Отклонённые файлы не сохранены.",
+      "en": "Some files were added. Rejected files were not retained.",
+      "es": "Se añadieron algunos archivos. Los rechazados no se conservaron.",
+      "pt": "Alguns arquivos foram adicionados. Os rejeitados não foram mantidos.",
+      "fr": "Certains fichiers ont été ajoutés. Les fichiers refusés n’ont pas été conservés.",
+      "de": "Einige Dateien wurden hinzugefügt. Abgelehnte Dateien wurden nicht behalten.",
+      "it": "Alcuni file sono stati aggiunti. I file rifiutati non sono stati conservati.",
+      "zh": "部分文件已添加。被拒绝的文件未保留。",
+      "ja": "一部のファイルを追加しました。拒否されたファイルは保持していません。",
+      "ko": "일부 파일이 추가되었습니다. 거부된 파일은 보관하지 않았습니다.",
+      "ar": "أُضيفت بعض الملفات. لم تُحفظ الملفات المرفوضة.",
+      "hi": "कुछ फ़ाइलें जोड़ी गईं। अस्वीकृत फ़ाइलें रखी नहीं गईं।"
+    }
+  },
+  {
+    "source": "Файлы не добавлены.",
+    "translations": {
+      "ru": "Файлы не добавлены.",
+      "en": "No files were added.",
+      "es": "No se añadieron archivos.",
+      "pt": "Nenhum arquivo foi adicionado.",
+      "fr": "Aucun fichier ajouté.",
+      "de": "Keine Dateien hinzugefügt.",
+      "it": "Nessun file aggiunto.",
+      "zh": "未添加文件。",
+      "ja": "ファイルは追加されていません。",
+      "ko": "파일이 추가되지 않았습니다.",
+      "ar": "لم تُضف أي ملفات.",
+      "hi": "कोई फ़ाइल नहीं जोड़ी गई।"
+    }
+  },
+  {
+    "source": "Файлы проверены и добавлены в память вкладки.",
+    "translations": {
+      "ru": "Файлы проверены и добавлены в память вкладки.",
+      "en": "Files were checked and added to this tab’s memory.",
+      "es": "Los archivos se comprobaron y añadieron a la memoria de esta pestaña.",
+      "pt": "Os arquivos foram verificados e adicionados à memória desta aba.",
+      "fr": "Les fichiers ont été vérifiés et ajoutés à la mémoire de cet onglet.",
+      "de": "Dateien wurden geprüft und dem Speicher dieses Tabs hinzugefügt.",
+      "it": "I file sono stati verificati e aggiunti alla memoria di questa scheda.",
+      "zh": "文件已验证并添加到此标签页内存中。",
+      "ja": "ファイルを検証し、このタブのメモリに追加しました。",
+      "ko": "파일을 검증하여 이 탭의 메모리에 추가했습니다.",
+      "ar": "تم فحص الملفات وإضافتها إلى ذاكرة علامة التبويب.",
+      "hi": "फ़ाइलों को जाँचकर इस टैब की मेमोरी में जोड़ा गया।"
+    }
+  },
+  {
+    "source": "Повтор найден по SHA-256. Второй экземпляр не добавлен.",
+    "translations": {
+      "ru": "Повтор найден по SHA-256. Второй экземпляр не добавлен.",
+      "en": "SHA-256 found a duplicate. A second copy was not added.",
+      "es": "SHA-256 encontró un duplicado. No se añadió otra copia.",
+      "pt": "SHA-256 encontrou uma duplicata. Uma segunda cópia não foi adicionada.",
+      "fr": "SHA-256 a détecté un doublon. Aucune seconde copie ajoutée.",
+      "de": "SHA-256 erkannte ein Duplikat. Keine zweite Kopie wurde hinzugefügt.",
+      "it": "SHA-256 ha rilevato un duplicato. Nessuna seconda copia aggiunta.",
+      "zh": "SHA-256 检测到重复内容。未添加第二份副本。",
+      "ja": "SHA-256 で重複を検出しました。2 つ目のコピーは追加していません。",
+      "ko": "SHA-256으로 중복을 찾았습니다. 두 번째 사본은 추가하지 않았습니다.",
+      "ar": "اكتشف SHA-256 تكرارًا. لم تُضف نسخة ثانية.",
+      "hi": "SHA-256 से डुप्लिकेट मिला। दूसरी प्रति नहीं जोड़ी गई।"
+    }
+  },
+  {
+    "source": "Файл подготовлен и проверен. Проверьте скачивание в браузере.",
+    "translations": {
+      "ru": "Файл подготовлен и проверен. Проверьте скачивание в браузере.",
+      "en": "File prepared and verified. Check your browser’s downloads.",
+      "es": "Archivo preparado y verificado. Compruebe las descargas del navegador.",
+      "pt": "Arquivo preparado e verificado. Confira os downloads do navegador.",
+      "fr": "Fichier préparé et vérifié. Consultez les téléchargements du navigateur.",
+      "de": "Datei vorbereitet und geprüft. Prüfen Sie die Downloads Ihres Browsers.",
+      "it": "File preparato e verificato. Controlla i download del browser.",
+      "zh": "文件已准备并验证。请检查浏览器下载列表。",
+      "ja": "ファイルを準備し検証しました。ブラウザのダウンロードを確認してください。",
+      "ko": "파일을 준비하고 검증했습니다. 브라우저 다운로드를 확인하세요.",
+      "ar": "تم إعداد الملف والتحقق منه. تحقق من تنزيلات المتصفح.",
+      "hi": "फ़ाइल तैयार और सत्यापित है। ब्राउज़र डाउनलोड जाँचें।"
+    }
+  },
+  {
+    "source": "Вымышленный пример добавлен в память вкладки.",
+    "translations": {
+      "ru": "Вымышленный пример добавлен в память вкладки.",
+      "en": "A fictional example was added to this tab’s memory.",
+      "es": "Se añadió un ejemplo ficticio a la memoria de esta pestaña.",
+      "pt": "Um exemplo fictício foi adicionado à memória desta aba.",
+      "fr": "Un exemple fictif a été ajouté à la mémoire de cet onglet.",
+      "de": "Ein fiktives Beispiel wurde dem Speicher dieses Tabs hinzugefügt.",
+      "it": "Un esempio fittizio è stato aggiunto alla memoria di questa scheda.",
+      "zh": "虚构示例已添加到此标签页内存中。",
+      "ja": "架空の例をこのタブのメモリに追加しました。",
+      "ko": "가상 예시를 이 탭의 메모리에 추가했습니다.",
+      "ar": "أُضيف مثال خيالي إلى ذاكرة علامة التبويب.",
+      "hi": "इस टैब की मेमोरी में एक काल्पनिक उदाहरण जोड़ा गया।"
+    }
+  },
+  {
+    "source": "Удаление из памяти вкладки проверено.",
+    "translations": {
+      "ru": "Удаление из памяти вкладки проверено.",
+      "en": "Removal from this tab’s memory was verified.",
+      "es": "Se verificó la eliminación de la memoria de esta pestaña.",
+      "pt": "A remoção da memória desta aba foi verificada.",
+      "fr": "La suppression de la mémoire de cet onglet a été vérifiée.",
+      "de": "Entfernung aus dem Speicher dieses Tabs wurde geprüft.",
+      "it": "La rimozione dalla memoria di questa scheda è stata verificata.",
+      "zh": "已验证文件从此标签页内存中移除。",
+      "ja": "このタブのメモリからの削除を確認しました。",
+      "ko": "이 탭의 메모리에서 삭제되었음을 확인했습니다.",
+      "ar": "تم التحقق من الحذف من ذاكرة علامة التبويب.",
+      "hi": "इस टैब की मेमोरी से हटाना सत्यापित हुआ।"
+    }
+  },
+  {
+    "source": "Удаление не подтверждено.",
+    "translations": {
+      "ru": "Удаление не подтверждено.",
+      "en": "Removal was not confirmed.",
+      "es": "La eliminación no se confirmó.",
+      "pt": "A remoção não foi confirmada.",
+      "fr": "La suppression n’a pas été confirmée.",
+      "de": "Entfernung nicht bestätigt.",
+      "it": "La rimozione non è stata confermata.",
+      "zh": "尚未确认删除。",
+      "ja": "削除は未確認です。",
+      "ko": "삭제가 확인되지 않았습니다.",
+      "ar": "لم يتأكد الحذف.",
+      "hi": "हटाने की पुष्टि नहीं हुई।"
+    }
+  },
+  {
+    "source": "ЛОКАЛЬНЫЕ ФАЙЛЫ",
+    "translations": {
+      "ru": "ЛОКАЛЬНЫЕ ФАЙЛЫ",
+      "en": "LOCAL FILES",
+      "es": "ARCHIVOS LOCALES",
+      "pt": "ARQUIVOS LOCAIS",
+      "fr": "FICHIERS LOCAUX",
+      "de": "LOKALE DATEIEN",
+      "it": "FILE LOCALI",
+      "zh": "本地文件",
+      "ja": "ローカルファイル",
+      "ko": "로컬 파일",
+      "ar": "الملفات المحلية",
+      "hi": "स्थानीय फ़ाइलें"
+    }
+  }
+]

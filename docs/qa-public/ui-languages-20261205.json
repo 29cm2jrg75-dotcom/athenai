@@ -1,0 +1,161 @@
+{
+  "scope": "390×844 iframe; current overview DOM only",
+  "checks": [
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Цифровой поток",
+        "02 Передача",
+        "03 Страж"
+      ],
+      "language": "ru",
+      "matrixBottom": 821.265625,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Digital stream",
+        "02 Handoff",
+        "03 Guardian"
+      ],
+      "language": "en",
+      "matrixBottom": 803.09375,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Digitaler Datenstrom",
+        "02 Übergabe",
+        "03 Wächter"
+      ],
+      "language": "de",
+      "matrixBottom": 839.859375,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Flux numérique",
+        "02 Transfert",
+        "03 Gardien"
+      ],
+      "language": "fr",
+      "matrixBottom": 803.875,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Flujo digital",
+        "02 Transferencia",
+        "03 Guardián"
+      ],
+      "language": "es",
+      "matrixBottom": 821.6875,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Fluxo digital",
+        "02 Transferência",
+        "03 Guardião"
+      ],
+      "language": "pt",
+      "matrixBottom": 821.6875,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 Flusso digitale",
+        "02 Trasferimento",
+        "03 Guardiano"
+      ],
+      "language": "it",
+      "matrixBottom": 821.265625,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "rtl",
+      "effectLabels": [
+        "01 تدفق رقمي",
+        "02 تسليم",
+        "03 الحارس"
+      ],
+      "language": "ar",
+      "matrixBottom": 786.59375,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 数字流",
+        "02 交接",
+        "03 守卫"
+      ],
+      "language": "zh",
+      "matrixBottom": 787.5,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 デジタルストリーム",
+        "02 引き継ぎ",
+        "03 ガーディアン"
+      ],
+      "language": "ja",
+      "matrixBottom": 822.171875,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 디지털 흐름",
+        "02 인계",
+        "03 가디언"
+      ],
+      "language": "ko",
+      "matrixBottom": 787.5,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "clipped": [],
+      "direction": "ltr",
+      "effectLabels": [
+        "01 डिजिटल प्रवाह",
+        "02 हस्तांतरण",
+        "03 प्रहरी"
+      ],
+      "language": "hi",
+      "matrixBottom": 785.984375,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  ]
+}

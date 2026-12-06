@@ -1,0 +1,326 @@
+[
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ru",
+    "route": "#access",
+    "russianUiText": 16,
+    "scroll": 1348,
+    "title": "Персональный доступ"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ru",
+    "route": "#files",
+    "russianUiText": 18,
+    "scroll": 1348,
+    "title": "Файлы и обмен"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ru",
+    "route": "#portability",
+    "russianUiText": 15,
+    "scroll": 1348,
+    "title": "Код и свой хостинг"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "en",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Personal access"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "en",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Files and exchange"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "en",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Code and self-hosting"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "es",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Acceso personal"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "es",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Archivos e intercambio"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "es",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Código y alojamiento propio"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "pt",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Acesso pessoal"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "pt",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Arquivos e troca"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "pt",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Código e hospedagem própria"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "fr",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Accès personnel"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "fr",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Fichiers et échanges"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "fr",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Code et auto-hébergement"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "de",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Persönlicher Zugang"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "de",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Dateien und Austausch"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "de",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Code und eigenes Hosting"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "it",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Accesso personale"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "it",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "File e scambio"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "it",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "Codice e hosting autonomo"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "zh",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "个人访问"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "zh",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "文件与交换"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "zh",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "代码与自托管"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ja",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "個人アクセス"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ja",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "ファイルと受け渡し"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ja",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "コードとセルフホスティング"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ko",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "개인 접근"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ko",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "파일과 교환"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "ko",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "코드 및 자체 호스팅"
+  },
+  {
+    "client": 1348,
+    "dir": "rtl",
+    "language": "ar",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "الوصول الشخصي"
+  },
+  {
+    "client": 1348,
+    "dir": "rtl",
+    "language": "ar",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "الملفات والتبادل"
+  },
+  {
+    "client": 1348,
+    "dir": "rtl",
+    "language": "ar",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "الكود والاستضافة الذاتية"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "hi",
+    "route": "#access",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "व्यक्तिगत पहुँच"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "hi",
+    "route": "#files",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "फ़ाइलें और आदान-प्रदान"
+  },
+  {
+    "client": 1348,
+    "dir": "ltr",
+    "language": "hi",
+    "route": "#portability",
+    "russianUiText": 0,
+    "scroll": 1348,
+    "title": "कोड और स्वयं होस्टिंग"
+  }
+]

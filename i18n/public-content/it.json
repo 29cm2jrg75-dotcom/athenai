@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "subtitle": "HaLab · laboratorio di passaggio delle attività",
+    "skip": "Vai al contenuto",
+    "nav": "Sezioni del sito",
+    "lab": "Laboratorio",
+    "about": "Informazioni su HaLab",
+    "guide": "Primo scenario",
+    "language": "Scegli una lingua",
+    "contents": "In questa pagina",
+    "openLab": "Apri il laboratorio",
+    "download": "Scarica il codice sorgente",
+    "devGuide": "Guida per sviluppatori",
+    "license": "Licenza MIT",
+    "downloadsLanguageNote": "L’archivio include codice e test. La guida per sviluppatori è in russo.",
+    "footer": "HaLab è un progetto dimostrativo indipendente di AthenOS, creato con l’aiuto dell’IA. Non è un prodotto OpenAI e non dichiara di essere approvato da OpenAI.",
+    "offlineTitle": "AthenOS · HaLab — guida offline",
+    "offlineReturnTitle": "Torna al laboratorio",
+    "offlineReturnHint": "Questa guida si è aperta in un’altra scheda. Torna alla scheda originale del laboratorio per continuare. Le modifiche restano in quel browser."
+  },
+  "about": {
+    "title": "A cosa serve HaLab — laboratorio di attività tra agenti IA",
+    "description": "Esplora il passaggio di attività tra agenti IA: ruoli, permessi, prove, revisioni e criteri di accettazione con esempi modificabili.",
+    "eyebrow": "Un laboratorio didattico interattivo",
+    "heading": "Comprendere il passaggio tra agenti",
+    "intro": "HaLab aiuta a definire chi affida un’attività, cosa può fare l’esecutore e quali prove servono per accettare il risultato. Modifica schede fittizie e osserva la risposta dei controlli. L’obiettivo è una specifica verificabile per una futura automazione.",
+    "roleHeading": "Tre responsabilità nel passaggio",
+    "roles": [
+      [
+        "Origine",
+        "Definisce l’attività",
+        "Ambito, azioni consentite e criteri di accettazione."
+      ],
+      [
+        "Esecutore",
+        "Prepara il risultato",
+        "Un risultato e prove legate alla revisione corrente."
+      ],
+      [
+        "Guardiano",
+        "Esamina i fondamenti",
+        "Un ruolo di verifica separato nel modello didattico."
+      ]
+    ],
+    "problemsHeading": "Problemi da esaminare",
+    "problems": [
+      [
+        "Richiesta incompleta",
+        "Definisci risultato atteso, allegati e limiti prima di modellare il passaggio."
+      ],
+      [
+        "Requisiti cambiati",
+        "Confronta la scheda con una versione di riferimento. Le prove di una revisione precedente non convalidano automaticamente quella nuova."
+      ],
+      [
+        "Conclusione prematura",
+        "Controlla se sono presenti un risultato, prove attuali e una verifica separata."
+      ],
+      [
+        "Nuovi tentativi e blocchi",
+        "Esamina la cronologia simulata e trova la condizione che impedisce il passo successivo."
+      ]
+    ],
+    "audienceHeading": "A chi può essere utile",
+    "audience": "Gli sviluppatori possono discutere il contratto tra agenti. Gli insegnanti possono preparare esercizi di assegnazione e accettazione del lavoro. I team possono trasformare un’idea di automazione in requisiti espliciti senza collegare sistemi operativi.",
+    "toolsHeading": "Cosa contiene il laboratorio",
+    "tools": "Registro e bacheca delle attività, permessi, criteri di accettazione, registri di decisioni e blocchi, scenari «E se», confronto con una versione di riferimento e pacchetti JSON di verifica riproducibili. L’interfaccia e queste guide pubbliche sono disponibili in dodici lingue.",
+    "knowledgeHeading": "Fatti e ipotesi separati",
+    "knowledge": "Usa confirmed per un fatto verificato, unknown per una questione aperta e tentative per un’ipotesi iniziale. Registra la fonte e i limiti del controllo. Non trovare errori non dimostra la sicurezza dell’intero sistema.",
+    "boundaryHeading": "I limiti della dimostrazione",
+    "boundary": "Attività, date, token, costi e progressi inclusi sono sintetici. HaLab non esegue agenti reali e non chiama API a pagamento, CRM o relay remoti. PASS si riferisce alle regole del modello didattico; non certifica esecuzione reale o sicurezza del sistema.",
+    "storageHeading": "Dove vanno le modifiche",
+    "storage": "Le modifiche restano nel browser e possono essere esportate in JSON. Usa solo dati fittizi: non inserire dati personali, chiavi API o segreti di lavoro. Il modulo dimostrativo di accesso non crea un account reale e non protegge i dati con una password.",
+    "analytics": "L’applicazione non aggiunge script analitici di terze parti né un contatore pubblico di visitatori. La piattaforma di hosting può misurare le visite secondo le proprie regole; queste misurazioni sono separate dalle metriche fittizie degli agenti.",
+    "reuseHeading": "Adattalo al tuo progetto",
+    "reuse": "Scarica e modifica il codice sorgente. Include interfaccia, test, istruzioni e un prototipo di server separato. Il prototipo non è in esecuzione su questa pagina e richiede una valutazione specifica prima di registrazioni reali, invio di email o uso in produzione.",
+    "compatibility": "La compatibilità con Hermes Core e AthenOS Preview resta una questione separata. I requisiti Apple Silicon, macOS 15+, HTTPS relay, registrazione dei dispositivi e SQLite presenti nei materiali originali richiedono controlli indipendenti di compatibilità e sicurezza.",
+    "guideLink": "Svolgi il primo scenario di passaggio"
+  },
+  "guide": {
+    "title": "Come verificare un passaggio tra agenti IA — guida HaLab",
+    "description": "Un esercizio HaLab: esamina ambito e permessi, metti alla prova le evidenze, confronta revisioni e spiega il risultato PASS o FAIL.",
+    "eyebrow": "Il tuo primo esercizio",
+    "heading": "Verifica un passaggio passo dopo passo",
+    "intro": "Questo esercizio mostra perché lo stato di un’attività deve basarsi su condizioni e prove. Tutto avviene su esempi fittizi. Il laboratorio non contatta agenti reali e non svolge direttamente l’attività.",
+    "stepsHeading": "Una verifica riproducibile",
+    "steps": [
+      [
+        "Scegli una scheda",
+        "Identifica origine, esecutore, ambito e criteri di accettazione. Descrivi il risultato atteso con parole tue prima di eseguire il controllo."
+      ],
+      [
+        "Esamina il passaggio",
+        "Guarda azioni consentite e bloccate, allegati e livello di conferma delle informazioni in ingresso. Se il passaggio viene bloccato, leggi la motivazione."
+      ],
+      [
+        "Prova «E se»",
+        "Scegli uno scenario che modifichi prove o condizioni di revisione. Lo strumento verifica una copia e conserva la scheda originale. Confronta i risultati prima e dopo."
+      ],
+      [
+        "Confronta le revisioni",
+        "Salva un riferimento, modifica una scheda fittizia e apri il confronto. Decidi quali conferme precedenti richiedano una nuova verifica."
+      ],
+      [
+        "Esamina la conclusione",
+        "Cerca un risultato sostanziale, prove della revisione corrente e una verifica separata del Guardiano. Un’etichetta di stato non basta ad accettare il lavoro."
+      ],
+      [
+        "Esporta un pacchetto di verifica",
+        "Scarica il pacchetto JSON e caricalo nello strumento di verifica per ripetere i calcoli. Un risultato riproducibile non identifica né autentica il suo autore."
+      ]
+    ],
+    "exampleHeading": "Un esempio da discutere in team",
+    "example": "Un architetto chiede una specifica a un esecutore fittizio, poi cambia il formato richiesto. Quale revisione vale adesso? Quale requisito è sostenuto dalle prove esistenti? Cosa deve riesaminare il Guardiano? Rispondi usando scheda e cronologia, poi confronta il ragionamento con il modello.",
+    "verdictHeading": "Il significato di PASS e FAIL",
+    "verdict": "PASS indica che le condizioni del controllo selezionato sono soddisfatte nei dati didattici. FAIL indica che almeno una non lo è. Passaggio e conclusione hanno condizioni diverse: poter proseguire non significa accettare il risultato finale.",
+    "integrity": "Un pacchetto con checksum corretto può contenere FAIL. Integrità del pacchetto e successo dell’attività rispondono a domande diverse. Se un pacchetto è rifiutato, leggi il motivo e non considerare verificato il suo contenuto.",
+    "resultHeading": "Il risultato utile",
+    "result": "Dovresti poter spiegare chi risponde dell’attività, quale condizione blocca l’avanzamento e quali prove giustificherebbero il passo successivo. Usa la spiegazione come bozza di specifica. L’esercizio non promette risparmi misurati né agenti reali privi di errori.",
+    "limits": "Usa soltanto informazioni fittizie. Date, budget e prezzi dello scenario sono esempi. I dati del browser non vengono condivisi con altri visitatori. Non sono presenti registrazione reale, invio di messaggi o integrazioni operative.",
+    "aboutLink": "Scopri possibilità e limiti di HaLab"
+  }
+}

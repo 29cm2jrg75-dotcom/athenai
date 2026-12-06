@@ -1,0 +1,91 @@
+{
+  "clockBefore": "02:20:00",
+  "clockPreReload": "02:20:02",
+  "clockAfterReload": "02:20:02",
+  "languages": [
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "ru",
+      "notice": "Все операционные данные вымышлены",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "en",
+      "notice": "All operational data is fictional",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "es",
+      "notice": "Todos los datos operativos son ficticios",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "pt",
+      "notice": "Todos os dados operacionais são fictícios",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "fr",
+      "notice": "Toutes les données opérationnelles sont fictives",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "de",
+      "notice": "Alle Betriebsdaten sind fiktiv",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "it",
+      "notice": "Tutti i dati operativi sono fittizi",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "zh",
+      "notice": "所有运行数据均为虚构",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "ja",
+      "notice": "すべての運用データは架空です",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "ko",
+      "notice": "모든 운영 데이터는 가상입니다",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "rtl",
+      "lang": "ar",
+      "notice": "جميع البيانات التشغيلية خيالية",
+      "scroll": 1348
+    },
+    {
+      "client": 1348,
+      "dir": "ltr",
+      "lang": "hi",
+      "notice": "सभी परिचालन डेटा काल्पनिक हैं",
+      "scroll": 1348
+    }
+  ]
+}

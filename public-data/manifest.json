@@ -1,0 +1,196 @@
+{
+  "format_version": "athenos-public-dataset/v1",
+  "dataset": "AthenOS · HaLab — Public Demo",
+  "synthetic_operational_data": true,
+  "scenario_time": "2030-01-15T12:00:00.000Z",
+  "manifest_includes_itself": false,
+  "network_performed": false,
+  "github_publication_performed": false,
+  "airtable_publication_performed": false,
+  "deployment_performed": false,
+  "remote_status": "unknown",
+  "tables": [
+    {
+      "name": "projects",
+      "file": "projects.csv",
+      "primary_key": "project_id",
+      "records": 1
+    },
+    {
+      "name": "tasks",
+      "file": "tasks.csv",
+      "primary_key": "task_id",
+      "records": 8
+    },
+    {
+      "name": "handoffs",
+      "file": "handoffs.csv",
+      "primary_key": "attempt_id",
+      "records": 0
+    },
+    {
+      "name": "handoff_examples",
+      "file": "handoff_examples.csv",
+      "primary_key": "example_id",
+      "records": 4
+    },
+    {
+      "name": "attachments",
+      "file": "attachments.csv",
+      "primary_key": "attachment_id",
+      "records": 2
+    },
+    {
+      "name": "evidence",
+      "file": "evidence.csv",
+      "primary_key": "evidence_id",
+      "records": 2
+    },
+    {
+      "name": "acceptance_criteria",
+      "file": "acceptance_criteria.csv",
+      "primary_key": "criterion_id",
+      "records": 16
+    },
+    {
+      "name": "reviews",
+      "file": "reviews.csv",
+      "primary_key": "review_id",
+      "records": 8
+    },
+    {
+      "name": "knowledge",
+      "file": "knowledge.csv",
+      "primary_key": "claim_id",
+      "records": 12
+    },
+    {
+      "name": "sources",
+      "file": "sources.csv",
+      "primary_key": "source_id",
+      "records": 4
+    },
+    {
+      "name": "decisions",
+      "file": "decisions.csv",
+      "primary_key": "decision_id",
+      "records": 3
+    },
+    {
+      "name": "blocks",
+      "file": "blocks.csv",
+      "primary_key": "block_id",
+      "records": 2
+    },
+    {
+      "name": "events",
+      "file": "events.csv",
+      "primary_key": "event_id",
+      "records": 8
+    },
+    {
+      "name": "test_cases",
+      "file": "test_cases.csv",
+      "primary_key": "test_id",
+      "records": 59
+    },
+    {
+      "name": "releases",
+      "file": "releases.csv",
+      "primary_key": "release_id",
+      "records": 1
+    }
+  ],
+  "files": [
+    {
+      "name": "acceptance_criteria.csv",
+      "bytes": 2881,
+      "sha256": "381c04c9a7b064fa482ade3ad686b6b3205122d1dd5b1c624cf7d4c702292700"
+    },
+    {
+      "name": "airtable-schema.json",
+      "bytes": 25139,
+      "sha256": "23a8a08cfae8a3a889932ed736bdce950b1203ef88ea405fb862cec0028157b3"
+    },
+    {
+      "name": "AthenOS_Public_Dataset.json",
+      "bytes": 154721,
+      "sha256": "68c37ae62967fd944c8d125d60198f4b18364b23f8ca1c812bad0819cfd65d74"
+    },
+    {
+      "name": "attachments.csv",
+      "bytes": 414,
+      "sha256": "e0d2b51adf918396efaef60e7901ec47c8dd9ce688a1310b26c65e75f5554026"
+    },
+    {
+      "name": "blocks.csv",
+      "bytes": 936,
+      "sha256": "978f9711acb18291aae64120aa295e4cf15ee72bdf7d1271bd6391c4ce19a495"
+    },
+    {
+      "name": "decisions.csv",
+      "bytes": 1532,
+      "sha256": "0ffcac3735f18ac487e08e93fab9966af9e07c5f9b60a7a41c29f300496b178c"
+    },
+    {
+      "name": "events.csv",
+      "bytes": 2670,
+      "sha256": "f973217710bb694a9339fc97ed3f5c668a61de36813e602f489672289592bed8"
+    },
+    {
+      "name": "evidence.csv",
+      "bytes": 722,
+      "sha256": "d83bf63ce97a7244d9a9d3957a4959fb58a8d542a489135a77151d625bf40aeb"
+    },
+    {
+      "name": "handoff_examples.csv",
+      "bytes": 7899,
+      "sha256": "d946f052bc9cd8dd0985ad2d5854ea5e17f627e871652f5e14059d9666903565"
+    },
+    {
+      "name": "handoffs.csv",
+      "bytes": 161,
+      "sha256": "b9c092fb9c461005550f39eb8f6d104340965f6981d8bff30ef805cfca14856d"
+    },
+    {
+      "name": "knowledge.csv",
+      "bytes": 9280,
+      "sha256": "e8dc87b706ad0e1c84273f85e8ebe6f72b0aa159995e0879042927773895e987"
+    },
+    {
+      "name": "projects.csv",
+      "bytes": 602,
+      "sha256": "02bd85067efcc51befe70be08fc5d6ebde7c746a17fe17fca5f9f68dc8677a7a"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5861,
+      "sha256": "875d0c0026f7fb4c3f6e486ab17ca36df889efa056baa5c213b8e91b740d4f70"
+    },
+    {
+      "name": "releases.csv",
+      "bytes": 437,
+      "sha256": "d0bddf274dbe67ed25d64c36cd886f430278140a8b83116e13dee27c4f54875c"
+    },
+    {
+      "name": "reviews.csv",
+      "bytes": 1985,
+      "sha256": "5298d5771e4457d60e5177661df3ea85ba2b54b6ea20818db3a0b4251e5fb19e"
+    },
+    {
+      "name": "sources.csv",
+      "bytes": 4430,
+      "sha256": "a0da2cb04243013331d72fdf870114daf6f98722e21a379f61ba0330490afc40"
+    },
+    {
+      "name": "tasks.csv",
+      "bytes": 8385,
+      "sha256": "e8900182ffbd8c33e40e0bd8e62e57dbb0760629331bd3d863e2dc4c8fb5913c"
+    },
+    {
+      "name": "test_cases.csv",
+      "bytes": 25805,
+      "sha256": "43324d4372de1f40aa0df3ccdd6edde78cb9dab6168da36752fab1a0ca6d2b54"
+    }
+  ]
+}

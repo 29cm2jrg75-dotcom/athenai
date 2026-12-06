@@ -1,0 +1,2161 @@
+[
+  {
+    "source": "Сеанс завершён. Войдите снова.",
+    "translations": {
+      "ru": "Сеанс завершён. Войдите снова.",
+      "en": "Your session has ended. Sign in again.",
+      "es": "La sesión ha terminado. Vuelve a entrar.",
+      "pt": "Sua sessão terminou. Entre novamente.",
+      "fr": "Votre session est terminée. Reconnectez-vous.",
+      "de": "Die Sitzung ist beendet. Bitte erneut anmelden.",
+      "it": "La sessione è terminata. Accedi di nuovo.",
+      "zh": "会话已结束，请重新登录。",
+      "ja": "セッションが終了しました。再度ログインしてください。",
+      "ko": "세션이 종료되었습니다. 다시 로그인하세요.",
+      "ar": "انتهت الجلسة. سجّل الدخول مجددًا.",
+      "hi": "सत्र समाप्त हो गया। फिर से साइन इन करें।"
+    }
+  },
+  {
+    "source": "Сеанс изменился. Обновите страницу и повторите действие.",
+    "translations": {
+      "ru": "Сеанс изменился. Обновите страницу и повторите действие.",
+      "en": "The session changed. Refresh the page and try again.",
+      "es": "La sesión cambió. Actualiza la página e inténtalo de nuevo.",
+      "pt": "A sessão mudou. Atualize a página e tente novamente.",
+      "fr": "La session a changé. Actualisez la page et réessayez.",
+      "de": "Die Sitzung wurde geändert. Seite neu laden und erneut versuchen.",
+      "it": "La sessione è cambiata. Aggiorna la pagina e riprova.",
+      "zh": "会话已更改，请刷新页面后重试。",
+      "ja": "セッションが変更されました。ページを更新して再試行してください。",
+      "ko": "세션이 변경되었습니다. 페이지를 새로고침한 후 다시 시도하세요.",
+      "ar": "تغيّرت الجلسة. حدّث الصفحة وحاول مجددًا.",
+      "hi": "सत्र बदल गया। पृष्ठ रीफ़्रेश करके फिर कोशिश करें।"
+    }
+  },
+  {
+    "source": "Запрос отклонён проверкой источника.",
+    "translations": {
+      "ru": "Запрос отклонён проверкой источника.",
+      "en": "The request failed the origin check.",
+      "es": "La solicitud no superó la comprobación de origen.",
+      "pt": "A solicitação falhou na verificação de origem.",
+      "fr": "La vérification de l’origine a rejeté la requête.",
+      "de": "Die Anfrage hat die Herkunftsprüfung nicht bestanden.",
+      "it": "La richiesta non ha superato la verifica dell’origine.",
+      "zh": "请求未通过来源检查。",
+      "ja": "リクエストのオリジン検証に失敗しました。",
+      "ko": "요청의 출처 확인에 실패했습니다.",
+      "ar": "رُفض الطلب عند التحقق من المصدر.",
+      "hi": "अनुरोध मूल स्रोत की जाँच में असफल रहा।"
+    }
+  },
+  {
+    "source": "Проверьте заполненные поля.",
+    "translations": {
+      "ru": "Проверьте заполненные поля.",
+      "en": "Check the form fields.",
+      "es": "Revisa los campos del formulario.",
+      "pt": "Verifique os campos do formulário.",
+      "fr": "Vérifiez les champs du formulaire.",
+      "de": "Bitte die Formularfelder prüfen.",
+      "it": "Controlla i campi del modulo.",
+      "zh": "请检查表单字段。",
+      "ja": "入力項目を確認してください。",
+      "ko": "입력 항목을 확인하세요.",
+      "ar": "تحقّق من حقول النموذج.",
+      "hi": "फ़ॉर्म के फ़ील्ड जाँचें।"
+    }
+  },
+  {
+    "source": "Формат запроса не поддерживается.",
+    "translations": {
+      "ru": "Формат запроса не поддерживается.",
+      "en": "This request format is not supported.",
+      "es": "Este formato de solicitud no es compatible.",
+      "pt": "Este formato de solicitação não é aceito.",
+      "fr": "Ce format de requête n’est pas pris en charge.",
+      "de": "Dieses Anfrageformat wird nicht unterstützt.",
+      "it": "Questo formato di richiesta non è supportato.",
+      "zh": "不支持此请求格式。",
+      "ja": "このリクエスト形式は未対応です。",
+      "ko": "이 요청 형식은 지원되지 않습니다.",
+      "ar": "تنسيق الطلب غير مدعوم.",
+      "hi": "यह अनुरोध प्रारूप समर्थित नहीं है।"
+    }
+  },
+  {
+    "source": "Файл превышает допустимый размер.",
+    "translations": {
+      "ru": "Файл превышает допустимый размер.",
+      "en": "The file exceeds the size limit.",
+      "es": "El archivo supera el tamaño permitido.",
+      "pt": "O arquivo excede o limite de tamanho.",
+      "fr": "Le fichier dépasse la taille autorisée.",
+      "de": "Die Datei überschreitet die Größenbegrenzung.",
+      "it": "Il file supera il limite di dimensione.",
+      "zh": "文件超过大小限制。",
+      "ja": "ファイルがサイズ制限を超えています。",
+      "ko": "파일이 크기 제한을 초과합니다.",
+      "ar": "يتجاوز الملف الحجم المسموح.",
+      "hi": "फ़ाइल आकार सीमा से अधिक है।"
+    }
+  },
+  {
+    "source": "Слишком много попыток. Подождите и повторите.",
+    "translations": {
+      "ru": "Слишком много попыток. Подождите и повторите.",
+      "en": "Too many attempts. Wait and try again.",
+      "es": "Demasiados intentos. Espera e inténtalo de nuevo.",
+      "pt": "Muitas tentativas. Aguarde e tente novamente.",
+      "fr": "Trop de tentatives. Patientez et réessayez.",
+      "de": "Zu viele Versuche. Bitte warten und erneut versuchen.",
+      "it": "Troppi tentativi. Attendi e riprova.",
+      "zh": "尝试次数过多，请稍后重试。",
+      "ja": "試行回数が多すぎます。しばらく待ってから再試行してください。",
+      "ko": "시도 횟수가 너무 많습니다. 잠시 후 다시 시도하세요.",
+      "ar": "محاولات كثيرة. انتظر وحاول مجددًا.",
+      "hi": "बहुत अधिक प्रयास हुए। कुछ देर बाद फिर कोशिश करें।"
+    }
+  },
+  {
+    "source": "Используйте только учебный адрес @example.test.",
+    "translations": {
+      "ru": "Используйте только учебный адрес @example.test.",
+      "en": "Use only a practice address ending in @example.test.",
+      "es": "Usa solo una dirección de prueba terminada en @example.test.",
+      "pt": "Use apenas um endereço de teste terminado em @example.test.",
+      "fr": "Utilisez uniquement une adresse d’essai en @example.test.",
+      "de": "Nur eine Übungsadresse mit @example.test verwenden.",
+      "it": "Usa solo un indirizzo di prova con @example.test.",
+      "zh": "请仅使用以 @example.test 结尾的练习地址。",
+      "ja": "@example.test の練習用アドレスのみを使用してください。",
+      "ko": "@example.test로 끝나는 연습용 주소만 사용하세요.",
+      "ar": "استخدم عنوانًا تدريبيًا ينتهي بـ @example.test فقط.",
+      "hi": "केवल @example.test पर समाप्त होने वाला अभ्यास पता इस्तेमाल करें।"
+    }
+  },
+  {
+    "source": "Подтвердите использование только вымышленных данных.",
+    "translations": {
+      "ru": "Подтвердите использование только вымышленных данных.",
+      "en": "Confirm that you are using only fictional data.",
+      "es": "Confirma que usas solo datos ficticios.",
+      "pt": "Confirme que está usando apenas dados fictícios.",
+      "fr": "Confirmez que vous utilisez uniquement des données fictives.",
+      "de": "Bitte bestätigen, dass nur fiktive Daten verwendet werden.",
+      "it": "Conferma di usare solo dati fittizi.",
+      "zh": "请确认仅使用虚构数据。",
+      "ja": "架空データのみを使用することを確認してください。",
+      "ko": "가상 데이터만 사용함을 확인하세요.",
+      "ar": "أكّد استخدام بيانات وهمية فقط.",
+      "hi": "पुष्टि करें कि केवल काल्पनिक डेटा इस्तेमाल हो रहा है।"
+    }
+  },
+  {
+    "source": "Запрос кода больше не действует. Получите новый код.",
+    "translations": {
+      "ru": "Запрос кода больше не действует. Получите новый код.",
+      "en": "This code request is no longer valid. Request a new code.",
+      "es": "La solicitud de código ya no es válida. Solicita otro código.",
+      "pt": "Esta solicitação de código não é mais válida. Solicite outro código.",
+      "fr": "Cette demande de code n’est plus valide. Demandez un nouveau code.",
+      "de": "Diese Code-Anfrage ist nicht mehr gültig. Neuen Code anfordern.",
+      "it": "Questa richiesta non è più valida. Richiedi un nuovo codice.",
+      "zh": "此次验证码请求已失效，请获取新验证码。",
+      "ja": "コードのリクエストは無効です。新しいコードを取得してください。",
+      "ko": "코드 요청이 더 이상 유효하지 않습니다. 새 코드를 요청하세요.",
+      "ar": "لم يعد طلب الرمز صالحًا. اطلب رمزًا جديدًا.",
+      "hi": "यह कोड अनुरोध अब मान्य नहीं है। नया कोड माँगें।"
+    }
+  },
+  {
+    "source": "Срок кода истёк. Получите новый код.",
+    "translations": {
+      "ru": "Срок действия кода истёк. Получите новый код.",
+      "en": "The code expired. Request a new code.",
+      "es": "El código ha caducado. Solicita uno nuevo.",
+      "pt": "O código expirou. Solicite um novo.",
+      "fr": "Le code a expiré. Demandez-en un nouveau.",
+      "de": "Der Code ist abgelaufen. Neuen Code anfordern.",
+      "it": "Il codice è scaduto. Richiedine uno nuovo.",
+      "zh": "验证码已过期，请获取新验证码。",
+      "ja": "コードの有効期限が切れました。新しいコードを取得してください。",
+      "ko": "코드가 만료되었습니다. 새 코드를 요청하세요.",
+      "ar": "انتهت صلاحية الرمز. اطلب رمزًا جديدًا.",
+      "hi": "कोड की अवधि समाप्त हो गई। नया कोड माँगें।"
+    }
+  },
+  {
+    "source": "Код не подходит. Проверьте учебный ящик.",
+    "translations": {
+      "ru": "Код не подходит. Проверьте учебный ящик.",
+      "en": "The code does not match. Check the practice inbox.",
+      "es": "El código no coincide. Revisa el buzón de prueba.",
+      "pt": "O código não corresponde. Verifique a caixa de teste.",
+      "fr": "Le code ne correspond pas. Vérifiez la boîte d’essai.",
+      "de": "Der Code stimmt nicht überein. Übungspostfach prüfen.",
+      "it": "Il codice non corrisponde. Controlla la casella di prova.",
+      "zh": "验证码不匹配，请查看练习收件箱。",
+      "ja": "コードが一致しません。練習用受信箱を確認してください。",
+      "ko": "코드가 일치하지 않습니다. 연습용 수신함을 확인하세요.",
+      "ar": "الرمز غير مطابق. تحقّق من صندوق التدريب.",
+      "hi": "कोड मेल नहीं खाता। अभ्यास इनबॉक्स जाँचें।"
+    }
+  },
+  {
+    "source": "Лимит попыток исчерпан. Получите новый код.",
+    "translations": {
+      "ru": "Лимит попыток исчерпан. Получите новый код.",
+      "en": "The attempt limit was reached. Request a new code.",
+      "es": "Se alcanzó el límite de intentos. Solicita otro código.",
+      "pt": "O limite de tentativas foi atingido. Solicite outro código.",
+      "fr": "La limite de tentatives est atteinte. Demandez un nouveau code.",
+      "de": "Das Versuchslimit ist erreicht. Neuen Code anfordern.",
+      "it": "Limite di tentativi raggiunto. Richiedi un nuovo codice.",
+      "zh": "已达到尝试次数上限，请获取新验证码。",
+      "ja": "試行回数の上限に達しました。新しいコードを取得してください。",
+      "ko": "시도 한도에 도달했습니다. 새 코드를 요청하세요.",
+      "ar": "بلغت حد المحاولات. اطلب رمزًا جديدًا.",
+      "hi": "प्रयासों की सीमा पूरी हो गई। नया कोड माँगें।"
+    }
+  },
+  {
+    "source": "Для удаления профиля требуется свежий вход.",
+    "translations": {
+      "ru": "Для удаления профиля войдите заново.",
+      "en": "Sign in again before deleting the profile.",
+      "es": "Vuelve a entrar antes de eliminar el perfil.",
+      "pt": "Entre novamente antes de excluir o perfil.",
+      "fr": "Reconnectez-vous avant de supprimer le profil.",
+      "de": "Vor dem Löschen des Profils erneut anmelden.",
+      "it": "Accedi di nuovo prima di eliminare il profilo.",
+      "zh": "删除用户档案前请重新登录。",
+      "ja": "プロフィールを削除する前に再度ログインしてください。",
+      "ko": "프로필을 삭제하려면 다시 로그인하세요.",
+      "ar": "سجّل الدخول مجددًا قبل حذف الملف الشخصي.",
+      "hi": "प्रोफ़ाइल हटाने से पहले फिर से साइन इन करें।"
+    }
+  },
+  {
+    "source": "Достигнут лимит количества файлов.",
+    "translations": {
+      "ru": "Достигнут лимит количества файлов.",
+      "en": "The file count limit was reached.",
+      "es": "Se alcanzó el límite de archivos.",
+      "pt": "O limite de arquivos foi atingido.",
+      "fr": "Le nombre maximal de fichiers est atteint.",
+      "de": "Die maximale Dateianzahl ist erreicht.",
+      "it": "È stato raggiunto il numero massimo di file.",
+      "zh": "已达到文件数量上限。",
+      "ja": "ファイル数の上限に達しました。",
+      "ko": "파일 수 한도에 도달했습니다.",
+      "ar": "بلغت الحد الأقصى لعدد الملفات.",
+      "hi": "फ़ाइलों की अधिकतम संख्या पूरी हो गई।"
+    }
+  },
+  {
+    "source": "Достигнут общий лимит хранилища.",
+    "translations": {
+      "ru": "Достигнут общий лимит хранилища.",
+      "en": "The total storage limit was reached.",
+      "es": "Se alcanzó el límite total de almacenamiento.",
+      "pt": "O limite total de armazenamento foi atingido.",
+      "fr": "La capacité totale de stockage est atteinte.",
+      "de": "Das gesamte Speicherlimit ist erreicht.",
+      "it": "È stato raggiunto il limite totale di archiviazione.",
+      "zh": "已达到总存储空间上限。",
+      "ja": "保存容量の上限に達しました。",
+      "ko": "전체 저장 용량 한도에 도달했습니다.",
+      "ar": "بلغت الحد الإجمالي للتخزين.",
+      "hi": "कुल स्टोरेज सीमा पूरी हो गई।"
+    }
+  },
+  {
+    "source": "Объект не найден или недоступен.",
+    "translations": {
+      "ru": "Объект не найден или недоступен.",
+      "en": "The item was not found or is unavailable.",
+      "es": "El elemento no se encontró o no está disponible.",
+      "pt": "O item não foi encontrado ou está indisponível.",
+      "fr": "L’élément est introuvable ou indisponible.",
+      "de": "Das Objekt wurde nicht gefunden oder ist nicht verfügbar.",
+      "it": "L’elemento non è stato trovato o non è disponibile.",
+      "zh": "未找到该对象或对象不可用。",
+      "ja": "項目が見つからないか、利用できません。",
+      "ko": "항목을 찾을 수 없거나 접근할 수 없습니다.",
+      "ar": "العنصر غير موجود أو غير متاح.",
+      "hi": "आइटम नहीं मिला या उपलब्ध नहीं है।"
+    }
+  },
+  {
+    "source": "Проверка целостности не пройдена.",
+    "translations": {
+      "ru": "Проверка целостности не пройдена.",
+      "en": "The integrity check failed.",
+      "es": "La comprobación de integridad falló.",
+      "pt": "A verificação de integridade falhou.",
+      "fr": "La vérification d’intégrité a échoué.",
+      "de": "Die Integritätsprüfung ist fehlgeschlagen.",
+      "it": "La verifica di integrità non è riuscita.",
+      "zh": "完整性检查失败。",
+      "ja": "整合性チェックに失敗しました。",
+      "ko": "무결성 검사에 실패했습니다.",
+      "ar": "فشل التحقق من السلامة.",
+      "hi": "अखंडता जाँच विफल रही।"
+    }
+  },
+  {
+    "source": "Сервер недоступен. Данные не подтверждены.",
+    "translations": {
+      "ru": "Сервер недоступен. Данные не подтверждены.",
+      "en": "The server is unavailable. Data is unconfirmed.",
+      "es": "El servidor no está disponible. Los datos no están confirmados.",
+      "pt": "O servidor está indisponível. Os dados não foram confirmados.",
+      "fr": "Le serveur est indisponible. Les données ne sont pas confirmées.",
+      "de": "Der Server ist nicht erreichbar. Die Daten sind unbestätigt.",
+      "it": "Il server non è disponibile. I dati non sono confermati.",
+      "zh": "服务器不可用，数据尚未确认。",
+      "ja": "サーバーを利用できません。データは未確認です。",
+      "ko": "서버에 연결할 수 없습니다. 데이터는 확인되지 않았습니다.",
+      "ar": "الخادم غير متاح. البيانات غير مؤكدة.",
+      "hi": "सर्वर उपलब्ध नहीं है। डेटा की पुष्टि नहीं हुई है।"
+    }
+  },
+  {
+    "source": "Выход",
+    "translations": {
+      "ru": "Выход",
+      "en": "Sign-out",
+      "es": "Salida",
+      "pt": "Saída",
+      "fr": "Déconnexion",
+      "de": "Abmeldung",
+      "it": "Disconnessione",
+      "zh": "退出",
+      "ja": "ログアウト",
+      "ko": "로그아웃",
+      "ar": "تسجيل الخروج",
+      "hi": "साइन आउट"
+    }
+  },
+  {
+    "source": "Подтверждение кода",
+    "translations": {
+      "ru": "Подтверждение кода",
+      "en": "Code verification",
+      "es": "Verificación del código",
+      "pt": "Verificação do código",
+      "fr": "Vérification du code",
+      "de": "Codeprüfung",
+      "it": "Verifica del codice",
+      "zh": "验证码确认",
+      "ja": "コード確認",
+      "ko": "코드 확인",
+      "ar": "التحقق من الرمز",
+      "hi": "कोड सत्यापन"
+    }
+  },
+  {
+    "source": "Запрос кода",
+    "translations": {
+      "ru": "Запрос кода",
+      "en": "Code request",
+      "es": "Solicitud de código",
+      "pt": "Solicitação de código",
+      "fr": "Demande de code",
+      "de": "Code-Anfrage",
+      "it": "Richiesta del codice",
+      "zh": "验证码请求",
+      "ja": "コードのリクエスト",
+      "ko": "코드 요청",
+      "ar": "طلب الرمز",
+      "hi": "कोड अनुरोध"
+    }
+  },
+  {
+    "source": "Создание профиля",
+    "translations": {
+      "ru": "Создание профиля",
+      "en": "Profile creation",
+      "es": "Creación del perfil",
+      "pt": "Criação do perfil",
+      "fr": "Création du profil",
+      "de": "Profilerstellung",
+      "it": "Creazione del profilo",
+      "zh": "创建用户档案",
+      "ja": "プロフィール作成",
+      "ko": "프로필 생성",
+      "ar": "إنشاء الملف الشخصي",
+      "hi": "प्रोफ़ाइल निर्माण"
+    }
+  },
+  {
+    "source": "Настройки обновлены",
+    "translations": {
+      "ru": "Настройки обновлены",
+      "en": "Settings updated",
+      "es": "Ajustes actualizados",
+      "pt": "Configurações atualizadas",
+      "fr": "Paramètres mis à jour",
+      "de": "Einstellungen aktualisiert",
+      "it": "Impostazioni aggiornate",
+      "zh": "设置已更新",
+      "ja": "設定を更新しました",
+      "ko": "설정 업데이트됨",
+      "ar": "تم تحديث الإعدادات",
+      "hi": "सेटिंग अपडेट की गईं"
+    }
+  },
+  {
+    "source": "Загрузка файла",
+    "translations": {
+      "ru": "Загрузка файла",
+      "en": "File upload",
+      "es": "Carga de archivo",
+      "pt": "Envio de arquivo",
+      "fr": "Téléversement du fichier",
+      "de": "Datei-Upload",
+      "it": "Caricamento del file",
+      "zh": "文件上传",
+      "ja": "ファイルのアップロード",
+      "ko": "파일 업로드",
+      "ar": "رفع الملف",
+      "hi": "फ़ाइल अपलोड"
+    }
+  },
+  {
+    "source": "Скачивание файла",
+    "translations": {
+      "ru": "Скачивание файла",
+      "en": "File download",
+      "es": "Descarga de archivo",
+      "pt": "Download de arquivo",
+      "fr": "Téléchargement du fichier",
+      "de": "Datei-Download",
+      "it": "Download del file",
+      "zh": "文件下载",
+      "ja": "ファイルのダウンロード",
+      "ko": "파일 다운로드",
+      "ar": "تنزيل الملف",
+      "hi": "फ़ाइल डाउनलोड"
+    }
+  },
+  {
+    "source": "Удаление файла",
+    "translations": {
+      "ru": "Удаление файла",
+      "en": "File deletion",
+      "es": "Eliminación de archivo",
+      "pt": "Exclusão de arquivo",
+      "fr": "Suppression du fichier",
+      "de": "Dateilöschung",
+      "it": "Eliminazione del file",
+      "zh": "删除文件",
+      "ja": "ファイル削除",
+      "ko": "파일 삭제",
+      "ar": "حذف الملف",
+      "hi": "फ़ाइल हटाना"
+    }
+  },
+  {
+    "source": "Повтор файла",
+    "translations": {
+      "ru": "Повтор файла",
+      "en": "Duplicate file",
+      "es": "Archivo duplicado",
+      "pt": "Arquivo duplicado",
+      "fr": "Fichier en double",
+      "de": "Doppelte Datei",
+      "it": "File duplicato",
+      "zh": "重复文件",
+      "ja": "重複ファイル",
+      "ko": "중복 파일",
+      "ar": "ملف مكرر",
+      "hi": "डुप्लिकेट फ़ाइल"
+    }
+  },
+  {
+    "source": "Удаление профиля",
+    "translations": {
+      "ru": "Удаление профиля",
+      "en": "Profile deletion",
+      "es": "Eliminación del perfil",
+      "pt": "Exclusão do perfil",
+      "fr": "Suppression du profil",
+      "de": "Profillöschung",
+      "it": "Eliminazione del profilo",
+      "zh": "删除用户档案",
+      "ja": "プロフィール削除",
+      "ko": "프로필 삭제",
+      "ar": "حذف الملف الشخصي",
+      "hi": "प्रोफ़ाइल हटाना"
+    }
+  },
+  {
+    "source": "Файл отклонён серверной проверкой формата и содержимого.",
+    "translations": {
+      "ru": "Файл отклонён серверной проверкой формата и содержимого.",
+      "en": "The server rejected the file format or content.",
+      "es": "El servidor rechazó el formato o contenido del archivo.",
+      "pt": "O servidor rejeitou o formato ou conteúdo do arquivo.",
+      "fr": "Le serveur a rejeté le format ou le contenu du fichier.",
+      "de": "Der Server hat Dateiformat oder Inhalt abgelehnt.",
+      "it": "Il server ha rifiutato il formato o il contenuto del file.",
+      "zh": "服务器拒绝了文件格式或内容。",
+      "ja": "ファイル形式または内容がサーバーで拒否されました。",
+      "ko": "서버가 파일 형식 또는 내용을 거부했습니다.",
+      "ar": "رفض الخادم تنسيق الملف أو محتواه.",
+      "hi": "सर्वर ने फ़ाइल प्रारूप या सामग्री अस्वीकार की।"
+    }
+  },
+  {
+    "source": "Не удалось подтвердить результат. Обновите данные.",
+    "translations": {
+      "ru": "Не удалось подтвердить результат. Обновите данные.",
+      "en": "The result could not be confirmed. Refresh the data.",
+      "es": "No se pudo confirmar el resultado. Actualiza los datos.",
+      "pt": "Não foi possível confirmar o resultado. Atualize os dados.",
+      "fr": "Le résultat n’a pas pu être confirmé. Actualisez les données.",
+      "de": "Das Ergebnis konnte nicht bestätigt werden. Daten aktualisieren.",
+      "it": "Impossibile confermare il risultato. Aggiorna i dati.",
+      "zh": "无法确认结果，请刷新数据。",
+      "ja": "結果を確認できませんでした。データを更新してください。",
+      "ko": "결과를 확인할 수 없습니다. 데이터를 새로고침하세요.",
+      "ar": "تعذّر تأكيد النتيجة. حدّث البيانات.",
+      "hi": "परिणाम की पुष्टि नहीं हो सकी। डेटा रीफ़्रेश करें।"
+    }
+  },
+  {
+    "source": "Проверяем ответ сервера…",
+    "translations": {
+      "ru": "Проверяем ответ сервера…",
+      "en": "Checking the server response…",
+      "es": "Comprobando la respuesta del servidor…",
+      "pt": "Verificando a resposta do servidor…",
+      "fr": "Vérification de la réponse du serveur…",
+      "de": "Serverantwort wird geprüft…",
+      "it": "Verifica della risposta del server…",
+      "zh": "正在检查服务器响应…",
+      "ja": "サーバーの応答を確認中…",
+      "ko": "서버 응답 확인 중…",
+      "ar": "جارٍ التحقق من استجابة الخادم…",
+      "hi": "सर्वर प्रतिक्रिया की जाँच हो रही है…"
+    }
+  },
+  {
+    "source": "Локальный серверный прототип",
+    "translations": {
+      "ru": "Локальный серверный прототип",
+      "en": "Local server prototype",
+      "es": "Prototipo de servidor local",
+      "pt": "Protótipo de servidor local",
+      "fr": "Prototype de serveur local",
+      "de": "Lokaler Serverprototyp",
+      "it": "Prototipo di server locale",
+      "zh": "本地服务器原型",
+      "ja": "ローカルサーバー試作版",
+      "ko": "로컬 서버 프로토타입",
+      "ar": "نموذج خادم محلي",
+      "hi": "स्थानीय सर्वर प्रोटोटाइप"
+    }
+  },
+  {
+    "source": "Ваше пространство AthenOS",
+    "translations": {
+      "ru": "Ваше пространство AthenOS",
+      "en": "Your AthenOS workspace",
+      "es": "Tu espacio AthenOS",
+      "pt": "Seu espaço AthenOS",
+      "fr": "Votre espace AthenOS",
+      "de": "Ihr AthenOS-Bereich",
+      "it": "Il tuo spazio AthenOS",
+      "zh": "您的 AthenOS 空间",
+      "ja": "あなたの AthenOS ワークスペース",
+      "ko": "나만의 AthenOS 공간",
+      "ar": "مساحتك في AthenOS",
+      "hi": "आपका AthenOS कार्यक्षेत्र"
+    }
+  },
+  {
+    "source": "Персональный кабинет, серверные файлы и прозрачная история действий в одном учебном контуре.",
+    "translations": {
+      "ru": "Персональный кабинет, серверные файлы и прозрачная история действий в одном учебном контуре.",
+      "en": "A personal dashboard, server files, and a clear activity history in one practice environment.",
+      "es": "Un área personal, archivos del servidor e historial claro en un entorno de prueba.",
+      "pt": "Área pessoal, arquivos no servidor e histórico claro em um ambiente de teste.",
+      "fr": "Un espace personnel, des fichiers serveur et un historique clair dans un environnement d’essai.",
+      "de": "Persönlicher Bereich, Serverdateien und klare Aktionshistorie in einer Übungsumgebung.",
+      "it": "Area personale, file sul server e cronologia chiara in un ambiente di prova.",
+      "zh": "个人空间、服务器文件和清晰的活动记录，集中于同一练习环境。",
+      "ja": "個人用画面、サーバーファイル、明確な操作履歴を一つの練習環境に。",
+      "ko": "하나의 연습 환경에서 개인 공간, 서버 파일, 명확한 활동 기록을 확인하세요.",
+      "ar": "مساحة شخصية وملفات خادم وسجل إجراءات واضح في بيئة تدريب واحدة.",
+      "hi": "एक अभ्यास वातावरण में व्यक्तिगत क्षेत्र, सर्वर फ़ाइलें और स्पष्ट गतिविधि इतिहास।"
+    }
+  },
+  {
+    "source": "Учебный ящик не подтверждает владение почтой. Только вымышленные данные.",
+    "translations": {
+      "ru": "Учебный ящик не подтверждает владение почтой. Только вымышленные данные.",
+      "en": "The practice inbox does not verify email ownership. Fictional data only.",
+      "es": "El buzón de prueba no verifica la titularidad de la dirección de correo electrónico. Solo datos ficticios.",
+      "pt": "A caixa de teste não verifica a titularidade do endereço de e-mail. Apenas dados fictícios.",
+      "fr": "La boîte d’essai ne vérifie pas la propriété de l’adresse e-mail. Données fictives uniquement.",
+      "de": "Das Übungspostfach bestätigt nicht die Inhaberschaft der E-Mail-Adresse. Nur fiktive Daten.",
+      "it": "La casella di prova non verifica la titolarità dell’indirizzo e-mail. Solo dati fittizi.",
+      "zh": "练习收件箱不验证邮箱所有权。仅限虚构数据。",
+      "ja": "練習用受信箱はメールの所有権を確認しません。架空データ専用です。",
+      "ko": "연습용 수신함은 이메일 소유권을 확인하지 않습니다. 가상 데이터만 사용하세요.",
+      "ar": "صندوق التدريب لا يتحقق من ملكية البريد. بيانات وهمية فقط.",
+      "hi": "अभ्यास इनबॉक्स ईमेल के स्वामित्व की पुष्टि नहीं करता। केवल काल्पनिक डेटा।"
+    }
+  },
+  {
+    "source": "Письма не отправляются. Сервер проверяет сессию и владельца файла; реальные аккаунты и production не подключены.",
+    "translations": {
+      "ru": "Письма не отправляются. Сервер проверяет сеанс и владельца файла; реальные аккаунты и производственная среда не подключены.",
+      "en": "No emails are sent. The server checks sessions and file ownership; real accounts and production are not connected.",
+      "es": "No se envían correos. El servidor comprueba sesiones y propiedad de archivos; no hay cuentas reales ni producción conectadas.",
+      "pt": "Nenhum e-mail é enviado. O servidor verifica sessões e propriedade de arquivos; contas reais e produção não estão conectadas.",
+      "fr": "Aucun e-mail n’est envoyé. Le serveur vérifie la session et le propriétaire du fichier ; aucun compte réel ni production n’est connecté.",
+      "de": "Es werden keine E-Mails gesendet. Der Server prüft Sitzungen und Dateibesitz; echte Konten und Produktivsysteme sind nicht angebunden.",
+      "it": "Non vengono inviate email. Il server verifica sessioni e proprietà dei file; account reali e produzione non sono collegati.",
+      "zh": "不会发送邮件。服务器检查会话和文件所有者；未连接真实账户或生产环境。",
+      "ja": "メールは送信されません。サーバーはセッションとファイル所有者を確認します。実際のアカウントや本番環境は未接続です。",
+      "ko": "이메일은 발송되지 않습니다. 서버는 세션과 파일 소유자를 확인하며 실제 계정과 운영 환경은 연결되지 않았습니다.",
+      "ar": "لا تُرسل رسائل. يتحقق الخادم من الجلسة ومالك الملف؛ الحسابات الحقيقية وبيئة الإنتاج غير متصلة.",
+      "hi": "ईमेल नहीं भेजे जाते। सर्वर सत्र और फ़ाइल स्वामित्व जाँचता है; वास्तविक खाते और प्रोडक्शन जुड़े नहीं हैं।"
+    }
+  },
+  {
+    "source": "Синтетические данные",
+    "translations": {
+      "ru": "Синтетические данные",
+      "en": "Synthetic data",
+      "es": "Datos sintéticos",
+      "pt": "Dados sintéticos",
+      "fr": "Données synthétiques",
+      "de": "Synthetische Daten",
+      "it": "Dati sintetici",
+      "zh": "合成数据",
+      "ja": "合成データ",
+      "ko": "합성 데이터",
+      "ar": "بيانات اصطناعية",
+      "hi": "सिंथेटिक डेटा"
+    }
+  },
+  {
+    "source": "Сеанс подтверждён",
+    "translations": {
+      "ru": "Сеанс подтверждён",
+      "en": "Session confirmed",
+      "es": "Sesión confirmada",
+      "pt": "Sessão confirmada",
+      "fr": "Session confirmée",
+      "de": "Sitzung bestätigt",
+      "it": "Sessione confermata",
+      "zh": "会话已确认",
+      "ja": "セッション確認済み",
+      "ko": "세션 확인됨",
+      "ar": "الجلسة مؤكدة",
+      "hi": "सत्र की पुष्टि हुई"
+    }
+  },
+  {
+    "source": "Почта отключена",
+    "translations": {
+      "ru": "Почта отключена",
+      "en": "Email disabled",
+      "es": "Correo desactivado",
+      "pt": "E-mail desativado",
+      "fr": "E-mail désactivé",
+      "de": "E-Mail deaktiviert",
+      "it": "Email disattivata",
+      "zh": "邮件已禁用",
+      "ja": "メール無効",
+      "ko": "이메일 비활성화",
+      "ar": "البريد معطّل",
+      "hi": "ईमेल बंद है"
+    }
+  },
+  {
+    "source": "Проверяем соединение…",
+    "translations": {
+      "ru": "Проверяем соединение…",
+      "en": "Checking connection…",
+      "es": "Comprobando conexión…",
+      "pt": "Verificando conexão…",
+      "fr": "Vérification de la connexion…",
+      "de": "Verbindung wird geprüft…",
+      "it": "Verifica della connessione…",
+      "zh": "正在检查连接…",
+      "ja": "接続を確認中…",
+      "ko": "연결 확인 중…",
+      "ar": "جارٍ التحقق من الاتصال…",
+      "hi": "कनेक्शन की जाँच हो रही है…"
+    }
+  },
+  {
+    "source": "Сервер не подключён",
+    "translations": {
+      "ru": "Сервер не подключён",
+      "en": "Server not connected",
+      "es": "Servidor no conectado",
+      "pt": "Servidor não conectado",
+      "fr": "Serveur non connecté",
+      "de": "Server nicht verbunden",
+      "it": "Server non connesso",
+      "zh": "服务器未连接",
+      "ja": "サーバー未接続",
+      "ko": "서버 연결 안 됨",
+      "ar": "الخادم غير متصل",
+      "hi": "सर्वर जुड़ा नहीं है"
+    }
+  },
+  {
+    "source": "Ответ сервера получен",
+    "translations": {
+      "ru": "Ответ сервера получен",
+      "en": "Server response received",
+      "es": "Respuesta del servidor recibida",
+      "pt": "Resposta do servidor recebida",
+      "fr": "Réponse du serveur reçue",
+      "de": "Serverantwort erhalten",
+      "it": "Risposta del server ricevuta",
+      "zh": "已收到服务器响应",
+      "ja": "サーバー応答を受信済み",
+      "ko": "서버 응답 수신됨",
+      "ar": "تم استلام استجابة الخادم",
+      "hi": "सर्वर प्रतिक्रिया मिली"
+    }
+  },
+  {
+    "source": "Разделы кабинета",
+    "translations": {
+      "ru": "Разделы кабинета",
+      "en": "Dashboard sections",
+      "es": "Secciones del área personal",
+      "pt": "Seções da área pessoal",
+      "fr": "Rubriques de l’espace personnel",
+      "de": "Bereiche des Kontos",
+      "it": "Sezioni dell’area personale",
+      "zh": "个人空间栏目",
+      "ja": "個人画面のセクション",
+      "ko": "개인 공간 메뉴",
+      "ar": "أقسام المساحة الشخصية",
+      "hi": "व्यक्तिगत क्षेत्र के अनुभाग"
+    }
+  },
+  {
+    "source": "История действий",
+    "translations": {
+      "ru": "История действий",
+      "en": "Activity history",
+      "es": "Historial de actividad",
+      "pt": "Histórico de atividades",
+      "fr": "Historique des actions",
+      "de": "Aktionshistorie",
+      "it": "Cronologia delle attività",
+      "zh": "活动历史",
+      "ja": "操作履歴",
+      "ko": "활동 기록",
+      "ar": "سجل الإجراءات",
+      "hi": "गतिविधि इतिहास"
+    }
+  },
+  {
+    "source": "Ожидаем подтверждение сессии от сервера.",
+    "translations": {
+      "ru": "Ожидаем подтверждения сеанса от сервера.",
+      "en": "Waiting for the server to confirm the session.",
+      "es": "Esperando la confirmación de sesión del servidor.",
+      "pt": "Aguardando a confirmação da sessão pelo servidor.",
+      "fr": "En attente de la confirmation de session du serveur.",
+      "de": "Warte auf Sitzungsbestätigung vom Server.",
+      "it": "In attesa della conferma della sessione dal server.",
+      "zh": "等待服务器确认会话。",
+      "ja": "サーバーによるセッション確認を待っています。",
+      "ko": "서버의 세션 확인을 기다리는 중입니다.",
+      "ar": "بانتظار تأكيد الجلسة من الخادم.",
+      "hi": "सर्वर से सत्र की पुष्टि की प्रतीक्षा है।"
+    }
+  },
+  {
+    "source": "Этот кабинет требует локального серверного запуска. Статическое демо продолжает работать отдельно.",
+    "translations": {
+      "ru": "Этот кабинет требует локального серверного запуска. Статическое демо продолжает работать отдельно.",
+      "en": "This dashboard requires the local server. The static demo works separately.",
+      "es": "Esta área requiere iniciar el servidor local. La demo estática funciona por separado.",
+      "pt": "Esta área requer o servidor local. A demonstração estática funciona separadamente.",
+      "fr": "Cet espace nécessite le serveur local. La démo statique fonctionne séparément.",
+      "de": "Dieser Bereich benötigt den lokalen Server. Die statische Demo läuft unabhängig.",
+      "it": "Quest’area richiede il server locale. La demo statica funziona separatamente.",
+      "zh": "此个人空间需要启动本地服务器。静态演示独立运行。",
+      "ja": "この画面にはローカルサーバーの起動が必要です。静的デモは別に動作します。",
+      "ko": "이 공간은 로컬 서버 실행이 필요합니다. 정적 데모는 별도로 작동합니다.",
+      "ar": "تتطلب هذه المساحة تشغيل الخادم المحلي. يعمل العرض الثابت بشكل مستقل.",
+      "hi": "इस क्षेत्र के लिए स्थानीय सर्वर चलना आवश्यक है। स्थिर डेमो अलग से काम करता है।"
+    }
+  },
+  {
+    "source": "Повторить проверку",
+    "translations": {
+      "ru": "Повторить проверку",
+      "en": "Check again",
+      "es": "Comprobar de nuevo",
+      "pt": "Verificar novamente",
+      "fr": "Vérifier à nouveau",
+      "de": "Erneut prüfen",
+      "it": "Verifica di nuovo",
+      "zh": "重新检查",
+      "ja": "再確認",
+      "ko": "다시 확인",
+      "ar": "التحقق مجددًا",
+      "hi": "फिर जाँचें"
+    }
+  },
+  {
+    "source": "Понятный путь доступа",
+    "translations": {
+      "ru": "Понятный путь доступа",
+      "en": "A clear access flow",
+      "es": "Un acceso claro",
+      "pt": "Um acesso claro",
+      "fr": "Un parcours d’accès clair",
+      "de": "Ein klarer Zugangsablauf",
+      "it": "Un percorso di accesso chiaro",
+      "zh": "清晰的访问流程",
+      "ja": "わかりやすいアクセス手順",
+      "ko": "명확한 접근 절차",
+      "ar": "خطوات وصول واضحة",
+      "hi": "स्पष्ट प्रवेश प्रक्रिया"
+    }
+  },
+  {
+    "source": "Только адреса @example.test.",
+    "translations": {
+      "ru": "Только адреса @example.test.",
+      "en": "Only @example.test addresses.",
+      "es": "Solo direcciones @example.test.",
+      "pt": "Apenas endereços @example.test.",
+      "fr": "Adresses @example.test uniquement.",
+      "de": "Nur Adressen mit @example.test.",
+      "it": "Solo indirizzi @example.test.",
+      "zh": "仅限 @example.test 地址。",
+      "ja": "@example.test のアドレスのみ。",
+      "ko": "@example.test 주소만 사용하세요.",
+      "ar": "عناوين @example.test فقط.",
+      "hi": "केवल @example.test पते।"
+    }
+  },
+  {
+    "source": "Откройте локальный код",
+    "translations": {
+      "ru": "Откройте локальный код",
+      "en": "Open the local code",
+      "es": "Abre el código local",
+      "pt": "Abra o código local",
+      "fr": "Ouvrez le code local",
+      "de": "Lokalen Code öffnen",
+      "it": "Apri il codice locale",
+      "zh": "打开本地验证码",
+      "ja": "ローカルコードを開く",
+      "ko": "로컬 코드 열기",
+      "ar": "افتح الرمز المحلي",
+      "hi": "स्थानीय कोड खोलें"
+    }
+  },
+  {
+    "source": "Учебный ящик доступен только текущей сессии.",
+    "translations": {
+      "ru": "Учебный ящик доступен только текущей сессии.",
+      "en": "The practice inbox is available only to this session.",
+      "es": "El buzón de prueba solo está disponible en esta sesión.",
+      "pt": "A caixa de teste está disponível apenas nesta sessão.",
+      "fr": "La boîte d’essai est accessible uniquement dans cette session.",
+      "de": "Das Übungspostfach ist nur in dieser Sitzung verfügbar.",
+      "it": "La casella di prova è disponibile solo in questa sessione.",
+      "zh": "练习收件箱仅对当前会话开放。",
+      "ja": "練習用受信箱は現在のセッションでのみ利用できます。",
+      "ko": "연습용 수신함은 현재 세션에서만 이용할 수 있습니다.",
+      "ar": "صندوق التدريب متاح لهذه الجلسة فقط.",
+      "hi": "अभ्यास इनबॉक्स केवल इस सत्र में उपलब्ध है।"
+    }
+  },
+  {
+    "source": "Подтвердите вход",
+    "translations": {
+      "ru": "Подтвердите вход",
+      "en": "Confirm sign-in",
+      "es": "Confirma el acceso",
+      "pt": "Confirme a entrada",
+      "fr": "Confirmez la connexion",
+      "de": "Anmeldung bestätigen",
+      "it": "Conferma l’accesso",
+      "zh": "确认登录",
+      "ja": "ログインを確認",
+      "ko": "로그인 확인",
+      "ar": "أكّد الدخول",
+      "hi": "साइन-इन की पुष्टि करें"
+    }
+  },
+  {
+    "source": "Сервер создаст сессию и проверит доступ к вашим учебным файлам.",
+    "translations": {
+      "ru": "Сервер создаст сессию и проверит доступ к вашим учебным файлам.",
+      "en": "The server will create a session and check access to your practice files.",
+      "es": "El servidor creará una sesión y comprobará el acceso a tus archivos de prueba.",
+      "pt": "O servidor criará uma sessão e verificará o acesso aos arquivos de teste.",
+      "fr": "Le serveur créera une session et vérifiera l’accès à vos fichiers d’essai.",
+      "de": "Der Server erstellt eine Sitzung und prüft den Zugriff auf Ihre Übungsdateien.",
+      "it": "Il server creerà una sessione e verificherà l’accesso ai file di prova.",
+      "zh": "服务器将创建会话并检查练习文件的访问权限。",
+      "ja": "サーバーがセッションを作成し、練習用ファイルへのアクセスを確認します。",
+      "ko": "서버가 세션을 만들고 연습용 파일의 접근 권한을 확인합니다.",
+      "ar": "سينشئ الخادم جلسة ويتحقق من الوصول إلى ملفاتك التدريبية.",
+      "hi": "सर्वर सत्र बनाएगा और आपकी अभ्यास फ़ाइलों तक पहुँच जाँचेगा।"
+    }
+  },
+  {
+    "source": "Граница эксперимента",
+    "translations": {
+      "ru": "Граница эксперимента",
+      "en": "Experiment boundary",
+      "es": "Límite del experimento",
+      "pt": "Limite do experimento",
+      "fr": "Périmètre de l’expérience",
+      "de": "Grenze des Experiments",
+      "it": "Limite dell’esperimento",
+      "zh": "实验边界",
+      "ja": "実験の範囲",
+      "ko": "실험 범위",
+      "ar": "نطاق التجربة",
+      "hi": "प्रयोग की सीमा"
+    }
+  },
+  {
+    "source": "Этот режим проверяет серверную механику на вымышленных данных. Он не подтверждает личность или безопасность production.",
+    "translations": {
+      "ru": "Этот режим проверяет серверные механизмы на вымышленных данных. Он не подтверждает личность или безопасность производственной среды.",
+      "en": "This mode tests server mechanics with fictional data. It does not verify identity or production security.",
+      "es": "Este modo prueba la mecánica del servidor con datos ficticios. No verifica identidad ni seguridad en producción.",
+      "pt": "Este modo testa a mecânica do servidor com dados fictícios. Não verifica identidade nem segurança de produção.",
+      "fr": "Ce mode teste les mécanismes serveur avec des données fictives. Il ne valide ni l’identité ni la sécurité en production.",
+      "de": "Dieser Modus testet Servermechanismen mit fiktiven Daten. Er bestätigt weder die Identität noch die Sicherheit im Produktivbetrieb.",
+      "it": "Questa modalità prova i meccanismi del server con dati fittizi. Non verifica identità o sicurezza in produzione.",
+      "zh": "此模式使用虚构数据测试服务器机制，不验证真实身份或生产安全。",
+      "ja": "このモードは架空データでサーバーの仕組みを検証します。本人確認や本番環境の安全性の確認は行いません。",
+      "ko": "이 모드는 가상 데이터로 서버 동작을 검사합니다. 신원이나 운영 환경의 보안을 확인하지 않습니다.",
+      "ar": "يختبر هذا الوضع آليات الخادم ببيانات وهمية. لا يتحقق من الهوية أو أمان بيئة الإنتاج.",
+      "hi": "यह मोड काल्पनिक डेटा से सर्वर की कार्यप्रणाली जाँचता है। यह पहचान या प्रोडक्शन सुरक्षा की पुष्टि नहीं करता।"
+    }
+  },
+  {
+    "source": "Подтверждение доступа",
+    "translations": {
+      "ru": "Подтверждение доступа",
+      "en": "Access confirmation",
+      "es": "Confirmación de acceso",
+      "pt": "Confirmação de acesso",
+      "fr": "Confirmation d’accès",
+      "de": "Zugangsbestätigung",
+      "it": "Conferma dell’accesso",
+      "zh": "访问确认",
+      "ja": "アクセス確認",
+      "ko": "접근 확인",
+      "ar": "تأكيد الوصول",
+      "hi": "प्रवेश की पुष्टि"
+    }
+  },
+  {
+    "source": "Способ доступа",
+    "translations": {
+      "ru": "Способ доступа",
+      "en": "Access method",
+      "es": "Método de acceso",
+      "pt": "Método de acesso",
+      "fr": "Méthode d’accès",
+      "de": "Zugangsart",
+      "it": "Metodo di accesso",
+      "zh": "访问方式",
+      "ja": "アクセス方法",
+      "ko": "접근 방식",
+      "ar": "طريقة الوصول",
+      "hi": "प्रवेश का तरीका"
+    }
+  },
+  {
+    "source": "Подтверждаю использование только вымышленных данных.",
+    "translations": {
+      "ru": "Подтверждаю использование только вымышленных данных.",
+      "en": "I confirm that I am using only fictional data.",
+      "es": "Confirmo que uso solo datos ficticios.",
+      "pt": "Confirmo que estou usando apenas dados fictícios.",
+      "fr": "Je confirme utiliser uniquement des données fictives.",
+      "de": "Ich bestätige, nur fiktive Daten zu verwenden.",
+      "it": "Confermo di usare solo dati fittizi.",
+      "zh": "我确认仅使用虚构数据。",
+      "ja": "架空データのみを使用することを確認します。",
+      "ko": "가상 데이터만 사용함을 확인합니다.",
+      "ar": "أؤكد استخدام بيانات وهمية فقط.",
+      "hi": "मैं केवल काल्पनिक डेटा इस्तेमाल करने की पुष्टि करता हूँ।"
+    }
+  },
+  {
+    "source": "Получить код доступа",
+    "translations": {
+      "ru": "Получить код доступа",
+      "en": "Get an access code",
+      "es": "Obtener código de acceso",
+      "pt": "Obter código de acesso",
+      "fr": "Obtenir un code d’accès",
+      "de": "Zugangscode anfordern",
+      "it": "Ottieni un codice di accesso",
+      "zh": "获取访问码",
+      "ja": "アクセスコードを取得",
+      "ko": "접근 코드 받기",
+      "ar": "الحصول على رمز وصول",
+      "hi": "प्रवेश कोड प्राप्त करें"
+    }
+  },
+  {
+    "source": "Регистрация и вход используют одноразовый код. Пароль не нужен.",
+    "translations": {
+      "ru": "Регистрация и вход используют одноразовый код. Пароль не нужен.",
+      "en": "Registration and sign-in use a one-time code. No password is needed.",
+      "es": "El registro y el acceso usan un código de un solo uso. No se necesita contraseña.",
+      "pt": "Cadastro e entrada usam um código de uso único. Nenhuma senha é necessária.",
+      "fr": "L’inscription et la connexion utilisent un code à usage unique. Aucun mot de passe n’est nécessaire.",
+      "de": "Registrierung und Anmeldung nutzen einen Einmalcode. Ein Passwort ist nicht nötig.",
+      "it": "Registrazione e accesso usano un codice monouso. Non serve una password.",
+      "zh": "注册和登录使用一次性验证码，无需密码。",
+      "ja": "登録とログインにはワンタイムコードを使用します。パスワードは不要です。",
+      "ko": "가입과 로그인에는 일회용 코드를 사용합니다. 비밀번호는 필요하지 않습니다.",
+      "ar": "يستخدم التسجيل والدخول رمزًا لمرة واحدة. لا حاجة إلى كلمة مرور.",
+      "hi": "पंजीकरण और साइन-इन के लिए एक बार उपयोग होने वाला कोड है। पासवर्ड की आवश्यकता नहीं है।"
+    }
+  },
+  {
+    "source": "Учебный почтовый ящик",
+    "translations": {
+      "ru": "Учебный почтовый ящик",
+      "en": "Practice inbox",
+      "es": "Buzón de prueba",
+      "pt": "Caixa de entrada de teste",
+      "fr": "Boîte de réception d’essai",
+      "de": "Übungspostfach",
+      "it": "Casella di prova",
+      "zh": "练习收件箱",
+      "ja": "練習用受信箱",
+      "ko": "연습용 수신함",
+      "ar": "صندوق بريد تدريبي",
+      "hi": "अभ्यास इनबॉक्स"
+    }
+  },
+  {
+    "source": "Письмо не отправлялось. Код создаётся на локальном сервере.",
+    "translations": {
+      "ru": "Письмо не отправлялось. Код создаётся на локальном сервере.",
+      "en": "No email was sent. The code is generated on the local server.",
+      "es": "No se envió ningún correo. El código se genera en el servidor local.",
+      "pt": "Nenhum e-mail foi enviado. O código é gerado no servidor local.",
+      "fr": "Aucun e-mail n’a été envoyé. Le code est créé sur le serveur local.",
+      "de": "Es wurde keine E-Mail gesendet. Der Code wird auf dem lokalen Server erstellt.",
+      "it": "Nessuna email è stata inviata. Il codice viene generato sul server locale.",
+      "zh": "未发送邮件。验证码在本地服务器上生成。",
+      "ja": "メールは送信されていません。コードはローカルサーバーで生成されます。",
+      "ko": "이메일이 발송되지 않았습니다. 코드는 로컬 서버에서 생성됩니다.",
+      "ar": "لم تُرسل رسالة. يُنشأ الرمز على الخادم المحلي.",
+      "hi": "कोई ईमेल नहीं भेजा गया। कोड स्थानीय सर्वर पर बनता है।"
+    }
+  },
+  {
+    "source": "Подставить код",
+    "translations": {
+      "ru": "Подставить код",
+      "en": "Fill in code",
+      "es": "Rellenar código",
+      "pt": "Preencher código",
+      "fr": "Insérer le code",
+      "de": "Code einsetzen",
+      "it": "Inserisci il codice",
+      "zh": "填入验证码",
+      "ja": "コードを入力欄に反映",
+      "ko": "코드 입력하기",
+      "ar": "إدراج الرمز",
+      "hi": "कोड भरें"
+    }
+  },
+  {
+    "source": "Открыть учебный ящик",
+    "translations": {
+      "ru": "Открыть учебный ящик",
+      "en": "Open practice inbox",
+      "es": "Abrir buzón de prueba",
+      "pt": "Abrir caixa de teste",
+      "fr": "Ouvrir la boîte d’essai",
+      "de": "Übungspostfach öffnen",
+      "it": "Apri la casella di prova",
+      "zh": "打开练习收件箱",
+      "ja": "練習用受信箱を開く",
+      "ko": "연습용 수신함 열기",
+      "ar": "فتح صندوق التدريب",
+      "hi": "अभ्यास इनबॉक्स खोलें"
+    }
+  },
+  {
+    "source": "Срок действия кода",
+    "translations": {
+      "ru": "Срок действия кода",
+      "en": "Code expiry",
+      "es": "Caducidad del código",
+      "pt": "Validade do código",
+      "fr": "Expiration du code",
+      "de": "Ablaufzeit des Codes",
+      "it": "Scadenza del codice",
+      "zh": "验证码有效期",
+      "ja": "コードの有効期限",
+      "ko": "코드 만료 시각",
+      "ar": "انتهاء صلاحية الرمز",
+      "hi": "कोड की समाप्ति"
+    }
+  },
+  {
+    "source": "Одноразовый код",
+    "translations": {
+      "ru": "Одноразовый код",
+      "en": "One-time code",
+      "es": "Código de un solo uso",
+      "pt": "Código de uso único",
+      "fr": "Code à usage unique",
+      "de": "Einmalcode",
+      "it": "Codice monouso",
+      "zh": "一次性验证码",
+      "ja": "ワンタイムコード",
+      "ko": "일회용 코드",
+      "ar": "رمز لمرة واحدة",
+      "hi": "एक बार उपयोग वाला कोड"
+    }
+  },
+  {
+    "source": "Подтвердить вход",
+    "translations": {
+      "ru": "Подтвердить вход",
+      "en": "Confirm sign-in",
+      "es": "Confirmar acceso",
+      "pt": "Confirmar entrada",
+      "fr": "Confirmer la connexion",
+      "de": "Anmeldung bestätigen",
+      "it": "Conferma l’accesso",
+      "zh": "确认登录",
+      "ja": "ログインを確認",
+      "ko": "로그인 확인",
+      "ar": "تأكيد الدخول",
+      "hi": "साइन-इन की पुष्टि करें"
+    }
+  },
+  {
+    "source": "Получить новый код",
+    "translations": {
+      "ru": "Получить новый код",
+      "en": "Get a new code",
+      "es": "Obtener un código nuevo",
+      "pt": "Obter novo código",
+      "fr": "Obtenir un nouveau code",
+      "de": "Neuen Code anfordern",
+      "it": "Ottieni un nuovo codice",
+      "zh": "获取新验证码",
+      "ja": "新しいコードを取得",
+      "ko": "새 코드 받기",
+      "ar": "الحصول على رمز جديد",
+      "hi": "नया कोड प्राप्त करें"
+    }
+  },
+  {
+    "source": "Другой учебный адрес",
+    "translations": {
+      "ru": "Другой учебный адрес",
+      "en": "Another practice address",
+      "es": "Otra dirección de prueba",
+      "pt": "Outro endereço de teste",
+      "fr": "Autre adresse d’essai",
+      "de": "Andere Übungsadresse",
+      "it": "Altro indirizzo di prova",
+      "zh": "其他练习地址",
+      "ja": "別の練習用アドレス",
+      "ko": "다른 연습용 주소",
+      "ar": "عنوان تدريبي آخر",
+      "hi": "दूसरा अभ्यास पता"
+    }
+  },
+  {
+    "source": "Серверный кабинет",
+    "translations": {
+      "ru": "Серверный кабинет",
+      "en": "Server dashboard",
+      "es": "Área del servidor",
+      "pt": "Área do servidor",
+      "fr": "Espace serveur",
+      "de": "Serverbereich",
+      "it": "Area server",
+      "zh": "服务器个人空间",
+      "ja": "サーバー用画面",
+      "ko": "서버 개인 공간",
+      "ar": "مساحة الخادم",
+      "hi": "सर्वर व्यक्तिगत क्षेत्र"
+    }
+  },
+  {
+    "source": "Сеанс",
+    "translations": {
+      "ru": "Сеанс",
+      "en": "Session",
+      "es": "Sesión",
+      "pt": "Sessão",
+      "fr": "Session",
+      "de": "Sitzung",
+      "it": "Sessione",
+      "zh": "会话",
+      "ja": "セッション",
+      "ko": "세션",
+      "ar": "الجلسة",
+      "hi": "सत्र"
+    }
+  },
+  {
+    "source": "Подтверждён сервером",
+    "translations": {
+      "ru": "Подтверждён сервером",
+      "en": "Confirmed by server",
+      "es": "Confirmado por el servidor",
+      "pt": "Confirmado pelo servidor",
+      "fr": "Confirmé par le serveur",
+      "de": "Vom Server bestätigt",
+      "it": "Confermato dal server",
+      "zh": "已由服务器确认",
+      "ja": "サーバーで確認済み",
+      "ko": "서버에서 확인됨",
+      "ar": "مؤكد من الخادم",
+      "hi": "सर्वर द्वारा पुष्ट"
+    }
+  },
+  {
+    "source": "Роль",
+    "translations": {
+      "ru": "Роль",
+      "en": "Role",
+      "es": "Rol",
+      "pt": "Papel",
+      "fr": "Rôle",
+      "de": "Rolle",
+      "it": "Ruolo",
+      "zh": "角色",
+      "ja": "ロール",
+      "ko": "역할",
+      "ar": "الدور",
+      "hi": "भूमिका"
+    }
+  },
+  {
+    "source": "Участник",
+    "translations": {
+      "ru": "Участник",
+      "en": "Member",
+      "es": "Miembro",
+      "pt": "Membro",
+      "fr": "Membre",
+      "de": "Mitglied",
+      "it": "Membro",
+      "zh": "成员",
+      "ja": "メンバー",
+      "ko": "구성원",
+      "ar": "عضو",
+      "hi": "सदस्य"
+    }
+  },
+  {
+    "source": "Доставка писем",
+    "translations": {
+      "ru": "Доставка писем",
+      "en": "Email delivery",
+      "es": "Entrega de correo",
+      "pt": "Entrega de e-mails",
+      "fr": "Envoi d’e-mails",
+      "de": "E-Mail-Zustellung",
+      "it": "Consegna email",
+      "zh": "邮件发送",
+      "ja": "メール配信",
+      "ko": "이메일 전송",
+      "ar": "تسليم البريد",
+      "hi": "ईमेल वितरण"
+    }
+  },
+  {
+    "source": "Отключена",
+    "translations": {
+      "ru": "Отключена",
+      "en": "Disabled",
+      "es": "Desactivada",
+      "pt": "Desativada",
+      "fr": "Désactivé",
+      "de": "Deaktiviert",
+      "it": "Disattivata",
+      "zh": "已禁用",
+      "ja": "無効",
+      "ko": "비활성화",
+      "ar": "معطّلة",
+      "hi": "बंद है"
+    }
+  },
+  {
+    "source": "Открыть файлы",
+    "translations": {
+      "ru": "Открыть файлы",
+      "en": "Open files",
+      "es": "Abrir archivos",
+      "pt": "Abrir arquivos",
+      "fr": "Ouvrir les fichiers",
+      "de": "Dateien öffnen",
+      "it": "Apri i file",
+      "zh": "打开文件",
+      "ja": "ファイルを開く",
+      "ko": "파일 열기",
+      "ar": "فتح الملفات",
+      "hi": "फ़ाइलें खोलें"
+    }
+  },
+  {
+    "source": "Выйти",
+    "translations": {
+      "ru": "Выйти",
+      "en": "Sign out",
+      "es": "Salir",
+      "pt": "Sair",
+      "fr": "Se déconnecter",
+      "de": "Abmelden",
+      "it": "Esci",
+      "zh": "退出登录",
+      "ja": "ログアウト",
+      "ko": "로그아웃",
+      "ar": "تسجيل الخروج",
+      "hi": "साइन आउट करें"
+    }
+  },
+  {
+    "source": "Компактный вид",
+    "translations": {
+      "ru": "Компактный вид",
+      "en": "Compact view",
+      "es": "Vista compacta",
+      "pt": "Visualização compacta",
+      "fr": "Vue compacte",
+      "de": "Kompakte Ansicht",
+      "it": "Vista compatta",
+      "zh": "紧凑视图",
+      "ja": "コンパクト表示",
+      "ko": "간결한 보기",
+      "ar": "عرض مضغوط",
+      "hi": "संक्षिप्त दृश्य"
+    }
+  },
+  {
+    "source": "Удалить профиль и файлы",
+    "translations": {
+      "ru": "Удалить профиль и файлы",
+      "en": "Delete profile and files",
+      "es": "Eliminar perfil y archivos",
+      "pt": "Excluir perfil e arquivos",
+      "fr": "Supprimer le profil et les fichiers",
+      "de": "Profil und Dateien löschen",
+      "it": "Elimina profilo e file",
+      "zh": "删除用户档案及文件",
+      "ja": "プロフィールとファイルを削除",
+      "ko": "프로필과 파일 삭제",
+      "ar": "حذف الملف الشخصي والملفات",
+      "hi": "प्रोफ़ाइल और फ़ाइलें हटाएँ"
+    }
+  },
+  {
+    "source": "Учебные файлы",
+    "translations": {
+      "ru": "Учебные файлы",
+      "en": "Practice files",
+      "es": "Archivos de prueba",
+      "pt": "Arquivos de teste",
+      "fr": "Fichiers d’essai",
+      "de": "Übungsdateien",
+      "it": "File di prova",
+      "zh": "练习文件",
+      "ja": "練習用ファイル",
+      "ko": "연습용 파일",
+      "ar": "ملفات تدريبية",
+      "hi": "अभ्यास फ़ाइलें"
+    }
+  },
+  {
+    "source": "Лимит: {n0}",
+    "translations": {
+      "ru": "Лимит: {n0}",
+      "en": "Limit: {n0}",
+      "es": "Límite: {n0}",
+      "pt": "Limite: {n0}",
+      "fr": "Limite : {n0}",
+      "de": "Limit: {n0}",
+      "it": "Limite: {n0}",
+      "zh": "上限：{n0}",
+      "ja": "上限：{n0}",
+      "ko": "한도: {n0}",
+      "ar": "الحد: {n0}",
+      "hi": "सीमा: {n0}"
+    }
+  },
+  {
+    "source": "Объём файлов",
+    "translations": {
+      "ru": "Объём файлов",
+      "en": "File size total",
+      "es": "Tamaño total",
+      "pt": "Tamanho total",
+      "fr": "Volume des fichiers",
+      "de": "Dateivolumen",
+      "it": "Volume dei file",
+      "zh": "文件总大小",
+      "ja": "ファイル総容量",
+      "ko": "파일 총 용량",
+      "ar": "حجم الملفات",
+      "hi": "कुल फ़ाइल आकार"
+    }
+  },
+  {
+    "source": "Сохранение на сервере",
+    "translations": {
+      "ru": "Сохранение на сервере",
+      "en": "Server storage",
+      "es": "Almacenamiento del servidor",
+      "pt": "Armazenamento no servidor",
+      "fr": "Stockage serveur",
+      "de": "Serverspeicherung",
+      "it": "Archiviazione sul server",
+      "zh": "服务器存储",
+      "ja": "サーバー保存",
+      "ko": "서버 저장",
+      "ar": "التخزين على الخادم",
+      "hi": "सर्वर स्टोरेज"
+    }
+  },
+  {
+    "source": "Файлы связаны с серверным профилем. Список перечитывается после записи, а доступ проверяется при каждом запросе.",
+    "translations": {
+      "ru": "Файлы связаны с серверным профилем. Список перечитывается после записи, а доступ проверяется при каждом запросе.",
+      "en": "Files belong to the server profile. The list is read back after writing, and access is checked on every request.",
+      "es": "Los archivos pertenecen al perfil del servidor. La lista se vuelve a leer tras guardar y el acceso se comprueba en cada solicitud.",
+      "pt": "Os arquivos pertencem ao perfil do servidor. A lista é relida após gravar, e o acesso é verificado a cada solicitação.",
+      "fr": "Les fichiers appartiennent au profil serveur. La liste est relue après l’écriture et l’accès est vérifié à chaque requête.",
+      "de": "Dateien gehören zum Serverprofil. Die Liste wird nach dem Schreiben neu gelesen; jeder Zugriff wird geprüft.",
+      "it": "I file appartengono al profilo server. L’elenco viene riletto dopo la scrittura e l’accesso è verificato a ogni richiesta.",
+      "zh": "文件与服务器端用户档案关联。写入后会重新读取列表，每次请求都会检查访问权限。",
+      "ja": "ファイルはサーバープロフィールに紐付きます。書き込み後に一覧を再度読み取り、各リクエストでアクセスを検証します。",
+      "ko": "파일은 서버 프로필에 연결됩니다. 저장 후 목록을 다시 읽으며 모든 요청에서 접근 권한을 확인합니다.",
+      "ar": "ترتبط الملفات بملف الخادم الشخصي. تُقرأ القائمة مجددًا بعد الحفظ ويُفحص الوصول في كل طلب.",
+      "hi": "फ़ाइलें सर्वर प्रोफ़ाइल से जुड़ी हैं। लिखने के बाद सूची फिर पढ़ी जाती है और हर अनुरोध पर पहुँच जाँची जाती है।"
+    }
+  },
+  {
+    "source": "Учебный доступ",
+    "translations": {
+      "ru": "Учебный доступ",
+      "en": "Practice access",
+      "es": "Acceso de prueba",
+      "pt": "Acesso de teste",
+      "fr": "Accès d’essai",
+      "de": "Übungszugang",
+      "it": "Accesso di prova",
+      "zh": "练习访问",
+      "ja": "練習用アクセス",
+      "ko": "연습용 접근",
+      "ar": "وصول تدريبي",
+      "hi": "अभ्यास पहुँच"
+    }
+  },
+  {
+    "source": "Любой участник лаборатории может получить локальный код для учебного адреса. Не используйте этот режим для личных или рабочих данных.",
+    "translations": {
+      "ru": "Любой участник лаборатории может получить локальный код для учебного адреса. Не используйте этот режим для личных или рабочих данных.",
+      "en": "Any lab participant can obtain a local code for a practice address. Do not use this mode for personal or work data.",
+      "es": "Cualquier participante puede obtener un código local para una dirección de prueba. No uses este modo para datos personales o laborales.",
+      "pt": "Qualquer participante pode obter um código local para um endereço de teste. Não use este modo para dados pessoais ou de trabalho.",
+      "fr": "Tout participant peut obtenir un code local pour une adresse d’essai. N’utilisez pas ce mode pour des données personnelles ou professionnelles.",
+      "de": "Jeder Laborteilnehmer kann einen lokalen Code für eine Übungsadresse erhalten. Keine persönlichen oder beruflichen Daten verwenden.",
+      "it": "Ogni partecipante può ottenere un codice locale per un indirizzo di prova. Non usare dati personali o lavorativi in questa modalità.",
+      "zh": "任何实验参与者都能获取练习地址的本地验证码。请勿在此模式使用个人或工作数据。",
+      "ja": "参加者は誰でも練習用アドレスのローカルコードを取得できます。個人データや業務データには使用しないでください。",
+      "ko": "모든 실험실 참여자는 연습용 주소의 로컬 코드를 받을 수 있습니다. 개인 또는 업무 데이터에 이 모드를 사용하지 마세요.",
+      "ar": "يمكن لأي مشارك الحصول على رمز محلي لعنوان تدريبي. لا تستخدم هذا الوضع للبيانات الشخصية أو بيانات العمل.",
+      "hi": "कोई भी प्रयोगशाला प्रतिभागी अभ्यास पते के लिए स्थानीय कोड ले सकता है। व्यक्तिगत या कार्य डेटा के लिए इस मोड का उपयोग न करें।"
+    }
+  },
+  {
+    "source": "Загрузить на сервер",
+    "translations": {
+      "ru": "Загрузить на сервер",
+      "en": "Upload to server",
+      "es": "Subir al servidor",
+      "pt": "Enviar ao servidor",
+      "fr": "Téléverser sur le serveur",
+      "de": "Auf den Server laden",
+      "it": "Carica sul server",
+      "zh": "上传至服务器",
+      "ja": "サーバーにアップロード",
+      "ko": "서버에 업로드",
+      "ar": "رفع إلى الخادم",
+      "hi": "सर्वर पर अपलोड करें"
+    }
+  },
+  {
+    "source": "Выберите учебный файл",
+    "translations": {
+      "ru": "Выберите учебный файл",
+      "en": "Choose a practice file",
+      "es": "Elige un archivo de prueba",
+      "pt": "Escolha um arquivo de teste",
+      "fr": "Choisissez un fichier d’essai",
+      "de": "Übungsdatei auswählen",
+      "it": "Scegli un file di prova",
+      "zh": "选择练习文件",
+      "ja": "練習用ファイルを選択",
+      "ko": "연습용 파일 선택",
+      "ar": "اختر ملفًا تدريبيًا",
+      "hi": "अभ्यास फ़ाइल चुनें"
+    }
+  },
+  {
+    "source": "Перетащите файл сюда или выберите его на устройстве.",
+    "translations": {
+      "ru": "Перетащите файл сюда или выберите его на устройстве.",
+      "en": "Drop a file here or choose one from your device.",
+      "es": "Arrastra un archivo aquí o elígelo en tu dispositivo.",
+      "pt": "Arraste um arquivo aqui ou escolha no dispositivo.",
+      "fr": "Déposez un fichier ici ou sélectionnez-le sur votre appareil.",
+      "de": "Datei hierher ziehen oder vom Gerät auswählen.",
+      "it": "Trascina un file qui o sceglilo dal dispositivo.",
+      "zh": "将文件拖到此处，或从设备中选择。",
+      "ja": "ここにファイルをドロップするか、端末から選択してください。",
+      "ko": "파일을 여기에 놓거나 기기에서 선택하세요.",
+      "ar": "اسحب ملفًا هنا أو اختره من جهازك.",
+      "hi": "यहाँ फ़ाइल छोड़ें या अपने उपकरण से चुनें।"
+    }
+  },
+  {
+    "source": "Выбрать файл",
+    "translations": {
+      "ru": "Выбрать файл",
+      "en": "Choose file",
+      "es": "Elegir archivo",
+      "pt": "Escolher arquivo",
+      "fr": "Choisir un fichier",
+      "de": "Datei auswählen",
+      "it": "Scegli file",
+      "zh": "选择文件",
+      "ja": "ファイルを選択",
+      "ko": "파일 선택",
+      "ar": "اختيار ملف",
+      "hi": "फ़ाइल चुनें"
+    }
+  },
+  {
+    "source": "Загрузить и проверить",
+    "translations": {
+      "ru": "Загрузить и проверить",
+      "en": "Upload and verify",
+      "es": "Subir y verificar",
+      "pt": "Enviar e verificar",
+      "fr": "Téléverser et vérifier",
+      "de": "Hochladen und prüfen",
+      "it": "Carica e verifica",
+      "zh": "上传并验证",
+      "ja": "アップロードして検証",
+      "ko": "업로드 및 확인",
+      "ar": "رفع وتحقق",
+      "hi": "अपलोड और जाँच करें"
+    }
+  },
+  {
+    "source": "До {n0} KiB на файл · {n1} файлов · {n2} KiB всего",
+    "translations": {
+      "ru": "До {n0} КиБ на файл · {n1} файлов · {n2} КиБ всего",
+      "en": "Up to {n0} KiB per file · {n1} files · {n2} KiB total",
+      "es": "Hasta {n0} KiB por archivo · {n1} archivos · {n2} KiB en total",
+      "pt": "Até {n0} KiB por arquivo · {n1} arquivos · {n2} KiB no total",
+      "fr": "Jusqu’à {n0} Kio par fichier · {n1} fichiers · {n2} Kio au total",
+      "de": "Bis zu {n0} KiB pro Datei · {n1} Dateien · {n2} KiB insgesamt",
+      "it": "Fino a {n0} KiB per file · {n1} file · {n2} KiB totali",
+      "zh": "每个文件最多 {n0} KiB · {n1} 个文件 · 总计 {n2} KiB",
+      "ja": "1ファイル最大 {n0} KiB · {n1} ファイル · 合計 {n2} KiB",
+      "ko": "파일당 최대 {n0} KiB · {n1}개 파일 · 총 {n2} KiB",
+      "ar": "حتى {n0} KiB لكل ملف · عدد الملفات: {n1} · {n2} KiB إجمالًا",
+      "hi": "प्रति फ़ाइल अधिकतम {n0} KiB · {n1} फ़ाइलें · कुल {n2} KiB"
+    }
+  },
+  {
+    "source": "Добавить учебный пример",
+    "translations": {
+      "ru": "Добавить учебный пример",
+      "en": "Add a practice sample",
+      "es": "Añadir ejemplo de prueba",
+      "pt": "Adicionar exemplo de teste",
+      "fr": "Ajouter un exemple d’essai",
+      "de": "Übungsbeispiel hinzufügen",
+      "it": "Aggiungi esempio di prova",
+      "zh": "添加练习示例",
+      "ja": "練習用サンプルを追加",
+      "ko": "연습용 예제 추가",
+      "ar": "إضافة مثال تدريبي",
+      "hi": "अभ्यास उदाहरण जोड़ें"
+    }
+  },
+  {
+    "source": "Файлы вашего профиля",
+    "translations": {
+      "ru": "Файлы вашего профиля",
+      "en": "Your profile files",
+      "es": "Archivos de tu perfil",
+      "pt": "Arquivos do seu perfil",
+      "fr": "Fichiers de votre profil",
+      "de": "Dateien Ihres Profils",
+      "it": "File del tuo profilo",
+      "zh": "与您的用户档案关联的文件",
+      "ja": "プロフィールのファイル",
+      "ko": "내 프로필 파일",
+      "ar": "ملفات ملفك الشخصي",
+      "hi": "आपकी प्रोफ़ाइल की फ़ाइलें"
+    }
+  },
+  {
+    "source": "Обновить",
+    "translations": {
+      "ru": "Обновить",
+      "en": "Refresh",
+      "es": "Actualizar",
+      "pt": "Atualizar",
+      "fr": "Actualiser",
+      "de": "Aktualisieren",
+      "it": "Aggiorna",
+      "zh": "刷新",
+      "ja": "更新",
+      "ko": "새로고침",
+      "ar": "تحديث",
+      "hi": "रीफ़्रेश करें"
+    }
+  },
+  {
+    "source": "Сохранение подтверждено",
+    "translations": {
+      "ru": "Сохранение подтверждено",
+      "en": "Storage confirmed",
+      "es": "Guardado confirmado",
+      "pt": "Armazenamento confirmado",
+      "fr": "Enregistrement confirmé",
+      "de": "Speicherung bestätigt",
+      "it": "Salvataggio confermato",
+      "zh": "存储已确认",
+      "ja": "保存を確認済み",
+      "ko": "저장 확인됨",
+      "ar": "الحفظ مؤكد",
+      "hi": "संग्रहण की पुष्टि हुई"
+    }
+  },
+  {
+    "source": "Хранилище пока пусто",
+    "translations": {
+      "ru": "Хранилище пока пусто",
+      "en": "Storage is empty",
+      "es": "El almacenamiento está vacío",
+      "pt": "O armazenamento está vazio",
+      "fr": "Le stockage est vide",
+      "de": "Der Speicher ist leer",
+      "it": "Lo spazio di archiviazione è vuoto",
+      "zh": "存储空间为空",
+      "ja": "ストレージは空です",
+      "ko": "저장소가 비어 있습니다",
+      "ar": "مساحة التخزين فارغة",
+      "hi": "स्टोरेज खाली है"
+    }
+  },
+  {
+    "source": "Добавьте вымышленный пример или загрузите учебный текстовый файл.",
+    "translations": {
+      "ru": "Добавьте вымышленный пример или загрузите учебный текстовый файл.",
+      "en": "Add a fictional sample or upload a practice text file.",
+      "es": "Añade un ejemplo ficticio o sube un archivo de texto de prueba.",
+      "pt": "Adicione um exemplo fictício ou envie um arquivo de texto de teste.",
+      "fr": "Ajoutez un exemple fictif ou téléversez un fichier texte d’essai.",
+      "de": "Fiktives Beispiel hinzufügen oder eine Übungstextdatei hochladen.",
+      "it": "Aggiungi un esempio fittizio o carica un file di testo di prova.",
+      "zh": "添加虚构示例或上传练习文本文件。",
+      "ja": "架空のサンプルを追加するか、練習用テキストファイルをアップロードしてください。",
+      "ko": "가상 예제를 추가하거나 연습용 텍스트 파일을 업로드하세요.",
+      "ar": "أضف مثالًا وهميًا أو ارفع ملفًا نصيًا تدريبيًا.",
+      "hi": "काल्पनिक उदाहरण जोड़ें या अभ्यास टेक्स्ट फ़ाइल अपलोड करें।"
+    }
+  },
+  {
+    "source": "Имена файлов обезличиваются. Свободный текст не обезличивается автоматически; сервер не заменяет антивирус.",
+    "translations": {
+      "ru": "Имена файлов обезличиваются. Свободный текст не обезличивается автоматически; сервер не заменяет антивирус.",
+      "en": "File names are anonymized. Free text is not automatically anonymized; the server does not replace antivirus.",
+      "es": "Los nombres se anonimizan. El texto libre no se anonimiza automáticamente; el servidor no sustituye al antivirus.",
+      "pt": "Os nomes são anonimizados. O texto livre não é anonimizado automaticamente; o servidor não substitui antivírus.",
+      "fr": "Les noms sont anonymisés. Le texte libre ne l’est pas automatiquement ; le serveur ne remplace pas un antivirus.",
+      "de": "Dateinamen werden anonymisiert. Freitext wird nicht automatisch anonymisiert; der Server ersetzt keinen Virenschutz.",
+      "it": "I nomi dei file sono anonimizzati. Il testo libero non lo è automaticamente; il server non sostituisce un antivirus.",
+      "zh": "文件名会匿名化。自由文本不会自动匿名化，服务器不能替代杀毒软件。",
+      "ja": "ファイル名は匿名化されます。自由文は自動匿名化されません。サーバーはウイルス対策の代わりにはなりません。",
+      "ko": "파일 이름은 익명화됩니다. 자유 텍스트는 자동 익명화되지 않으며 서버는 백신을 대체하지 않습니다.",
+      "ar": "تُجهّل أسماء الملفات. النص الحر لا يُجهّل تلقائيًا؛ الخادم لا يحل محل مضاد الفيروسات.",
+      "hi": "फ़ाइल नाम अनाम किए जाते हैं। मुक्त पाठ अपने आप अनाम नहीं होता; सर्वर एंटीवायरस का विकल्प नहीं है।"
+    }
+  },
+  {
+    "source": "Серверные события текущего учебного профиля.",
+    "translations": {
+      "ru": "Серверные события текущего учебного профиля.",
+      "en": "Server events for the current practice profile.",
+      "es": "Eventos del servidor del perfil de prueba actual.",
+      "pt": "Eventos do servidor do perfil de teste atual.",
+      "fr": "Événements serveur du profil d’essai actuel.",
+      "de": "Serverereignisse des aktuellen Übungsprofils.",
+      "it": "Eventi del server del profilo di prova attuale.",
+      "zh": "当前练习用户档案的服务器事件。",
+      "ja": "現在の練習用プロフィールのサーバーイベント。",
+      "ko": "현재 연습용 프로필의 서버 이벤트입니다.",
+      "ar": "أحداث الخادم للملف الشخصي التدريبي الحالي.",
+      "hi": "वर्तमान अभ्यास प्रोफ़ाइल के सर्वर इवेंट।"
+    }
+  },
+  {
+    "source": "Событие сервера",
+    "translations": {
+      "ru": "Событие сервера",
+      "en": "Server event",
+      "es": "Evento del servidor",
+      "pt": "Evento do servidor",
+      "fr": "Événement serveur",
+      "de": "Serverereignis",
+      "it": "Evento del server",
+      "zh": "服务器事件",
+      "ja": "サーバーイベント",
+      "ko": "서버 이벤트",
+      "ar": "حدث الخادم",
+      "hi": "सर्वर इवेंट"
+    }
+  },
+  {
+    "source": "Подтверждено",
+    "translations": {
+      "ru": "Подтверждено",
+      "en": "Confirmed",
+      "es": "Confirmado",
+      "pt": "Confirmado",
+      "fr": "Confirmé",
+      "de": "Bestätigt",
+      "it": "Confermato",
+      "zh": "已确认",
+      "ja": "確認済み",
+      "ko": "확인됨",
+      "ar": "مؤكد",
+      "hi": "पुष्ट"
+    }
+  },
+  {
+    "source": "Отклонено",
+    "translations": {
+      "ru": "Отклонено",
+      "en": "Rejected",
+      "es": "Rechazado",
+      "pt": "Rejeitado",
+      "fr": "Rejeté",
+      "de": "Abgelehnt",
+      "it": "Rifiutato",
+      "zh": "已拒绝",
+      "ja": "拒否",
+      "ko": "거부됨",
+      "ar": "مرفوض",
+      "hi": "अस्वीकृत"
+    }
+  },
+  {
+    "source": "Записано сервером",
+    "translations": {
+      "ru": "Записано сервером",
+      "en": "Recorded by server",
+      "es": "Registrado por el servidor",
+      "pt": "Registrado pelo servidor",
+      "fr": "Enregistré par le serveur",
+      "de": "Vom Server protokolliert",
+      "it": "Registrato dal server",
+      "zh": "已由服务器记录",
+      "ja": "サーバーに記録済み",
+      "ko": "서버에 기록됨",
+      "ar": "مسجّل على الخادم",
+      "hi": "सर्वर द्वारा दर्ज"
+    }
+  },
+  {
+    "source": "Событий пока нет",
+    "translations": {
+      "ru": "Событий пока нет",
+      "en": "No events yet",
+      "es": "Aún no hay eventos",
+      "pt": "Ainda não há eventos",
+      "fr": "Aucun événement pour le moment",
+      "de": "Noch keine Ereignisse",
+      "it": "Ancora nessun evento",
+      "zh": "暂无事件",
+      "ja": "イベントはまだありません",
+      "ko": "아직 이벤트가 없습니다",
+      "ar": "لا أحداث بعد",
+      "hi": "अभी कोई इवेंट नहीं है"
+    }
+  },
+  {
+    "source": "После операций здесь появятся подтверждённые сервером записи.",
+    "translations": {
+      "ru": "После операций здесь появятся подтверждённые сервером записи.",
+      "en": "Server-confirmed records will appear here after operations.",
+      "es": "Tras las operaciones aparecerán aquí registros confirmados por el servidor.",
+      "pt": "Após as operações, registros confirmados pelo servidor aparecerão aqui.",
+      "fr": "Les opérations feront apparaître ici des enregistrements confirmés par le serveur.",
+      "de": "Nach Aktionen erscheinen hier vom Server bestätigte Einträge.",
+      "it": "Dopo le operazioni, qui compariranno registrazioni confermate dal server.",
+      "zh": "操作完成后，此处将显示经服务器确认的记录。",
+      "ja": "操作後に、サーバーで確認された記録がここに表示されます。",
+      "ko": "작업 후 서버에서 확인한 기록이 여기에 표시됩니다.",
+      "ar": "ستظهر هنا سجلات مؤكدة من الخادم بعد العمليات.",
+      "hi": "कार्यों के बाद सर्वर द्वारा पुष्ट रिकॉर्ड यहाँ दिखाई देंगे।"
+    }
+  },
+  {
+    "source": "История относится к локальному прототипу. Она не доказывает действия реальных агентов или доставку писем.",
+    "translations": {
+      "ru": "История относится к локальному прототипу. Она не доказывает действия реальных агентов или доставку писем.",
+      "en": "This history belongs to the local prototype. It does not prove real agent actions or email delivery.",
+      "es": "Este historial pertenece al prototipo local. No demuestra acciones de agentes reales ni entrega de correo.",
+      "pt": "Este histórico pertence ao protótipo local. Não comprova ações de agentes reais ou entrega de e-mails.",
+      "fr": "Cet historique concerne le prototype local. Il ne prouve ni l’activité d’agents réels ni la livraison d’e-mails.",
+      "de": "Diese Historie gehört zum lokalen Prototyp. Sie belegt keine realen Agentenaktionen oder E-Mail-Zustellung.",
+      "it": "Questa cronologia riguarda il prototipo locale. Non prova azioni di agenti reali o consegna di email.",
+      "zh": "此历史属于本地原型，不能证明真实代理的操作或邮件已送达。",
+      "ja": "この履歴はローカル試作版のものです。実際のエージェントの操作やメール配信を証明しません。",
+      "ko": "이 기록은 로컬 프로토타입의 기록이며 실제 에이전트의 동작이나 이메일 전송을 입증하지 않습니다.",
+      "ar": "يخص هذا السجل النموذج المحلي. لا يثبت إجراءات وكلاء حقيقيين أو تسليم البريد.",
+      "hi": "यह इतिहास स्थानीय प्रोटोटाइप का है। यह वास्तविक एजेंट गतिविधि या ईमेल वितरण का प्रमाण नहीं है।"
+    }
+  },
+  {
+    "source": "Удалить профиль и файлы?",
+    "translations": {
+      "ru": "Удалить профиль и файлы?",
+      "en": "Delete the profile and files?",
+      "es": "¿Eliminar el perfil y los archivos?",
+      "pt": "Excluir o perfil e os arquivos?",
+      "fr": "Supprimer le profil et les fichiers ?",
+      "de": "Profil und Dateien löschen?",
+      "it": "Eliminare profilo e file?",
+      "zh": "删除用户档案和文件？",
+      "ja": "プロフィールとファイルを削除しますか？",
+      "ko": "프로필과 파일을 삭제할까요?",
+      "ar": "حذف الملف الشخصي والملفات؟",
+      "hi": "प्रोफ़ाइल और फ़ाइलें हटाएँ?"
+    }
+  },
+  {
+    "source": "Удалить файл с сервера?",
+    "translations": {
+      "ru": "Удалить файл с сервера?",
+      "en": "Delete the file from the server?",
+      "es": "¿Eliminar el archivo del servidor?",
+      "pt": "Excluir o arquivo do servidor?",
+      "fr": "Supprimer le fichier du serveur ?",
+      "de": "Datei vom Server löschen?",
+      "it": "Eliminare il file dal server?",
+      "zh": "从服务器删除文件？",
+      "ja": "サーバーからファイルを削除しますか？",
+      "ko": "서버에서 파일을 삭제할까요?",
+      "ar": "حذف الملف من الخادم؟",
+      "hi": "सर्वर से फ़ाइल हटाएँ?"
+    }
+  },
+  {
+    "source": "Удаление уберёт профиль, его файлы и серверные сессии. Для нового учебного профиля потребуется повторный вход.",
+    "translations": {
+      "ru": "Удаление уберёт профиль, его файлы и серверные сессии. Для нового учебного профиля потребуется повторный вход.",
+      "en": "Deletion removes the profile, its files, and server sessions. Sign in again to create a new practice profile.",
+      "es": "La eliminación borra el perfil, sus archivos y sesiones. Vuelve a entrar para crear otro perfil de prueba.",
+      "pt": "A exclusão remove o perfil, seus arquivos e sessões. Entre novamente para criar outro perfil de teste.",
+      "fr": "La suppression retire le profil, ses fichiers et ses sessions. Reconnectez-vous pour créer un nouveau profil d’essai.",
+      "de": "Das Löschen entfernt Profil, Dateien und Serversitzungen. Für ein neues Übungsprofil erneut anmelden.",
+      "it": "L’eliminazione rimuove profilo, file e sessioni. Accedi di nuovo per creare un nuovo profilo di prova.",
+      "zh": "删除操作将移除用户档案、其所属文件和服务器会话。创建新的练习用户档案需要重新登录。",
+      "ja": "削除するとプロフィール、ファイル、サーバーセッションが消えます。新しい練習用プロフィールには再ログインが必要です。",
+      "ko": "삭제하면 프로필, 파일, 서버 세션이 제거됩니다. 새 연습용 프로필을 만들려면 다시 로그인하세요.",
+      "ar": "يحذف هذا الإجراء الملف الشخصي وملفاته وجلساته. سجّل الدخول مجددًا لإنشاء ملف شخصي تدريبي جديد.",
+      "hi": "हटाने से प्रोफ़ाइल, उसकी फ़ाइलें और सर्वर सत्र मिट जाएँगे। नई अभ्यास प्रोफ़ाइल बनाने के लिए फिर साइन इन करें।"
+    }
+  },
+  {
+    "source": "Файл исчезнет из хранилища этого профиля. Продолжить?",
+    "translations": {
+      "ru": "Файл исчезнет из хранилища этого профиля. Продолжить?",
+      "en": "The file will be removed from this profile's storage. Continue?",
+      "es": "El archivo se eliminará del almacenamiento de este perfil. ¿Continuar?",
+      "pt": "O arquivo será removido do armazenamento deste perfil. Continuar?",
+      "fr": "Le fichier sera retiré du stockage de ce profil. Continuer ?",
+      "de": "Die Datei wird aus dem Speicher dieses Profils entfernt. Fortfahren?",
+      "it": "Il file verrà rimosso dall’archivio di questo profilo. Continuare?",
+      "zh": "文件将从此用户档案的存储空间移除。继续？",
+      "ja": "ファイルはこのプロフィールのストレージから削除されます。続行しますか？",
+      "ko": "이 프로필 저장소에서 파일이 제거됩니다. 계속할까요?",
+      "ar": "سيُزال الملف من تخزين هذا الملف الشخصي. هل تريد المتابعة؟",
+      "hi": "इस प्रोफ़ाइल के स्टोरेज से फ़ाइल हटा दी जाएगी। आगे बढ़ें?"
+    }
+  },
+  {
+    "source": "Введите DELETE для подтверждения",
+    "translations": {
+      "ru": "Введите DELETE для подтверждения",
+      "en": "Type DELETE to confirm",
+      "es": "Escribe DELETE para confirmar",
+      "pt": "Digite DELETE para confirmar",
+      "fr": "Saisissez DELETE pour confirmer",
+      "de": "Zur Bestätigung DELETE eingeben",
+      "it": "Digita DELETE per confermare",
+      "zh": "输入 DELETE 确认",
+      "ja": "確認のため DELETE と入力",
+      "ko": "확인하려면 DELETE 입력",
+      "ar": "اكتب DELETE للتأكيد",
+      "hi": "पुष्टि के लिए DELETE लिखें"
+    }
+  },
+  {
+    "source": "Файл сохранён сервером и найден при повторной проверке.",
+    "translations": {
+      "ru": "Файл сохранён сервером и найден при повторной проверке.",
+      "en": "The file was saved by the server and found on read-back.",
+      "es": "El servidor guardó el archivo y se encontró al volver a comprobarlo.",
+      "pt": "O servidor salvou o arquivo e ele foi encontrado na nova verificação.",
+      "fr": "Le fichier a été enregistré par le serveur et retrouvé à la relecture.",
+      "de": "Der Server hat die Datei gespeichert; das erneute Lesen hat sie bestätigt.",
+      "it": "Il server ha salvato il file, confermato dalla rilettura.",
+      "zh": "文件已由服务器保存，并通过重新读取确认。",
+      "ja": "サーバーに保存され、再読み取りでもファイルを確認しました。",
+      "ko": "서버에 파일을 저장했고 다시 읽어 확인했습니다.",
+      "ar": "حفظ الخادم الملف وعُثر عليه عند إعادة التحقق.",
+      "hi": "फ़ाइल सर्वर पर सहेजी गई और दोबारा जाँचने पर मिली।"
+    }
+  },
+  {
+    "source": "Остановить анимацию",
+    "translations": {
+      "ru": "Остановить анимацию",
+      "en": "Pause animation",
+      "es": "Pausar animación",
+      "pt": "Pausar animação",
+      "fr": "Suspendre l’animation",
+      "de": "Animation anhalten",
+      "it": "Pausa animazione",
+      "zh": "暂停动画",
+      "ja": "アニメーションを停止",
+      "ko": "애니메이션 일시 정지",
+      "ar": "إيقاف الحركة مؤقتًا",
+      "hi": "एनीमेशन रोकें"
+    }
+  },
+  {
+    "source": "Новый код создан в учебном ящике.",
+    "translations": {
+      "ru": "Новый код создан в учебном ящике.",
+      "en": "A new code was created in the practice inbox.",
+      "es": "Se creó un nuevo código en el buzón de prueba.",
+      "pt": "Um novo código foi criado na caixa de teste.",
+      "fr": "Un nouveau code a été créé dans la boîte d’essai.",
+      "de": "Ein neuer Code wurde im Übungspostfach erstellt.",
+      "it": "È stato creato un nuovo codice nella casella di prova.",
+      "zh": "练习收件箱中已生成新验证码。",
+      "ja": "練習用受信箱に新しいコードを作成しました。",
+      "ko": "연습용 수신함에 새 코드를 만들었습니다.",
+      "ar": "أُنشئ رمز جديد في صندوق التدريب.",
+      "hi": "अभ्यास इनबॉक्स में नया कोड बनाया गया।"
+    }
+  },
+  {
+    "source": "Выход подтверждён сервером.",
+    "translations": {
+      "ru": "Выход подтверждён сервером.",
+      "en": "Sign-out confirmed by the server.",
+      "es": "El servidor confirmó la salida.",
+      "pt": "Saída confirmada pelo servidor.",
+      "fr": "Déconnexion confirmée par le serveur.",
+      "de": "Abmeldung vom Server bestätigt.",
+      "it": "Disconnessione confermata dal server.",
+      "zh": "服务器已确认退出。",
+      "ja": "サーバーでログアウトを確認しました。",
+      "ko": "서버에서 로그아웃을 확인했습니다.",
+      "ar": "أكّد الخادم تسجيل الخروج.",
+      "hi": "सर्वर ने साइन आउट की पुष्टि की।"
+    }
+  },
+  {
+    "source": "Данные перечитаны с сервера.",
+    "translations": {
+      "ru": "Данные перечитаны с сервера.",
+      "en": "Data was read back from the server.",
+      "es": "Los datos se volvieron a leer del servidor.",
+      "pt": "Os dados foram relidos do servidor.",
+      "fr": "Les données ont été relues depuis le serveur.",
+      "de": "Daten wurden erneut vom Server gelesen.",
+      "it": "I dati sono stati riletti dal server.",
+      "zh": "已从服务器重新读取数据。",
+      "ja": "サーバーからデータを再読み取りしました。",
+      "ko": "서버에서 데이터를 다시 읽었습니다.",
+      "ar": "أُعيدت قراءة البيانات من الخادم.",
+      "hi": "सर्वर से डेटा दोबारा पढ़ा गया।"
+    }
+  },
+  {
+    "source": "Код создан в учебном ящике. Письмо не отправлялось.",
+    "translations": {
+      "ru": "Код создан в учебном ящике. Письмо не отправлялось.",
+      "en": "A code was created in the practice inbox. No email was sent.",
+      "es": "Se creó un código en el buzón de prueba. No se envió ningún correo.",
+      "pt": "Um código foi criado na caixa de teste. Nenhum e-mail foi enviado.",
+      "fr": "Un code a été créé dans la boîte d’essai. Aucun e-mail n’a été envoyé.",
+      "de": "Ein Code wurde im Übungspostfach erstellt. Es wurde keine E-Mail gesendet.",
+      "it": "È stato creato un codice nella casella di prova. Nessuna email è stata inviata.",
+      "zh": "练习收件箱中已生成验证码。未发送邮件。",
+      "ja": "練習用受信箱にコードを作成しました。メールは送信していません。",
+      "ko": "연습용 수신함에 코드를 만들었습니다. 이메일은 발송되지 않았습니다.",
+      "ar": "أُنشئ رمز في صندوق التدريب. لم تُرسل رسالة.",
+      "hi": "अभ्यास इनबॉक्स में कोड बनाया गया। कोई ईमेल नहीं भेजा गया।"
+    }
+  },
+  {
+    "source": "Вход подтверждён сервером.",
+    "translations": {
+      "ru": "Вход подтверждён сервером.",
+      "en": "Sign-in confirmed by the server.",
+      "es": "El servidor confirmó el acceso.",
+      "pt": "Entrada confirmada pelo servidor.",
+      "fr": "Connexion confirmée par le serveur.",
+      "de": "Anmeldung vom Server bestätigt.",
+      "it": "Accesso confermato dal server.",
+      "zh": "服务器已确认登录。",
+      "ja": "サーバーでログインを確認しました。",
+      "ko": "서버에서 로그인을 확인했습니다.",
+      "ar": "أكّد الخادم تسجيل الدخول.",
+      "hi": "सर्वर ने साइन-इन की पुष्टि की।"
+    }
+  },
+  {
+    "source": "Настройки сохранены и проверены.",
+    "translations": {
+      "ru": "Настройки сохранены и проверены.",
+      "en": "Settings saved and verified.",
+      "es": "Ajustes guardados y verificados.",
+      "pt": "Configurações salvas e verificadas.",
+      "fr": "Paramètres enregistrés et vérifiés.",
+      "de": "Einstellungen gespeichert und geprüft.",
+      "it": "Impostazioni salvate e verificate.",
+      "zh": "设置已保存并验证。",
+      "ja": "設定を保存して確認しました。",
+      "ko": "설정을 저장하고 확인했습니다.",
+      "ar": "حُفظت الإعدادات وتم التحقق منها.",
+      "hi": "सेटिंग सहेजी और जाँची गईं।"
+    }
+  },
+  {
+    "source": "Удаление профиля подтверждено сервером.",
+    "translations": {
+      "ru": "Удаление профиля подтверждено сервером.",
+      "en": "Profile deletion confirmed by the server.",
+      "es": "El servidor confirmó la eliminación del perfil.",
+      "pt": "Exclusão do perfil confirmada pelo servidor.",
+      "fr": "Suppression du profil confirmée par le serveur.",
+      "de": "Profillöschung vom Server bestätigt.",
+      "it": "Eliminazione del profilo confermata dal server.",
+      "zh": "服务器已确认删除用户档案。",
+      "ja": "サーバーでプロフィール削除を確認しました。",
+      "ko": "서버에서 프로필 삭제를 확인했습니다.",
+      "ar": "أكّد الخادم حذف الملف الشخصي.",
+      "hi": "सर्वर ने प्रोफ़ाइल हटाने की पुष्टि की।"
+    }
+  },
+  {
+    "source": "Удаление файла подтверждено сервером.",
+    "translations": {
+      "ru": "Удаление файла подтверждено сервером.",
+      "en": "File deletion confirmed by the server.",
+      "es": "El servidor confirmó la eliminación del archivo.",
+      "pt": "Exclusão do arquivo confirmada pelo servidor.",
+      "fr": "Suppression du fichier confirmée par le serveur.",
+      "de": "Dateilöschung vom Server bestätigt.",
+      "it": "Eliminazione del file confermata dal server.",
+      "zh": "服务器已确认删除文件。",
+      "ja": "サーバーでファイル削除を確認しました。",
+      "ko": "서버에서 파일 삭제를 확인했습니다.",
+      "ar": "أكّد الخادم حذف الملف.",
+      "hi": "सर्वर ने फ़ाइल हटाने की पुष्टि की।"
+    }
+  },
+  {
+    "source": "Выберите один учебный файл.",
+    "translations": {
+      "ru": "Выберите один учебный файл.",
+      "en": "Choose one practice file.",
+      "es": "Elige un archivo de prueba.",
+      "pt": "Escolha um arquivo de teste.",
+      "fr": "Choisissez un seul fichier d’essai.",
+      "de": "Eine Übungsdatei auswählen.",
+      "it": "Scegli un solo file di prova.",
+      "zh": "请选择一个练习文件。",
+      "ja": "練習用ファイルを一つ選択してください。",
+      "ko": "연습용 파일 하나를 선택하세요.",
+      "ar": "اختر ملفًا تدريبيًا واحدًا.",
+      "hi": "एक अभ्यास फ़ाइल चुनें।"
+    }
+  },
+  {
+    "source": "К содержимому",
+    "translations": {
+      "ru": "К содержимому",
+      "en": "Skip to content",
+      "es": "Saltar al contenido",
+      "pt": "Ir para o conteúdo",
+      "fr": "Aller au contenu",
+      "de": "Zum Inhalt",
+      "it": "Vai al contenuto",
+      "zh": "跳到内容",
+      "ja": "本文へ移動",
+      "ko": "본문으로 이동",
+      "ar": "الانتقال إلى المحتوى",
+      "hi": "सामग्री पर जाएँ"
+    }
+  },
+  {
+    "source": "Лаборатория задач",
+    "translations": {
+      "ru": "Лаборатория задач",
+      "en": "Task lab",
+      "es": "Laboratorio de tareas",
+      "pt": "Laboratório de tarefas",
+      "fr": "Laboratoire de tâches",
+      "de": "Aufgabenlabor",
+      "it": "Laboratorio delle attività",
+      "zh": "任务实验室",
+      "ja": "タスクラボ",
+      "ko": "작업 실험실",
+      "ar": "مختبر المهام",
+      "hi": "कार्य प्रयोगशाला"
+    }
+  }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HaLab का व्यावहारिक अभ्यास: कार्य का दायरा और अनुमतियाँ देखें, प्रमाण जाँचें, संशोधनों की तुलना करें और PASS या FAIL समझाएँ।">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#080b12">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="AI एजेंट कार्य हस्तांतरण की जाँच कैसे करें — HaLab मार्गदर्शिका">
+  <meta property="og:description" content="HaLab का व्यावहारिक अभ्यास: कार्य का दायरा और अनुमतियाँ देखें, प्रमाण जाँचें, संशोधनों की तुलना करें और PASS या FAIL समझाएँ।">
+  <meta property="og:locale" content="hi_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI एजेंट कार्य हस्तांतरण की जाँच कैसे करें — HaLab मार्गदर्शिका">
+  <meta name="twitter:description" content="HaLab का व्यावहारिक अभ्यास: कार्य का दायरा और अनुमतियाँ देखें, प्रमाण जाँचें, संशोधनों की तुलना करें और PASS या FAIL समझाएँ।">
+  <title>AI एजेंट कार्य हस्तांतरण की जाँच कैसे करें — HaLab मार्गदर्शिका</title>
+  <link rel="icon" href="../../athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="../../public.css">
+
+
+
+
+
+
+<!-- athenos-public-seo:start -->
+  <link rel="alternate" hreflang="ru" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <link rel="alternate" hreflang="en" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/guide/">
+  <link rel="alternate" hreflang="es" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/es/guide/">
+  <link rel="alternate" hreflang="pt" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/de/guide/">
+  <link rel="alternate" hreflang="it" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ko/guide/">
+  <link rel="alternate" hreflang="ar" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <link rel="alternate" hreflang="hi" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <script type="application/ld+json" id="athenos-public-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/#page","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/","name":"कार्य हस्तांतरण की चरणबद्ध जाँच","description":"HaLab का व्यावहारिक अभ्यास: कार्य का दायरा और अनुमतियाँ देखें, प्रमाण जाँचें, संशोधनों की तुलना करें और PASS या FAIL समझाएँ।","inLanguage":"hi","isPartOf":{"@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab"},"breadcrumb":{"@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"प्रयोगशाला","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"},{"@type":"ListItem","position":2,"name":"पहला परिदृश्य","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/"}]}]}</script>
+<!-- athenos-public-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#content">सामग्री पर जाएँ</a>
+  <header><a class="brand" href="../../?lang=hi"><img src="../../athenos-mark.png" alt="" width="44" height="44"><span>ATHENOS <small>HaLab · एजेंट कार्य हस्तांतरण प्रयोगशाला</small></span></a><nav aria-label="साइट के अनुभाग"><a href="../../?lang=hi">प्रयोगशाला</a><a href="../about/">HaLab के बारे में</a></nav></header>
+  <nav class="language-nav" aria-label="भाषा चुनें"><a href="../../guide/" lang="ru" hreflang="ru" dir="auto">Русский</a><a href="../../en/guide/" lang="en" hreflang="en" dir="auto">English</a><a href="../../es/guide/" lang="es" hreflang="es" dir="auto">Español</a><a href="../../pt/guide/" lang="pt" hreflang="pt" dir="auto">Português</a><a href="../../fr/guide/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="../../de/guide/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="../../it/guide/" lang="it" hreflang="it" dir="auto">Italiano</a><a href="../../zh/guide/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="../../ja/guide/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="../../ko/guide/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="../../ar/guide/" lang="ar" hreflang="ar" dir="auto">العربية</a><a href="./" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a></nav>
+  <main id="content" tabindex="-1">
+    <ol class="breadcrumbs" aria-label="साइट के अनुभाग"><li><a href="../../">प्रयोगशाला</a></li><li aria-current="page">पहला परिदृश्य</li></ol>
+    <p class="eyebrow">आपका पहला अभ्यास</p>
+    <h1>कार्य हस्तांतरण की चरणबद्ध जाँच</h1>
+    <p class="lead">इस अभ्यास में समझें कि कार्य की स्थिति को शर्तों और प्रमाणों पर आधारित क्यों होना चाहिए। सभी उदाहरण काल्पनिक हैं। प्रयोगशाला वास्तविक एजेंटों से संपर्क नहीं करती और स्वयं कार्य नहीं करती।</p>
+    <a class="button" href="../../?lang=hi">प्रयोगशाला खोलें</a>
+    <nav class="contents-nav" aria-label="इस पृष्ठ पर"><a href="#steps">दोहराई जा सकने वाली समीक्षा</a><a href="#example">टीम चर्चा के लिए उदाहरण</a><a href="#verdict">PASS और FAIL का अर्थ</a><a href="#result">उपयोगी परिणाम</a></nav>
+    <section id="steps"><h2>दोहराई जा सकने वाली समीक्षा</h2><ol class="steps"><li><strong>कार्य कार्ड चुनें</strong>स्रोत, निष्पादक, दायरा और स्वीकृति मानदंड पहचानें। जाँच चलाने से पहले अपेक्षित परिणाम अपने शब्दों में बताएँ।</li><li><strong>हस्तांतरण देखें</strong>अनुमत और प्रतिबंधित कार्रवाइयाँ, संलग्नक तथा इनपुट जानकारी की पुष्टि का स्तर देखें। हस्तांतरण रुकने पर दिया गया कारण पढ़ें।</li><li><strong>«अगर ऐसा हो» आज़माएँ</strong>ऐसा परिदृश्य चुनें जो प्रमाण या समीक्षा की शर्तें बदले। उपकरण कार्ड की प्रति जाँचता है और मूल कार्ड सुरक्षित रखता है। पहले और बाद के परिणामों की तुलना करें।</li><li><strong>संशोधनों की तुलना करें</strong>आधार संस्करण सहेजें, काल्पनिक कार्ड संपादित करें और तुलना खोलें। तय करें कि पुरानी किन पुष्टियों की फिर से समीक्षा ज़रूरी है।</li><li><strong>पूर्णता की समीक्षा करें</strong>ठोस परिणाम, वर्तमान संशोधन के प्रमाण और अलग संरक्षक समीक्षा खोजें। केवल स्थिति का लेबल कार्य स्वीकार करने के लिए पर्याप्त नहीं है।</li><li><strong>सत्यापन पैकेज निर्यात करें</strong>JSON पैकेज डाउनलोड करें और जाँच दोबारा गणना करने के लिए सत्यापन उपकरण में लोड करें। परिणाम दोहरा पाना उसके लेखक की पहचान या प्रामाणिकता नहीं बताता।</li></ol></section><section id="example"><h2>टीम चर्चा के लिए उदाहरण</h2><p>एक आर्किटेक्ट काल्पनिक निष्पादक से विनिर्देश माँगता है, फिर आवश्यक आउटपुट प्रारूप बदल देता है। अब कौन-सा संशोधन लागू है? मौजूदा प्रमाण किस आवश्यकता का समर्थन करते हैं? संरक्षक को क्या फिर देखना चाहिए? कार्ड और इतिहास के आधार पर उत्तर दें, फिर मॉडल से अपनी समझ की तुलना करें।</p></section><section id="verdict"><h2>PASS और FAIL का अर्थ</h2><p>PASS का अर्थ है कि चुनी गई जाँच की शर्तें शिक्षण डेटा में पूरी होती हैं। FAIL का अर्थ है कि कम-से-कम एक शर्त पूरी नहीं होती। हस्तांतरण और पूर्णता की शर्तें अलग हैं: आगे बढ़ने की अनुमति अंतिम परिणाम की स्वीकृति नहीं है।</p>
+<p>सही चेकसम वाला पैकेज भी FAIL दिखा सकता है। पैकेज की अखंडता और कार्य की सफलता अलग प्रश्न हैं। पैकेज अस्वीकार होने पर कारण पढ़ें और उसकी सामग्री को सत्यापित न मानें।</p></section><section id="result"><h2>उपयोगी परिणाम</h2><p>आप यह समझा सकें कि कार्य के लिए कौन ज़िम्मेदार है, कौन-सी शर्त प्रगति रोकती है और कौन-से प्रमाण अगले कदम को उचित ठहराएँगे। इसे विनिर्देश का प्रारूप बनाएँ। अभ्यास मापी गई बचत या वास्तविक एजेंटों के त्रुटिरहित होने का वादा नहीं करता।</p></section><aside class="note">केवल काल्पनिक विवरण इस्तेमाल करें। परिदृश्य की तिथियाँ, बजट और कीमतें उदाहरण हैं। ब्राउज़र डेटा अन्य आगंतुकों से साझा नहीं होता। वास्तविक पंजीकरण, संदेश भेजना और कार्य प्रणालियों से एकीकरण मौजूद नहीं हैं।</aside>
+    <a class="button" href="../../?lang=hi">प्रयोगशाला खोलें</a>
+    <p><a href="../about/">HaLab की क्षमताएँ और सीमाएँ देखें</a></p>
+  </main>
+  <footer>HaLab, AI की सहायता से बनाया गया AthenOS का स्वतंत्र प्रदर्शन प्रोजेक्ट है। यह OpenAI का उत्पाद नहीं है और OpenAI के समर्थन का दावा नहीं करता।</footer>
+</body>
+</html>

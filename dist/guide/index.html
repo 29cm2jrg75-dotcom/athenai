@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Практическое упражнение HaLab: изучите задачу и разрешения, проверьте доказательства, сравните ревизии и объясните результат PASS или FAIL.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#080b12">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="Как проверить передачу задачи между ИИ-агентами — руководство HaLab">
+  <meta property="og:description" content="Практическое упражнение HaLab: изучите задачу и разрешения, проверьте доказательства, сравните ревизии и объясните результат PASS или FAIL.">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Как проверить передачу задачи между ИИ-агентами — руководство HaLab">
+  <meta name="twitter:description" content="Практическое упражнение HaLab: изучите задачу и разрешения, проверьте доказательства, сравните ревизии и объясните результат PASS или FAIL.">
+  <title>Как проверить передачу задачи между ИИ-агентами — руководство HaLab</title>
+  <link rel="icon" href="../athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="../public.css">
+
+
+
+
+
+
+<!-- athenos-public-seo:start -->
+  <link rel="alternate" hreflang="ru" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <link rel="alternate" hreflang="en" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/guide/">
+  <link rel="alternate" hreflang="es" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/es/guide/">
+  <link rel="alternate" hreflang="pt" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/de/guide/">
+  <link rel="alternate" hreflang="it" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ko/guide/">
+  <link rel="alternate" hreflang="ar" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <link rel="alternate" hreflang="hi" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <script type="application/ld+json" id="athenos-public-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/#page","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/","name":"Пошаговая проверка передачи задачи","description":"Практическое упражнение HaLab: изучите задачу и разрешения, проверьте доказательства, сравните ревизии и объясните результат PASS или FAIL.","inLanguage":"ru","isPartOf":{"@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab"},"breadcrumb":{"@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Лаборатория","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"},{"@type":"ListItem","position":2,"name":"Первый сценарий","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/"}]}]}</script>
+<!-- athenos-public-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header><a class="brand" href="../?lang=ru"><img src="../athenos-mark.png" alt="" width="44" height="44"><span>ATHENOS <small>HaLab · лаборатория передачи задач</small></span></a><nav aria-label="Разделы сайта"><a href="../?lang=ru">Лаборатория</a><a href="../about/">О HaLab</a></nav></header>
+  <nav class="language-nav" aria-label="Выбрать язык"><a href="./" lang="ru" hreflang="ru" dir="auto" aria-current="page">Русский</a><a href="../en/guide/" lang="en" hreflang="en" dir="auto">English</a><a href="../es/guide/" lang="es" hreflang="es" dir="auto">Español</a><a href="../pt/guide/" lang="pt" hreflang="pt" dir="auto">Português</a><a href="../fr/guide/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="../de/guide/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="../it/guide/" lang="it" hreflang="it" dir="auto">Italiano</a><a href="../zh/guide/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="../ja/guide/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="../ko/guide/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="../ar/guide/" lang="ar" hreflang="ar" dir="auto">العربية</a><a href="../hi/guide/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a></nav>
+  <main id="content" tabindex="-1">
+    <ol class="breadcrumbs" aria-label="Разделы сайта"><li><a href="../">Лаборатория</a></li><li aria-current="page">Первый сценарий</li></ol>
+    <p class="eyebrow">Первое упражнение</p>
+    <h1>Пошаговая проверка передачи задачи</h1>
+    <p class="lead">В этом упражнении вы исследуете, почему статус задачи должен опираться на условия и доказательства. Работа происходит на вымышленных примерах. Лаборатория не обращается к реальным агентам и не выполняет само задание.</p>
+    <a class="button" href="../?lang=ru">Открыть лабораторию</a>
+    <nav class="contents-nav" aria-label="На этой странице"><a href="#steps">Проверка, которую можно повторить</a><a href="#example">Пример для обсуждения в команде</a><a href="#verdict">Что означают PASS и FAIL</a><a href="#result">Полезный результат упражнения</a></nav>
+    <section id="steps"><h2>Проверка, которую можно повторить</h2><ol class="steps"><li><strong>Выберите карточку</strong>Определите источник, исполнителя, объём работ и критерии приёмки. Сформулируйте ожидаемый результат своими словами до запуска проверки.</li><li><strong>Изучите передачу</strong>Посмотрите на разрешённые и запрещённые действия, вложения и уровень подтверждённости входных сведений. Если передача заблокирована, прочитайте указанную причину.</li><li><strong>Попробуйте «Что, если»</strong>Выберите сценарий изменения доказательств или условий проверки. Инструмент проверяет копию карточки, сохраняя исходную. Сравните результаты до и после.</li><li><strong>Сравните ревизии</strong>Сохраните базовую версию, измените учебную карточку и откройте сравнение. Решите, какие прежние подтверждения требуют повторной проверки.</li><li><strong>Проверьте завершение</strong>Найдите содержательный результат, доказательства текущей ревизии и отдельное заключение Стража. Одной метки статуса недостаточно для приёмки.</li><li><strong>Экспортируйте проверочный пакет</strong>Скачайте JSON-пакет и загрузите его в инструмент проверки для повторного расчёта. Воспроизводимый результат не устанавливает личность и подлинность автора.</li></ol></section><section id="example"><h2>Пример для обсуждения в команде</h2><p>Архитектор поручил учебному исполнителю подготовить спецификацию, затем изменил требование к формату результата. Какая ревизия актуальна? Какое требование подтверждают уже приложенные доказательства? Что Страж должен изучить заново? Ответьте по карточке и истории, затем сравните рассуждение с моделью.</p></section><section id="verdict"><h2>Что означают PASS и FAIL</h2><p>PASS означает, что условия выбранной проверки выполнены в учебных данных. FAIL означает, что хотя бы одно не выполнено. Передача и завершение имеют разные условия: допуск к следующему шагу не равен принятому результату.</p>
+<p>Пакет с корректной контрольной суммой может содержать FAIL. Целостность пакета и успешность задачи отвечают на разные вопросы. Если пакет отклонён, прочитайте причину и не считайте его содержимое проверенным.</p></section><section id="result"><h2>Полезный результат упражнения</h2><p>Вы можете объяснить, кто отвечает за задание, какое условие мешает продвижению и какие доказательства обоснуют следующий шаг. Используйте объяснение как черновик спецификации. Упражнение не обещает измеренной экономии или безошибочной работы настоящих агентов.</p></section><aside class="note">Используйте только вымышленные сведения. Даты, бюджеты и цены сценария условны. Данные браузера не передаются другим посетителям. Настоящая регистрация, доставка сообщений и рабочие интеграции отсутствуют.</aside>
+    <a class="button" href="../?lang=ru">Открыть лабораторию</a>
+    <p><a href="../about/">Возможности и границы HaLab</a></p>
+  </main>
+  <footer>HaLab — самостоятельный демонстрационный проект AthenOS, созданный с помощью ИИ. Проект не является продуктом OpenAI; одобрение со стороны OpenAI не заявляется.</footer>
+</body>
+</html>

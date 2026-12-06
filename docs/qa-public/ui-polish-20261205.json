@@ -1,0 +1,51 @@
+{
+  "scope": "Current preview in Chromium; synthetic seeded data",
+  "date": "2026-12-05",
+  "comparison": {
+    "before_hero_top_px": 237.140625,
+    "after_hero_top_px": 200.1875,
+    "before_matrix_bottom_px": 806.640625,
+    "after_matrix_bottom_px": 711.171875,
+    "desktop_viewport": {
+      "width": 1280,
+      "height": 768
+    },
+    "whole_matrix_in_first_desktop_viewport": true
+  },
+  "confirmed": [
+    "Three role buttons open their distinct passports",
+    "Central passport opens validation details",
+    "All three effect controls toggle false then true",
+    "Motion switch adds motion-off and can restore animation",
+    "Markdown download completed; content includes the specification, boundaries and escaped task identifiers",
+    "Browser synthetic suite 28 of 28 PASS",
+    "All four API metric icons present and values remain visible",
+    "Thirteen social destinations rendered; five intent links and eight copy actions",
+    "Buttons in specification use centered text and 14px type at 44–46px height",
+    "Final mobile API/specification/tests/hosting views have no document-wide horizontal overflow",
+    "Overview controls and social labels tested in all twelve UI languages including Arabic RTL",
+    "Existing live version 4 anonymous HTTP audit: 35 of 35 PASS on three pages"
+  ],
+  "unknown": [
+    "System clipboard content: Browser Use virtual clipboard is separate from the page clipboard",
+    "Actual social posting, delivery or account behavior",
+    "Physical mobile devices and browsers beyond this Chromium preview",
+    "Whole-site WCAG conformance",
+    "Search indexing and visitor traffic",
+    "Existing Guardian L3 completed review",
+    "Publication of this candidate to Sites, GitHub or Airtable"
+  ],
+  "console": {
+    "app_origin_filtered_error_count": 0,
+    "limit_per_tab": 100,
+    "browser_extension_metadata_errors_observed_separately": true
+  },
+  "source_sha256": {
+    "dist/style.css": "aebb21a37135ed5d75d4a74ecea32e8111501aa69de4ad075d83ae170bc34733",
+    "dist/access.css": "d515b062ab41464b232403ffd0cf19639974c35277b2d4f4635ce4346bee2ed0",
+    "dist/files.css": "39405001334c44ac9dc2af30914cad37cf0a4fe2ecdeb3839e1f22d0592d38b3",
+    "dist/app.mjs": "d303b4ca613c14496ee03bf75ff68ddd5182fae381fb3fd0576c775fef309962",
+    "dist/share.mjs": "94419e4a836ac0aba27f81507f13a3b19c6605dd9d3c9e41e10ba4b002e00405",
+    "dist/share-ui.mjs": "2b8436663a04823a09125ca95bf0cabbf315cfd1ba1719b36a82cf0dbc06f922"
+  }
+}

@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '>=24.14.0 <25'
+          package-manager-cache: false
+      - name: Run tests
+        run: node --test tests/*.test.mjs
+      - name: Package source
+        run: node scripts/package-source.mjs
+      - name: Check the public snapshot and limited markers
+        run: node scripts/prepare-public-repository.mjs --output "$RUNNER_TEMP/halab-public-snapshot"

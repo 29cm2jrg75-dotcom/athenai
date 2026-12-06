@@ -1,0 +1,1345 @@
+[
+  {
+    "source": "PASS относится к правилам модели. Сценарий не исполняет задачу и не создаёт недостающие доказательства.",
+    "translations": {
+      "ru": "PASS означает успешную проверку правил модели. Сценарий не исполняет задачу и не создаёт недостающие доказательства.",
+      "en": "PASS applies to the model’s rules. The scenario does not execute the task or create missing evidence.",
+      "es": "PASS se refiere a las reglas del modelo. El escenario no ejecuta la tarea ni crea las pruebas que faltan.",
+      "pt": "PASS se refere às regras do modelo. O cenário não executa a tarefa nem cria as evidências ausentes.",
+      "fr": "PASS concerne les règles du modèle. Le scénario n’exécute pas la tâche et ne crée pas les preuves manquantes.",
+      "de": "PASS bezieht sich auf die Regeln des Modells. Das Szenario führt die Aufgabe nicht aus und erzeugt keine fehlenden Nachweise.",
+      "it": "PASS si riferisce alle regole del modello. Lo scenario non esegue l’attività e non crea le prove mancanti.",
+      "zh": "PASS 仅表示模型规则检查通过。场景不会执行任务，也不会生成缺失的证据。",
+      "ja": "PASSはモデルのルールの検証結果です。シナリオはタスクを実行せず、不足している証拠も作成しません。",
+      "ko": "PASS는 모델 규칙 검사 결과입니다. 시나리오는 작업을 실행하거나 누락된 증거를 만들지 않습니다.",
+      "ar": "تشير PASS إلى اجتياز قواعد النموذج. لا ينفذ السيناريو المهمة ولا ينشئ الأدلة المفقودة.",
+      "hi": "PASS मॉडल के नियमों की सफल जाँच दर्शाता है। परिदृश्य कार्य निष्पादित नहीं करता और लापता साक्ष्य नहीं बनाता।"
+    }
+  },
+  {
+    "source": "СХЕМА ПЕРЕДАЧИ",
+    "translations": {
+      "ru": "СХЕМА ПЕРЕДАЧИ",
+      "en": "HANDOFF MAP",
+      "es": "ESQUEMA DE TRANSFERENCIA",
+      "pt": "ESQUEMA DE TRANSFERÊNCIA",
+      "fr": "SCHÉMA DE TRANSFERT",
+      "de": "ÜBERGABEPLAN",
+      "it": "SCHEMA DI TRASFERIMENTO",
+      "zh": "交接流程图",
+      "ja": "引き継ぎの構成図",
+      "ko": "전달 흐름도",
+      "ar": "مخطط التسليم",
+      "hi": "हस्तांतरण मानचित्र"
+    }
+  },
+  {
+    "source": "Базовая версия ещё не выбрана",
+    "translations": {
+      "ru": "Базовая версия ещё не выбрана",
+      "en": "No baseline version selected yet",
+      "es": "Aún no se ha seleccionado una versión de referencia",
+      "pt": "Nenhuma versão de referência foi selecionada",
+      "fr": "Aucune version de référence n’a encore été sélectionnée",
+      "de": "Noch keine Referenzversion ausgewählt",
+      "it": "Nessuna versione di riferimento ancora selezionata",
+      "zh": "尚未选择基准版本",
+      "ja": "基準バージョンはまだ選択されていません",
+      "ko": "아직 기준 버전을 선택하지 않았습니다",
+      "ar": "لم يُحدد إصدار مرجعي بعد",
+      "hi": "अभी कोई आधार संस्करण नहीं चुना गया"
+    }
+  },
+  {
+    "source": "Базовая версия сохранена и перечитана.",
+    "translations": {
+      "ru": "Базовая версия сохранена и повторно прочитана.",
+      "en": "The baseline version was saved and read back.",
+      "es": "La versión de referencia se guardó y se volvió a leer.",
+      "pt": "A versão de referência foi salva e lida novamente.",
+      "fr": "La version de référence a été enregistrée puis relue.",
+      "de": "Die Referenzversion wurde gespeichert und erneut eingelesen.",
+      "it": "La versione di riferimento è stata salvata e riletta.",
+      "zh": "基准版本已保存并重新读取。",
+      "ja": "基準バージョンを保存し、再度読み取りました。",
+      "ko": "기준 버전을 저장하고 다시 읽었습니다.",
+      "ar": "حُفظ الإصدار المرجعي وأُعيدت قراءته.",
+      "hi": "आधार संस्करण सहेजा गया और दोबारा पढ़ा गया।"
+    }
+  },
+  {
+    "source": "Базовая ревизия",
+    "translations": {
+      "ru": "Базовая ревизия",
+      "en": "Baseline revision",
+      "es": "Revisión de referencia",
+      "pt": "Revisão de referência",
+      "fr": "Révision de référence",
+      "de": "Referenzrevision",
+      "it": "Revisione di riferimento",
+      "zh": "基准修订版",
+      "ja": "基準リビジョン",
+      "ko": "기준 리비전",
+      "ar": "المراجعة المرجعية",
+      "hi": "आधार संशोधन"
+    }
+  },
+  {
+    "source": "Базовую версию не удалось сохранить. Проверьте доступность локального хранения.",
+    "translations": {
+      "ru": "Базовую версию не удалось сохранить. Проверьте доступность хранилища браузера.",
+      "en": "Could not save the baseline version. Check that browser storage is available.",
+      "es": "No se pudo guardar la versión de referencia. Compruebe que el almacenamiento del navegador esté disponible.",
+      "pt": "Não foi possível salvar a versão de referência. Verifique se o armazenamento do navegador está disponível.",
+      "fr": "Impossible d’enregistrer la version de référence. Vérifiez que le stockage du navigateur est disponible.",
+      "de": "Die Referenzversion konnte nicht gespeichert werden. Prüfen Sie, ob der Browserspeicher verfügbar ist.",
+      "it": "Impossibile salvare la versione di riferimento. Verifica che lo spazio di archiviazione del browser sia disponibile.",
+      "zh": "无法保存基准版本。请检查浏览器存储是否可用。",
+      "ja": "基準バージョンを保存できませんでした。ブラウザーのストレージが利用可能か確認してください。",
+      "ko": "기준 버전을 저장하지 못했습니다. 브라우저 저장소를 사용할 수 있는지 확인하세요.",
+      "ar": "تعذر حفظ الإصدار المرجعي. تحقق من توفر مساحة التخزين في المتصفح.",
+      "hi": "आधार संस्करण सहेजा नहीं जा सका। जाँचें कि ब्राउज़र का संग्रहण उपलब्ध है।"
+    }
+  },
+  {
+    "source": "Базовый снимок можно изменить вне приложения. Совпадение полей не доказывает авторство или реальную приёмку.",
+    "translations": {
+      "ru": "Базовый снимок можно изменить вне приложения. Совпадение полей не доказывает авторство или реальную приёмку.",
+      "en": "The baseline snapshot can be edited outside the app. Matching fields do not prove authorship or real acceptance.",
+      "es": "La instantánea de referencia puede modificarse fuera de la aplicación. La coincidencia de campos no demuestra la autoría ni una aceptación real.",
+      "pt": "O retrato da versão de referência pode ser alterado fora do aplicativo. Campos iguais não comprovam autoria nem aceitação real.",
+      "fr": "L’instantané de référence peut être modifié hors de l’application. Des champs identiques ne prouvent ni l’identité de l’auteur ni une acceptation réelle.",
+      "de": "Der Referenzsnapshot kann außerhalb der App verändert werden. Übereinstimmende Felder belegen weder Urheberschaft noch eine tatsächliche Abnahme.",
+      "it": "L’istantanea di riferimento può essere modificata fuori dall’app. La corrispondenza dei campi non dimostra la paternità né un’accettazione reale.",
+      "zh": "基准快照可以在应用外修改。字段一致并不能证明作者身份或真实验收。",
+      "ja": "基準スナップショットはアプリ外で変更できます。フィールドが一致しても、作成者や実際の受け入れ確認を証明するものではありません。",
+      "ko": "기준 스냅샷은 앱 밖에서 수정할 수 있습니다. 필드가 일치해도 작성자나 실제 인수 승인을 증명하지는 않습니다.",
+      "ar": "يمكن تعديل اللقطة المرجعية خارج التطبيق. تطابق الحقول لا يثبت هوية المؤلف أو القبول الفعلي.",
+      "hi": "आधार स्नैपशॉट ऐप के बाहर बदला जा सकता है। फ़ील्ड का मेल लेखक की पहचान या वास्तविक स्वीकृति का प्रमाण नहीं है।"
+    }
+  },
+  {
+    "source": "Без изменений",
+    "translations": {
+      "ru": "Без изменений",
+      "en": "Unchanged",
+      "es": "Sin cambios",
+      "pt": "Sem alterações",
+      "fr": "Inchangé",
+      "de": "Unverändert",
+      "it": "Invariato",
+      "zh": "无变化",
+      "ja": "変更なし",
+      "ko": "변경 없음",
+      "ar": "دون تغييرات",
+      "hi": "कोई बदलाव नहीं"
+    }
+  },
+  {
+    "source": "Воспроизводимый результат вместо доверия к метке",
+    "translations": {
+      "ru": "Воспроизводимый результат вместо доверия к метке",
+      "en": "Recompute the result rather than trust a label",
+      "es": "Vuelva a calcular el resultado en lugar de confiar en una etiqueta",
+      "pt": "Recalcule o resultado em vez de confiar em uma etiqueta",
+      "fr": "Recalculez le résultat plutôt que de vous fier à une étiquette",
+      "de": "Das Ergebnis neu berechnen, statt einer Kennzeichnung zu vertrauen",
+      "it": "Ricalcola il risultato invece di fidarti di un’etichetta",
+      "zh": "重新计算结果，而非仅相信标签",
+      "ja": "ラベルを信頼するだけでなく、結果を再計算",
+      "ko": "표시만 믿지 않고 결과를 다시 계산",
+      "ar": "أعد حساب النتيجة بدلاً من الاكتفاء بالتصنيف",
+      "hi": "लेबल पर भरोसा करने के बजाय परिणाम की दोबारा गणना करें"
+    }
+  },
+  {
+    "source": "Выберите роль, чтобы открыть её границы и задачи",
+    "translations": {
+      "ru": "Выберите роль, чтобы увидеть её полномочия и задачи",
+      "en": "Select a role to see its boundaries and tasks",
+      "es": "Seleccione un rol para ver sus límites y tareas",
+      "pt": "Selecione um papel para ver seus limites e tarefas",
+      "fr": "Sélectionnez un rôle pour voir ses limites et ses tâches",
+      "de": "Wählen Sie eine Rolle, um ihre Grenzen und Aufgaben anzuzeigen",
+      "it": "Seleziona un ruolo per vedere i suoi limiti e le sue attività",
+      "zh": "选择角色以查看其权限边界和任务",
+      "ja": "役割を選択すると、その権限の範囲とタスクが表示されます",
+      "ko": "역할을 선택하면 권한 범위와 작업을 볼 수 있습니다",
+      "ar": "اختر دوراً لعرض حدوده ومهامه",
+      "hi": "किसी भूमिका की सीमाएँ और कार्य देखने के लिए उसे चुनें"
+    }
+  },
+  {
+    "source": "До",
+    "translations": {
+      "ru": "До",
+      "en": "Before",
+      "es": "Antes",
+      "pt": "Antes",
+      "fr": "Avant",
+      "de": "Vorher",
+      "it": "Prima",
+      "zh": "之前",
+      "ja": "変更前",
+      "ko": "변경 전",
+      "ar": "قبل",
+      "hi": "पहले"
+    }
+  },
+  {
+    "source": "Заменить базовую версию текущей",
+    "translations": {
+      "ru": "Заменить базовую версию текущей",
+      "en": "Use current version as baseline",
+      "es": "Usar la versión actual como referencia",
+      "pt": "Usar a versão atual como referência",
+      "fr": "Utiliser la version actuelle comme référence",
+      "de": "Aktuelle Version als Referenz verwenden",
+      "it": "Usa la versione attuale come riferimento",
+      "zh": "用当前版本替换基准版本",
+      "ja": "現在のバージョンを基準にする",
+      "ko": "현재 버전을 기준으로 설정",
+      "ar": "استخدام الإصدار الحالي كمرجع",
+      "hi": "वर्तमान संस्करण को आधार बनाएँ"
+    }
+  },
+  {
+    "source": "Запросить запрещённое действие",
+    "translations": {
+      "ru": "Запросить запрещённое действие",
+      "en": "Request a prohibited action",
+      "es": "Solicitar una acción prohibida",
+      "pt": "Solicitar uma ação proibida",
+      "fr": "Demander une action interdite",
+      "de": "Eine verbotene Aktion anfordern",
+      "it": "Richiedi un’azione vietata",
+      "zh": "请求执行被禁止的操作",
+      "ja": "禁止されたアクションを要求",
+      "ko": "금지된 동작 요청",
+      "ar": "طلب إجراء محظور",
+      "hi": "निषिद्ध कार्रवाई का अनुरोध करें"
+    }
+  },
+  {
+    "source": "Изменения в копии",
+    "translations": {
+      "ru": "Изменения в копии",
+      "en": "Changes in the copy",
+      "es": "Cambios en la copia",
+      "pt": "Alterações na cópia",
+      "fr": "Modifications dans la copie",
+      "de": "Änderungen in der Kopie",
+      "it": "Modifiche nella copia",
+      "zh": "副本中的更改",
+      "ja": "コピー内の変更",
+      "ko": "사본의 변경 사항",
+      "ar": "التغييرات في النسخة",
+      "hi": "प्रति में बदलाव"
+    }
+  },
+  {
+    "source": "Изменённые поля",
+    "translations": {
+      "ru": "Изменённые поля",
+      "en": "Changed fields",
+      "es": "Campos modificados",
+      "pt": "Campos alterados",
+      "fr": "Champs modifiés",
+      "de": "Geänderte Felder",
+      "it": "Campi modificati",
+      "zh": "已更改的字段",
+      "ja": "変更されたフィールド",
+      "ko": "변경된 필드",
+      "ar": "الحقول المعدلة",
+      "hi": "बदले गए फ़ील्ड"
+    }
+  },
+  {
+    "source": "Инструменты проверки передачи",
+    "translations": {
+      "ru": "Инструменты проверки передачи",
+      "en": "Handoff verification tools",
+      "es": "Herramientas de verificación de transferencias",
+      "pt": "Ferramentas de verificação de transferências",
+      "fr": "Outils de vérification des transferts",
+      "de": "Werkzeuge zur Übergabeprüfung",
+      "it": "Strumenti di verifica del trasferimento",
+      "zh": "交接验证工具",
+      "ja": "引き継ぎの検証ツール",
+      "ko": "전달 검증 도구",
+      "ar": "أدوات التحقق من التسليم",
+      "hi": "हस्तांतरण सत्यापन उपकरण"
+    }
+  },
+  {
+    "source": "Какие правки требуют новой проверки текущей карточки?",
+    "translations": {
+      "ru": "Какие правки требуют повторной проверки текущей карточки?",
+      "en": "Which changes require the current task card to be checked again?",
+      "es": "¿Qué cambios requieren volver a comprobar la ficha actual?",
+      "pt": "Quais alterações exigem verificar novamente o cartão atual?",
+      "fr": "Quelles modifications nécessitent une nouvelle vérification de la fiche actuelle ?",
+      "de": "Welche Änderungen erfordern eine erneute Prüfung der aktuellen Aufgabenkarte?",
+      "it": "Quali modifiche richiedono una nuova verifica della scheda attuale?",
+      "zh": "哪些修改要求重新检查当前任务卡片？",
+      "ja": "現在のタスクカードを再確認する必要があるのは、どの変更ですか？",
+      "ko": "어떤 변경으로 인해 현재 작업 카드를 다시 검사해야 하나요?",
+      "ar": "ما التعديلات التي تستلزم إعادة فحص بطاقة المهمة الحالية؟",
+      "hi": "किन बदलावों के कारण वर्तमान कार्य कार्ड की दोबारा जाँच आवश्यक है?"
+    }
+  },
+  {
+    "source": "Капсула подготовлена; браузеру передан запрос на скачивание.",
+    "translations": {
+      "ru": "Капсула подготовлена; браузеру передан запрос на скачивание.",
+      "en": "The capsule is ready; a download request was sent to the browser.",
+      "es": "La cápsula está preparada; se envió al navegador una solicitud de descarga.",
+      "pt": "A cápsula está pronta; uma solicitação de download foi enviada ao navegador.",
+      "fr": "La capsule est prête ; une demande de téléchargement a été transmise au navigateur.",
+      "de": "Die Kapsel ist vorbereitet; eine Downloadanfrage wurde an den Browser übergeben.",
+      "it": "La capsula è pronta; è stata inviata al browser una richiesta di download.",
+      "zh": "胶囊已准备就绪；已向浏览器发送下载请求。",
+      "ja": "カプセルの準備ができました。ブラウザーにダウンロードを要求しました。",
+      "ko": "캡슐이 준비되었으며 브라우저에 다운로드 요청을 보냈습니다.",
+      "ar": "الكبسولة جاهزة؛ أُرسل طلب تنزيل إلى المتصفح.",
+      "hi": "कैप्सूल तैयार है; ब्राउज़र को डाउनलोड का अनुरोध भेजा गया।"
+    }
+  },
+  {
+    "source": "Капсула проверки",
+    "translations": {
+      "ru": "Капсула проверки",
+      "en": "Verification capsule",
+      "es": "Cápsula de verificación",
+      "pt": "Cápsula de verificação",
+      "fr": "Capsule de vérification",
+      "de": "Prüfkapsel",
+      "it": "Capsula di verifica",
+      "zh": "验证胶囊",
+      "ja": "検証カプセル",
+      "ko": "검증 캡슐",
+      "ar": "كبسولة التحقق",
+      "hi": "सत्यापन कैप्सूल"
+    }
+  },
+  {
+    "source": "Карточка в сценарии",
+    "translations": {
+      "ru": "Карточка в сценарии",
+      "en": "Task card in the scenario",
+      "es": "Ficha de tarea en el escenario",
+      "pt": "Cartão de tarefa no cenário",
+      "fr": "Fiche de tâche dans le scénario",
+      "de": "Aufgabenkarte im Szenario",
+      "it": "Scheda attività nello scenario",
+      "zh": "场景中的任务卡片",
+      "ja": "シナリオ内のタスクカード",
+      "ko": "시나리오의 작업 카드",
+      "ar": "بطاقة المهمة في السيناريو",
+      "hi": "परिदृश्य में कार्य कार्ड"
+    }
+  },
+  {
+    "source": "Карточка в фокусе",
+    "translations": {
+      "ru": "Выбранная карточка",
+      "en": "Selected task card",
+      "es": "Ficha de tarea seleccionada",
+      "pt": "Cartão de tarefa selecionado",
+      "fr": "Fiche de tâche sélectionnée",
+      "de": "Ausgewählte Aufgabenkarte",
+      "it": "Scheda attività selezionata",
+      "zh": "选中的任务卡片",
+      "ja": "選択中のタスクカード",
+      "ko": "선택한 작업 카드",
+      "ar": "بطاقة المهمة المحددة",
+      "hi": "चुना गया कार्य कार्ड"
+    }
+  },
+  {
+    "source": "Контроль изменений",
+    "translations": {
+      "ru": "Контроль изменений",
+      "en": "Change tracking",
+      "es": "Seguimiento de cambios",
+      "pt": "Acompanhamento de alterações",
+      "fr": "Suivi des modifications",
+      "de": "Änderungsverfolgung",
+      "it": "Monitoraggio delle modifiche",
+      "zh": "变更跟踪",
+      "ja": "変更の追跡",
+      "ko": "변경 추적",
+      "ar": "تتبع التغييرات",
+      "hi": "बदलावों की निगरानी"
+    }
+  },
+  {
+    "source": "Лаборатория решений",
+    "translations": {
+      "ru": "Лаборатория решений",
+      "en": "Decision lab",
+      "es": "Laboratorio de decisiones",
+      "pt": "Laboratório de decisões",
+      "fr": "Laboratoire de décisions",
+      "de": "Entscheidungslabor",
+      "it": "Laboratorio delle decisioni",
+      "zh": "决策实验室",
+      "ja": "意思決定ラボ",
+      "ko": "의사결정 실험실",
+      "ar": "مختبر القرارات",
+      "hi": "निर्णय प्रयोगशाला"
+    }
+  },
+  {
+    "source": "Можно ли воспроизвести результат из переносимого пакета?",
+    "translations": {
+      "ru": "Можно ли воспроизвести результат из переносимого пакета?",
+      "en": "Can the result be reproduced from a portable package?",
+      "es": "¿Se puede reproducir el resultado a partir de un paquete portable?",
+      "pt": "É possível reproduzir o resultado a partir de um pacote portátil?",
+      "fr": "Le résultat peut-il être reproduit à partir d’un paquet portable ?",
+      "de": "Lässt sich das Ergebnis aus einem portablen Paket reproduzieren?",
+      "it": "È possibile riprodurre il risultato da un pacchetto portabile?",
+      "zh": "能否从可移植数据包中复现结果？",
+      "ja": "持ち運び可能なパッケージから結果を再現できますか？",
+      "ko": "이식 가능한 패키지에서 결과를 재현할 수 있나요?",
+      "ar": "هل يمكن إعادة إنتاج النتيجة من حزمة قابلة للنقل؟",
+      "hi": "क्या पोर्टेबल पैकेज से परिणाम दोबारा प्राप्त किया जा सकता है?"
+    }
+  },
+  {
+    "source": "Названия ролей и их активность — синтетические данные. Личность и полномочия реального исполнителя не подтверждены.",
+    "translations": {
+      "ru": "Названия ролей и их активность — синтетические данные. Личность и полномочия реального исполнителя не подтверждены.",
+      "en": "Role names and activity are synthetic data. The real executor’s identity and authority have not been verified.",
+      "es": "Los nombres de los roles y su actividad son datos sintéticos. No se han verificado la identidad ni las facultades del ejecutor real.",
+      "pt": "Os nomes dos papéis e sua atividade são dados sintéticos. A identidade e as permissões do executor real não foram verificadas.",
+      "fr": "Les noms des rôles et leur activité sont des données synthétiques. L’identité et les autorisations de l’exécutant réel ne sont pas vérifiées.",
+      "de": "Rollennamen und ihre Aktivität sind synthetische Daten. Identität und Befugnisse des realen Ausführenden sind nicht bestätigt.",
+      "it": "I nomi dei ruoli e la loro attività sono dati sintetici. L’identità e le autorizzazioni dell’esecutore reale non sono verificate.",
+      "zh": "角色名称及其活动均为合成数据。真实执行者的身份和权限尚未验证。",
+      "ja": "役割名とその活動は合成データです。実際の実行者の身元と権限は確認されていません。",
+      "ko": "역할 이름과 활동은 합성 데이터입니다. 실제 실행자의 신원과 권한은 검증되지 않았습니다.",
+      "ar": "أسماء الأدوار ونشاطها بيانات اصطناعية. لم يتم التحقق من هوية المنفذ الفعلي أو صلاحياته.",
+      "hi": "भूमिकाओं के नाम और उनकी गतिविधि सिंथेटिक डेटा हैं। वास्तविक कार्य निष्पादक की पहचान और अधिकार सत्यापित नहीं हैं।"
+    }
+  },
+  {
+    "source": "Не обнаружены текущими правилами",
+    "translations": {
+      "ru": "Не обнаружены текущими правилами",
+      "en": "None detected by the current rules",
+      "es": "Las reglas actuales no han detectado ninguna",
+      "pt": "Nenhuma detectada pelas regras atuais",
+      "fr": "Aucun élément détecté par les règles actuelles",
+      "de": "Von den aktuellen Regeln nicht erkannt",
+      "it": "Nessun elemento rilevato dalle regole attuali",
+      "zh": "当前规则未检测到",
+      "ja": "現在のルールでは検出されていません",
+      "ko": "현재 규칙으로는 발견되지 않음",
+      "ar": "لم تكتشفها القواعد الحالية",
+      "hi": "वर्तमान नियमों से कोई नहीं मिला"
+    }
+  },
+  {
+    "source": "Независимость реального Стража",
+    "translations": {
+      "ru": "Независимость реального Стража",
+      "en": "Real Guardian’s independence",
+      "es": "Independencia del Guardián real",
+      "pt": "Independência do Guardião real",
+      "fr": "Indépendance du Gardien réel",
+      "de": "Unabhängigkeit des realen Wächters",
+      "it": "Indipendenza del Guardiano reale",
+      "zh": "真实守护者的独立性",
+      "ja": "実際のガーディアンの独立性",
+      "ko": "실제 가디언의 독립성",
+      "ar": "استقلالية الحارس الفعلي",
+      "hi": "वास्तविक संरक्षक की स्वतंत्रता"
+    }
+  },
+  {
+    "source": "Нужна новая проверка",
+    "translations": {
+      "ru": "Нужна повторная проверка",
+      "en": "Recheck required",
+      "es": "Se requiere una nueva comprobación",
+      "pt": "É necessária uma nova verificação",
+      "fr": "Une nouvelle vérification est nécessaire",
+      "de": "Erneute Prüfung erforderlich",
+      "it": "È necessaria una nuova verifica",
+      "zh": "需要重新检查",
+      "ja": "再確認が必要です",
+      "ko": "재검사 필요",
+      "ar": "يلزم إعادة الفحص",
+      "hi": "दोबारा जाँच आवश्यक है"
+    }
+  },
+  {
+    "source": "ОТ ВОПРОСА К ДОКАЗАТЕЛЬСТВУ",
+    "translations": {
+      "ru": "ОТ ВОПРОСА К ДОКАЗАТЕЛЬСТВУ",
+      "en": "FROM QUESTION TO EVIDENCE",
+      "es": "DE LA PREGUNTA A LA PRUEBA",
+      "pt": "DA PERGUNTA À EVIDÊNCIA",
+      "fr": "DE LA QUESTION À LA PREUVE",
+      "de": "VON DER FRAGE ZUM NACHWEIS",
+      "it": "DALLA DOMANDA ALLA PROVA",
+      "zh": "从问题到证据",
+      "ja": "問いから証拠へ",
+      "ko": "질문에서 증거로",
+      "ar": "من السؤال إلى الدليل",
+      "hi": "प्रश्न से साक्ष्य तक"
+    }
+  },
+  {
+    "source": "Обнаружены изменения",
+    "translations": {
+      "ru": "Обнаружены изменения",
+      "en": "Changes detected",
+      "es": "Se han detectado cambios",
+      "pt": "Alterações detectadas",
+      "fr": "Modifications détectées",
+      "de": "Änderungen erkannt",
+      "it": "Modifiche rilevate",
+      "zh": "检测到更改",
+      "ja": "変更を検出しました",
+      "ko": "변경 사항 발견",
+      "ar": "اكتُشفت تغييرات",
+      "hi": "बदलाव मिले"
+    }
+  },
+  {
+    "source": "Определяет область задачи, допустимые действия и критерии приёмки. Не подтверждает исполнение собственной передачей.",
+    "translations": {
+      "ru": "Определяет область задачи, допустимые действия и критерии приёмки. Сам факт передачи не подтверждает исполнение.",
+      "en": "Defines the task scope, permitted actions, and acceptance criteria. A handoff alone does not confirm execution.",
+      "es": "Define el alcance de la tarea, las acciones permitidas y los criterios de aceptación. Una transferencia por sí sola no confirma la ejecución.",
+      "pt": "Define o escopo da tarefa, as ações permitidas e os critérios de aceitação. Uma transferência por si só não confirma a execução.",
+      "fr": "Définit le périmètre de la tâche, les actions autorisées et les critères d’acceptation. Le transfert seul ne confirme pas l’exécution.",
+      "de": "Legt Aufgabenbereich, erlaubte Aktionen und Abnahmekriterien fest. Eine Übergabe allein bestätigt keine Ausführung.",
+      "it": "Definisce l’ambito dell’attività, le azioni consentite e i criteri di accettazione. Il solo trasferimento non conferma l’esecuzione.",
+      "zh": "定义任务范围、允许的操作和验收标准。仅完成交接并不能确认任务已执行。",
+      "ja": "タスクの範囲、許可されたアクション、受け入れ基準を定義します。引き継ぎだけでは実行を確認できません。",
+      "ko": "작업 범위, 허용된 동작 및 인수 기준을 정의합니다. 전달했다는 사실만으로 실행이 확인되지는 않습니다.",
+      "ar": "يحدد نطاق المهمة والإجراءات المسموح بها ومعايير القبول. التسليم وحده لا يؤكد التنفيذ.",
+      "hi": "कार्य का दायरा, अनुमत कार्रवाइयाँ और स्वीकृति के मानदंड तय करता है। केवल हस्तांतरण से निष्पादन की पुष्टि नहीं होती।"
+    }
+  },
+  {
+    "source": "Открыть карточку",
+    "translations": {
+      "ru": "Открыть карточку",
+      "en": "Open task card",
+      "es": "Abrir ficha de tarea",
+      "pt": "Abrir cartão de tarefa",
+      "fr": "Ouvrir la fiche de tâche",
+      "de": "Aufgabenkarte öffnen",
+      "it": "Apri scheda attività",
+      "zh": "打开任务卡片",
+      "ja": "タスクカードを開く",
+      "ko": "작업 카드 열기",
+      "ar": "فتح بطاقة المهمة",
+      "hi": "कार्य कार्ड खोलें"
+    }
+  },
+  {
+    "source": "Открыть паспорт передачи",
+    "translations": {
+      "ru": "Открыть паспорт передачи",
+      "en": "Open handoff details",
+      "es": "Abrir ficha de transferencia",
+      "pt": "Abrir ficha da transferência",
+      "fr": "Ouvrir la fiche du transfert",
+      "de": "Übergabeübersicht öffnen",
+      "it": "Apri scheda di trasferimento",
+      "zh": "打开交接详情",
+      "ja": "引き継ぎの詳細を開く",
+      "ko": "전달 상세정보 열기",
+      "ar": "فتح تفاصيل التسليم",
+      "hi": "हस्तांतरण विवरण खोलें"
+    }
+  },
+  {
+    "source": "Отличий в полях не найдено. Это не подтверждает подлинность базовой версии.",
+    "translations": {
+      "ru": "Отличий в полях не найдено. Это не подтверждает подлинность базовой версии.",
+      "en": "No field differences found. This does not verify the baseline version’s authenticity.",
+      "es": "No se encontraron diferencias entre los campos. Esto no verifica la autenticidad de la versión de referencia.",
+      "pt": "Nenhuma diferença foi encontrada nos campos. Isso não verifica a autenticidade da versão de referência.",
+      "fr": "Aucune différence entre les champs n’a été trouvée. Cela ne confirme pas l’authenticité de la version de référence.",
+      "de": "Keine Unterschiede in den Feldern gefunden. Dies bestätigt nicht die Echtheit der Referenzversion.",
+      "it": "Non sono state trovate differenze nei campi. Questo non conferma l’autenticità della versione di riferimento.",
+      "zh": "未发现字段差异。这并不能验证基准版本的真实性。",
+      "ja": "フィールドの差異は見つかりませんでした。基準バージョンの真正性を確認するものではありません。",
+      "ko": "필드 차이를 찾지 못했습니다. 이것이 기준 버전의 진위를 확인하는 것은 아닙니다.",
+      "ar": "لم يُعثر على اختلافات في الحقول. هذا لا يؤكد أصالة الإصدار المرجعي.",
+      "hi": "फ़ील्ड में कोई अंतर नहीं मिला। इससे आधार संस्करण की प्रामाणिकता सत्यापित नहीं होती।"
+    }
+  },
+  {
+    "source": "Паспорт передачи",
+    "translations": {
+      "ru": "Паспорт передачи",
+      "en": "Handoff details",
+      "es": "Ficha de transferencia",
+      "pt": "Ficha da transferência",
+      "fr": "Fiche du transfert",
+      "de": "Übergabeübersicht",
+      "it": "Scheda di trasferimento",
+      "zh": "交接详情",
+      "ja": "引き継ぎの詳細",
+      "ko": "전달 상세정보",
+      "ar": "تفاصيل التسليم",
+      "hi": "हस्तांतरण विवरण"
+    }
+  },
+  {
+    "source": "Паспорт роли",
+    "translations": {
+      "ru": "Паспорт роли",
+      "en": "Role profile",
+      "es": "Ficha del rol",
+      "pt": "Perfil do papel",
+      "fr": "Fiche du rôle",
+      "de": "Rollenprofil",
+      "it": "Profilo del ruolo",
+      "zh": "角色资料",
+      "ja": "役割プロフィール",
+      "ko": "역할 프로필",
+      "ar": "ملف الدور",
+      "hi": "भूमिका विवरण"
+    }
+  },
+  {
+    "source": "Пересчитываем проверки и контрольную сумму…",
+    "translations": {
+      "ru": "Пересчитываем результаты проверок и контрольную сумму…",
+      "en": "Recomputing checks and checksum…",
+      "es": "Volviendo a calcular las comprobaciones y la suma de comprobación…",
+      "pt": "Recalculando as verificações e a soma de verificação…",
+      "fr": "Nouveau calcul des vérifications et de la somme de contrôle…",
+      "de": "Prüfungen und Prüfsumme werden neu berechnet…",
+      "it": "Ricalcolo delle verifiche e della somma di controllo…",
+      "zh": "正在重新计算检查结果和校验和…",
+      "ja": "検証結果とチェックサムを再計算しています…",
+      "ko": "검사 결과와 체크섬을 다시 계산하는 중…",
+      "ar": "جارٍ إعادة حساب الفحوص ومجموع التحقق…",
+      "hi": "जाँच परिणामों और चेकसम की दोबारा गणना हो रही है…"
+    }
+  },
+  {
+    "source": "Пересчёт тем же движком — повторяемость проверки, а не независимый аудит. Внешние API и агентские действия не запускаются.",
+    "translations": {
+      "ru": "Повторный расчёт тем же движком показывает повторяемость проверки. Он не является независимым аудитом. Внешние API и действия агентов не запускаются.",
+      "en": "Recomputation with the same engine demonstrates repeatability, not an independent audit. No external API calls or agent actions are run.",
+      "es": "Recalcular con el mismo motor demuestra repetibilidad, no una auditoría independiente. No se realizan llamadas a API externas ni acciones de agentes.",
+      "pt": "Recalcular com o mesmo mecanismo demonstra repetibilidade, não uma auditoria independente. Nenhuma API externa é chamada e nenhuma ação de agente é executada.",
+      "fr": "Un nouveau calcul avec le même moteur démontre la répétabilité, pas un audit indépendant. Aucun appel à une API externe ni aucune action d’agent ne sont exécutés.",
+      "de": "Eine Neuberechnung mit derselben Engine zeigt Wiederholbarkeit, keinen unabhängigen Audit. Es werden keine externen APIs aufgerufen und keine Agentenaktionen ausgeführt.",
+      "it": "Il ricalcolo con lo stesso motore dimostra la ripetibilità, non costituisce un audit indipendente. Non vengono eseguite chiamate ad API esterne né azioni degli agenti.",
+      "zh": "使用同一引擎重新计算只能体现可重复性，并不构成独立审计。不会调用外部 API 或执行代理操作。",
+      "ja": "同じエンジンでの再計算は検証の再現性を示しますが、独立した監査ではありません。外部APIの呼び出しやエージェントのアクションは実行されません。",
+      "ko": "같은 엔진으로 다시 계산하는 것은 반복 가능성을 보여주며 독립 감사는 아닙니다. 외부 API 호출이나 에이전트 동작은 실행되지 않습니다.",
+      "ar": "إعادة الحساب بالمحرك نفسه توضح قابلية التكرار، ولا تشكل تدقيقاً مستقلاً. لا تُستدعى واجهات API خارجية ولا تُنفذ إجراءات للوكلاء.",
+      "hi": "उसी इंजन से दोबारा गणना जाँच की पुनरावृत्ति दिखाती है, स्वतंत्र ऑडिट नहीं। बाहरी API कॉल या एजेंट की कार्रवाइयाँ नहीं चलाई जातीं।"
+    }
+  },
+  {
+    "source": "Повторно вычисленный результат",
+    "translations": {
+      "ru": "Повторно вычисленный результат",
+      "en": "Recomputed result",
+      "es": "Resultado recalculado",
+      "pt": "Resultado recalculado",
+      "fr": "Résultat recalculé",
+      "de": "Neu berechnetes Ergebnis",
+      "it": "Risultato ricalcolato",
+      "zh": "重新计算的结果",
+      "ja": "再計算した結果",
+      "ko": "다시 계산한 결과",
+      "ar": "النتيجة المعاد حسابها",
+      "hi": "दोबारा गणना किया गया परिणाम"
+    }
+  },
+  {
+    "source": "Повысить ревизию без новой проверки",
+    "translations": {
+      "ru": "Повысить ревизию без новой проверки",
+      "en": "Increment the revision without a new review",
+      "es": "Incrementar la revisión sin una nueva comprobación",
+      "pt": "Incrementar a revisão sem uma nova verificação",
+      "fr": "Augmenter la révision sans nouvelle vérification",
+      "de": "Revision ohne erneute Prüfung erhöhen",
+      "it": "Incrementa la revisione senza una nuova verifica",
+      "zh": "递增修订版编号，但不重新审核",
+      "ja": "新たな確認なしでリビジョンを上げる",
+      "ko": "새 검토 없이 리비전 올리기",
+      "ar": "زيادة رقم المراجعة دون فحص جديد",
+      "hi": "नई समीक्षा के बिना संशोधन संख्या बढ़ाएँ"
+    }
+  },
+  {
+    "source": "Подготовка…",
+    "translations": {
+      "ru": "Подготовка…",
+      "en": "Preparing…",
+      "es": "Preparando…",
+      "pt": "Preparando…",
+      "fr": "Préparation…",
+      "de": "Wird vorbereitet…",
+      "it": "Preparazione…",
+      "zh": "正在准备…",
+      "ja": "準備中…",
+      "ko": "준비 중…",
+      "ar": "جارٍ التحضير…",
+      "hi": "तैयारी हो रही है…"
+    }
+  },
+  {
+    "source": "Поле",
+    "translations": {
+      "ru": "Поле",
+      "en": "Field",
+      "es": "Campo",
+      "pt": "Campo",
+      "fr": "Champ",
+      "de": "Feld",
+      "it": "Campo",
+      "zh": "字段",
+      "ja": "フィールド",
+      "ko": "필드",
+      "ar": "الحقل",
+      "hi": "फ़ील्ड"
+    }
+  },
+  {
+    "source": "Поля совпадают с базовой версией",
+    "translations": {
+      "ru": "Поля совпадают с базовой версией",
+      "en": "Fields match the baseline version",
+      "es": "Los campos coinciden con la versión de referencia",
+      "pt": "Os campos correspondem à versão de referência",
+      "fr": "Les champs correspondent à la version de référence",
+      "de": "Felder stimmen mit der Referenzversion überein",
+      "it": "I campi corrispondono alla versione di riferimento",
+      "zh": "字段与基准版本一致",
+      "ja": "フィールドは基準バージョンと一致しています",
+      "ko": "필드가 기준 버전과 일치합니다",
+      "ar": "الحقول مطابقة للإصدار المرجعي",
+      "hi": "फ़ील्ड आधार संस्करण से मेल खाते हैं"
+    }
+  },
+  {
+    "source": "После",
+    "translations": {
+      "ru": "После",
+      "en": "After",
+      "es": "Después",
+      "pt": "Depois",
+      "fr": "Après",
+      "de": "Nachher",
+      "it": "Dopo",
+      "zh": "之后",
+      "ja": "変更後",
+      "ko": "변경 후",
+      "ar": "بعد",
+      "hi": "बाद में"
+    }
+  },
+  {
+    "source": "Причины блокировки в сценарии",
+    "translations": {
+      "ru": "Причины блокировки в сценарии",
+      "en": "Reasons for blocking in the scenario",
+      "es": "Motivos de bloqueo en el escenario",
+      "pt": "Motivos de bloqueio no cenário",
+      "fr": "Motifs de blocage dans le scénario",
+      "de": "Blockierungsgründe im Szenario",
+      "it": "Motivi del blocco nello scenario",
+      "zh": "场景中的阻止原因",
+      "ja": "シナリオ内のブロック理由",
+      "ko": "시나리오의 차단 사유",
+      "ar": "أسباب الحظر في السيناريو",
+      "hi": "परिदृश्य में अवरोध के कारण"
+    }
+  },
+  {
+    "source": "Причины повторной проверки",
+    "translations": {
+      "ru": "Причины повторной проверки",
+      "en": "Reasons for rechecking",
+      "es": "Motivos para volver a comprobar",
+      "pt": "Motivos para verificar novamente",
+      "fr": "Motifs d’une nouvelle vérification",
+      "de": "Gründe für eine erneute Prüfung",
+      "it": "Motivi per una nuova verifica",
+      "zh": "需要重新检查的原因",
+      "ja": "再確認が必要な理由",
+      "ko": "재검사가 필요한 이유",
+      "ar": "أسباب إعادة الفحص",
+      "hi": "दोबारा जाँच के कारण"
+    }
+  },
+  {
+    "source": "Проверить капсулу",
+    "translations": {
+      "ru": "Проверить капсулу",
+      "en": "Verify capsule",
+      "es": "Verificar cápsula",
+      "pt": "Verificar cápsula",
+      "fr": "Vérifier la capsule",
+      "de": "Kapsel prüfen",
+      "it": "Verifica capsula",
+      "zh": "验证胶囊",
+      "ja": "カプセルを検証",
+      "ko": "캡슐 검증",
+      "ar": "فحص الكبسولة",
+      "hi": "कैप्सूल सत्यापित करें"
+    }
+  },
+  {
+    "source": "Проверить передачу",
+    "translations": {
+      "ru": "Проверить передачу",
+      "en": "Check handoff",
+      "es": "Comprobar transferencia",
+      "pt": "Verificar transferência",
+      "fr": "Vérifier le transfert",
+      "de": "Übergabe prüfen",
+      "it": "Verifica trasferimento",
+      "zh": "检查交接",
+      "ja": "引き継ぎを確認",
+      "ko": "전달 검사",
+      "ar": "فحص التسليم",
+      "hi": "हस्तांतरण जाँचें"
+    }
+  },
+  {
+    "source": "Проверка не завершена",
+    "translations": {
+      "ru": "Проверка не пройдена",
+      "en": "Validation failed",
+      "es": "La validación falló",
+      "pt": "A validação falhou",
+      "fr": "La validation a échoué",
+      "de": "Validierung fehlgeschlagen",
+      "it": "Verifica non superata",
+      "zh": "验证未通过",
+      "ja": "検証に失敗しました",
+      "ko": "검증 실패",
+      "ar": "فشل التحقق",
+      "hi": "सत्यापन विफल"
+    }
+  },
+  {
+    "source": "Проверяет текущую ревизию, доказательства и разделение ролей. В демо это вычисляемые правила, а не аутентифицированный независимый агент.",
+    "translations": {
+      "ru": "Проверяет текущую ревизию, доказательства и разделение ролей. В демо это вычисляемые правила; личность и независимость реального агента не подтверждены.",
+      "en": "Checks the current revision, evidence, and separation of roles. In this demo these are computed rules, not an authenticated independent agent.",
+      "es": "Comprueba la revisión actual, las pruebas y la separación de roles. En esta demostración son reglas calculadas, no un agente independiente autenticado.",
+      "pt": "Verifica a revisão atual, as evidências e a separação de papéis. Nesta demonstração são regras calculadas, não um agente independente autenticado.",
+      "fr": "Vérifie la révision actuelle, les preuves et la séparation des rôles. Dans cette démo, il s’agit de règles calculées, pas d’un agent indépendant authentifié.",
+      "de": "Prüft die aktuelle Revision, Nachweise und die Rollentrennung. In dieser Demo sind das berechnete Regeln, kein authentifizierter unabhängiger Agent.",
+      "it": "Verifica la revisione attuale, le prove e la separazione dei ruoli. In questa demo si tratta di regole calcolate, non di un agente indipendente autenticato.",
+      "zh": "检查当前修订版、证据和角色分离。在此演示中，这些是计算得出的规则检查结果，并非经过身份认证的独立代理。",
+      "ja": "現在のリビジョン、証拠、役割の分離を確認します。このデモではルールを計算しており、認証済みの独立したエージェントではありません。",
+      "ko": "현재 리비전, 증거 및 역할 분리를 검사합니다. 이 데모는 규칙을 계산하는 것이며 인증된 독립 에이전트가 아닙니다.",
+      "ar": "يفحص المراجعة الحالية والأدلة والفصل بين الأدوار. في هذا العرض هي قواعد محسوبة، وليست وكيلاً مستقلاً موثّق الهوية.",
+      "hi": "वर्तमान संशोधन, साक्ष्य और भूमिकाओं के पृथक्करण की जाँच करता है। इस डेमो में ये गणना किए गए नियम हैं, कोई प्रमाणित स्वतंत्र एजेंट नहीं।"
+    }
+  },
+  {
+    "source": "Работает только в пределах разрешений. Передаёт результат и доказательства; не принимает собственную работу.",
+    "translations": {
+      "ru": "Работает только в пределах разрешений. Передаёт результат и доказательства; не принимает собственную работу.",
+      "en": "Works within the granted permissions. Provides results and evidence; does not approve its own work.",
+      "es": "Actúa dentro de los permisos concedidos. Entrega resultados y pruebas; no aprueba su propio trabajo.",
+      "pt": "Atua dentro das permissões concedidas. Entrega resultados e evidências; não aprova o próprio trabalho.",
+      "fr": "Agit dans les limites des autorisations accordées. Fournit le résultat et les preuves ; ne valide pas son propre travail.",
+      "de": "Arbeitet innerhalb der erteilten Berechtigungen. Liefert Ergebnisse und Nachweise; nimmt die eigene Arbeit nicht selbst ab.",
+      "it": "Opera entro le autorizzazioni concesse. Fornisce risultati e prove; non approva il proprio lavoro.",
+      "zh": "仅在获准权限范围内工作。提交结果和证据，不验收自己的工作。",
+      "ja": "付与された権限の範囲内で作業します。結果と証拠を提出し、自分の作業を自ら承認することはしません。",
+      "ko": "부여된 권한 범위에서만 작업합니다. 결과와 증거를 제공하며 자신의 작업을 직접 승인하지 않습니다.",
+      "ar": "يعمل ضمن الصلاحيات الممنوحة فقط. يقدم النتيجة والأدلة؛ ولا يعتمد عمله بنفسه.",
+      "hi": "केवल दी गई अनुमतियों के भीतर काम करता है। परिणाम और साक्ष्य देता है; अपना काम स्वयं स्वीकृत नहीं करता।"
+    }
+  },
+  {
+    "source": "Разбор Стража",
+    "translations": {
+      "ru": "Разбор Стража",
+      "en": "Guardian findings",
+      "es": "Resultados del Guardián",
+      "pt": "Resultados do Guardião",
+      "fr": "Constats du Gardien",
+      "de": "Prüfergebnisse des Wächters",
+      "it": "Risultati del Guardiano",
+      "zh": "守护者检查结果",
+      "ja": "ガーディアンの検証結果",
+      "ko": "가디언 검사 결과",
+      "ar": "نتائج الحارس",
+      "hi": "संरक्षक के जाँच निष्कर्ष"
+    }
+  },
+  {
+    "source": "Рано оценивать",
+    "translations": {
+      "ru": "Пока неприменимо",
+      "en": "Not applicable yet",
+      "es": "Aún no es aplicable",
+      "pt": "Ainda não se aplica",
+      "fr": "Pas encore applicable",
+      "de": "Noch nicht anwendbar",
+      "it": "Non ancora applicabile",
+      "zh": "暂不适用",
+      "ja": "現時点では対象外",
+      "ko": "아직 해당하지 않음",
+      "ar": "غير منطبق بعد",
+      "hi": "अभी लागू नहीं"
+    }
+  },
+  {
+    "source": "Результат правил совпал с капсулой. Подлинность автора остаётся UNKNOWN.",
+    "translations": {
+      "ru": "Результат проверки правил совпал с капсулой. Авторство остаётся неподтверждённым (UNKNOWN).",
+      "en": "Recomputed rule results match the capsule. Authorship remains unverified (UNKNOWN).",
+      "es": "Los resultados recalculados de las reglas coinciden con la cápsula. La autoría sigue sin verificarse (UNKNOWN).",
+      "pt": "Os resultados recalculados das regras correspondem à cápsula. A autoria continua sem verificação (UNKNOWN).",
+      "fr": "Les résultats recalculés des règles correspondent à la capsule. L’identité de l’auteur reste non vérifiée (UNKNOWN).",
+      "de": "Die neu berechneten Regelergebnisse stimmen mit der Kapsel überein. Die Urheberschaft bleibt unbestätigt (UNKNOWN).",
+      "it": "I risultati ricalcolati delle regole corrispondono alla capsula. La paternità resta non verificata (UNKNOWN).",
+      "zh": "重新计算的规则检查结果与胶囊一致。作者身份仍未经验证（UNKNOWN）。",
+      "ja": "再計算したルールの検証結果はカプセルと一致しています。作成者は未確認のままです（UNKNOWN）。",
+      "ko": "다시 계산한 규칙 검사 결과가 캡슐과 일치합니다. 작성자는 여전히 검증되지 않았습니다(UNKNOWN).",
+      "ar": "تطابقت نتائج القواعد المعاد حسابها مع الكبسولة. لا تزال هوية المؤلف غير متحقق منها (UNKNOWN).",
+      "hi": "नियमों के दोबारा गणना किए गए परिणाम कैप्सूल से मेल खाते हैं। लेखक की पहचान अब भी असत्यापित है (UNKNOWN)।"
+    }
+  },
+  {
+    "source": "Самопроверка исполнителя",
+    "translations": {
+      "ru": "Самопроверка исполнителя",
+      "en": "Executor self-review",
+      "es": "Autorrevisión del ejecutor",
+      "pt": "Autorrevisão do executor",
+      "fr": "Autovérification de l’exécutant",
+      "de": "Selbstprüfung des Ausführenden",
+      "it": "Autoverifica dell’esecutore",
+      "zh": "执行者自我审核",
+      "ja": "実行者による自己確認",
+      "ko": "실행자의 자체 검토",
+      "ar": "المراجعة الذاتية للمنفذ",
+      "hi": "कार्य निष्पादक की स्वयं समीक्षा"
+    }
+  },
+  {
+    "source": "Связанные карточки",
+    "translations": {
+      "ru": "Связанные карточки",
+      "en": "Related task cards",
+      "es": "Fichas de tareas relacionadas",
+      "pt": "Cartões de tarefas relacionados",
+      "fr": "Fiches de tâches associées",
+      "de": "Zugehörige Aufgabenkarten",
+      "it": "Schede attività collegate",
+      "zh": "相关任务卡片",
+      "ja": "関連するタスクカード",
+      "ko": "관련 작업 카드",
+      "ar": "بطاقات المهام المرتبطة",
+      "hi": "संबंधित कार्य कार्ड"
+    }
+  },
+  {
+    "source": "Связанных карточек пока нет.",
+    "translations": {
+      "ru": "Связанных карточек пока нет.",
+      "en": "No related task cards yet.",
+      "es": "Aún no hay fichas de tareas relacionadas.",
+      "pt": "Ainda não há cartões de tarefas relacionados.",
+      "fr": "Aucune fiche de tâche associée pour le moment.",
+      "de": "Noch keine zugehörigen Aufgabenkarten.",
+      "it": "Nessuna scheda attività collegata.",
+      "zh": "暂无相关任务卡片。",
+      "ja": "関連するタスクカードはまだありません。",
+      "ko": "아직 관련 작업 카드가 없습니다.",
+      "ar": "لا توجد بطاقات مهام مرتبطة بعد.",
+      "hi": "अभी कोई संबंधित कार्य कार्ड नहीं है।"
+    }
+  },
+  {
+    "source": "Скачать капсулу",
+    "translations": {
+      "ru": "Скачать капсулу",
+      "en": "Download capsule",
+      "es": "Descargar cápsula",
+      "pt": "Baixar cápsula",
+      "fr": "Télécharger la capsule",
+      "de": "Kapsel herunterladen",
+      "it": "Scarica capsula",
+      "zh": "下载胶囊",
+      "ja": "カプセルをダウンロード",
+      "ko": "캡슐 다운로드",
+      "ar": "تنزيل الكبسولة",
+      "hi": "कैप्सूल डाउनलोड करें"
+    }
+  },
+  {
+    "source": "Снимок сохраняется в этом браузере отдельно от реестра. Доступно до десяти базовых версий.",
+    "translations": {
+      "ru": "Снимок сохраняется в этом браузере отдельно от реестра. Можно сохранить до десяти базовых версий.",
+      "en": "The snapshot is stored in this browser separately from the registry. Up to ten baseline versions can be saved.",
+      "es": "La instantánea se guarda en este navegador, separada del registro. Se pueden guardar hasta diez versiones de referencia.",
+      "pt": "O retrato da versão é salvo neste navegador, separado do registro. É possível salvar até dez versões de referência.",
+      "fr": "L’instantané est enregistré dans ce navigateur, séparément du registre. Vous pouvez conserver jusqu’à dix versions de référence.",
+      "de": "Der Snapshot wird in diesem Browser getrennt vom Register gespeichert. Bis zu zehn Referenzversionen können gespeichert werden.",
+      "it": "L’istantanea viene salvata in questo browser, separatamente dal registro. È possibile salvare fino a dieci versioni di riferimento.",
+      "zh": "快照保存在此浏览器中，与登记表分开存储。最多可保存十个基准版本。",
+      "ja": "スナップショットは台帳とは別に、このブラウザーに保存されます。基準バージョンは最大10件まで保存できます。",
+      "ko": "스냅샷은 목록과 별도로 이 브라우저에 저장됩니다. 기준 버전을 최대 10개까지 저장할 수 있습니다.",
+      "ar": "تُحفظ اللقطة في هذا المتصفح بشكل منفصل عن السجل. يمكن حفظ ما يصل إلى عشرة إصدارات مرجعية.",
+      "hi": "स्नैपशॉट इस ब्राउज़र में रजिस्ट्री से अलग सहेजा जाता है। अधिकतम दस आधार संस्करण सहेजे जा सकते हैं।"
+    }
+  },
+  {
+    "source": "Соберите карточку, контекст передачи и результаты правил в переносимый JSON. При загрузке правила вычисляются заново.",
+    "translations": {
+      "ru": "Соберите карточку, контекст передачи и результаты проверок в переносимый JSON. При загрузке проверки выполняются заново.",
+      "en": "Bundle the task card, handoff context, and check results in portable JSON. The checks run again when the file is loaded.",
+      "es": "Reúna la ficha, el contexto de la transferencia y los resultados de las comprobaciones en un JSON portable. Las comprobaciones se repiten al cargar el archivo.",
+      "pt": "Reúna o cartão, o contexto da transferência e os resultados das verificações em um JSON portátil. As verificações são executadas novamente ao carregar o arquivo.",
+      "fr": "Regroupez la fiche, le contexte du transfert et les résultats des vérifications dans un JSON portable. Les vérifications sont relancées au chargement du fichier.",
+      "de": "Bündeln Sie Aufgabenkarte, Übergabekontext und Prüfergebnisse in einer portablen JSON-Datei. Beim Laden werden die Prüfungen erneut ausgeführt.",
+      "it": "Raccogli la scheda, il contesto del trasferimento e i risultati delle verifiche in un JSON portabile. Le verifiche vengono eseguite di nuovo al caricamento del file.",
+      "zh": "将任务卡片、交接上下文和检查结果打包为可移植 JSON。加载文件时会重新执行检查。",
+      "ja": "タスクカード、引き継ぎのコンテキスト、検証結果を持ち運び可能なJSONにまとめます。ファイルの読み込み時に検証を再実行します。",
+      "ko": "작업 카드, 전달 맥락 및 검사 결과를 이식 가능한 JSON으로 묶으세요. 파일을 불러오면 검사를 다시 실행합니다.",
+      "ar": "اجمع بطاقة المهمة وسياق التسليم ونتائج الفحوص في ملف JSON قابل للنقل. تُنفذ الفحوص مجدداً عند تحميل الملف.",
+      "hi": "कार्य कार्ड, हस्तांतरण संदर्भ और जाँच परिणामों को पोर्टेबल JSON में संकलित करें। फ़ाइल लोड होने पर जाँचें दोबारा चलती हैं।"
+    }
+  },
+  {
+    "source": "Сохраните базовую версию, затем сравните с ней карточку после редактирования.",
+    "translations": {
+      "ru": "Сохраните базовую версию, затем сравните с ней карточку после редактирования.",
+      "en": "Save a baseline version, then compare the edited task card against it.",
+      "es": "Guarde una versión de referencia y compárela con la ficha después de editarla.",
+      "pt": "Salve uma versão de referência e compare o cartão com ela depois de editá-lo.",
+      "fr": "Enregistrez une version de référence, puis comparez-y la fiche après modification.",
+      "de": "Speichern Sie eine Referenzversion und vergleichen Sie die bearbeitete Aufgabenkarte damit.",
+      "it": "Salva una versione di riferimento, quindi confrontala con la scheda dopo la modifica.",
+      "zh": "保存基准版本，然后将编辑后的任务卡片与其比较。",
+      "ja": "基準バージョンを保存し、編集後のタスクカードと比較してください。",
+      "ko": "기준 버전을 저장한 후 편집한 작업 카드를 그 버전과 비교하세요.",
+      "ar": "احفظ إصداراً مرجعياً، ثم قارن به بطاقة المهمة بعد تعديلها.",
+      "hi": "आधार संस्करण सहेजें, फिर संपादन के बाद कार्य कार्ड की उससे तुलना करें।"
+    }
+  },
+  {
+    "source": "Сохранить базовую версию",
+    "translations": {
+      "ru": "Сохранить базовую версию",
+      "en": "Save baseline version",
+      "es": "Guardar versión de referencia",
+      "pt": "Salvar versão de referência",
+      "fr": "Enregistrer la version de référence",
+      "de": "Referenzversion speichern",
+      "it": "Salva versione di riferimento",
+      "zh": "保存基准版本",
+      "ja": "基準バージョンを保存",
+      "ko": "기준 버전 저장",
+      "ar": "حفظ الإصدار المرجعي",
+      "hi": "आधार संस्करण सहेजें"
+    }
+  },
+  {
+    "source": "Сохранённая запись; свежесть не подтверждена",
+    "translations": {
+      "ru": "Сохранённая запись; свежесть не подтверждена",
+      "en": "Saved record; freshness unverified",
+      "es": "Registro guardado; vigencia sin verificar",
+      "pt": "Registro salvo; atualidade não verificada",
+      "fr": "Entrée enregistrée ; actualité non vérifiée",
+      "de": "Gespeicherter Eintrag; Aktualität unbestätigt",
+      "it": "Voce salvata; attualità non verificata",
+      "zh": "已保存的记录；时效性未经验证",
+      "ja": "保存済みの記録です。最新であることは未確認です",
+      "ko": "저장된 기록이며 최신 여부는 검증되지 않음",
+      "ar": "سجل محفوظ؛ حداثته غير متحقق منها",
+      "hi": "सहेजी गई प्रविष्टि; ताज़गी सत्यापित नहीं"
+    }
+  },
+  {
+    "source": "Сравните последствия на копии карточки. Реестр, доказательства и разрешения не изменяются.",
+    "translations": {
+      "ru": "Сравните последствия на копии карточки. Исходный реестр, доказательства и разрешения не изменяются.",
+      "en": "Compare effects on a copy of the task card. The original registry, evidence, and permissions stay unchanged.",
+      "es": "Compare los efectos en una copia de la ficha. El registro, las pruebas y los permisos originales no cambian.",
+      "pt": "Compare os efeitos em uma cópia do cartão. O registro, as evidências e as permissões originais permanecem inalterados.",
+      "fr": "Comparez les effets sur une copie de la fiche. Le registre, les preuves et les autorisations d’origine restent inchangés.",
+      "de": "Vergleichen Sie die Auswirkungen an einer Kopie der Aufgabenkarte. Das ursprüngliche Register, die Nachweise und die Berechtigungen bleiben unverändert.",
+      "it": "Confronta gli effetti su una copia della scheda. Il registro, le prove e le autorizzazioni originali restano invariati.",
+      "zh": "在任务卡片副本上比较影响。原始登记表、证据和权限保持不变。",
+      "ja": "タスクカードのコピーで影響を比較します。元の台帳、証拠、権限は変更されません。",
+      "ko": "작업 카드 사본에서 영향을 비교하세요. 원본 목록, 증거 및 권한은 변경되지 않습니다.",
+      "ar": "قارن الآثار على نسخة من بطاقة المهمة. يبقى السجل والأدلة والصلاحيات الأصلية دون تغيير.",
+      "hi": "कार्य कार्ड की प्रति पर प्रभावों की तुलना करें। मूल रजिस्ट्री, साक्ष्य और अनुमतियाँ अपरिवर्तित रहती हैं।"
+    }
+  },
+  {
+    "source": "Сравнить версии",
+    "translations": {
+      "ru": "Сравнить версии",
+      "en": "Compare versions",
+      "es": "Comparar versiones",
+      "pt": "Comparar versões",
+      "fr": "Comparer les versions",
+      "de": "Versionen vergleichen",
+      "it": "Confronta versioni",
+      "zh": "比较版本",
+      "ja": "バージョンを比較",
+      "ko": "버전 비교",
+      "ar": "مقارنة الإصدارات",
+      "hi": "संस्करणों की तुलना करें"
+    }
+  },
+  {
+    "source": "Сравнить снова",
+    "translations": {
+      "ru": "Сравнить снова",
+      "en": "Compare again",
+      "es": "Comparar de nuevo",
+      "pt": "Comparar novamente",
+      "fr": "Comparer à nouveau",
+      "de": "Erneut vergleichen",
+      "it": "Confronta di nuovo",
+      "zh": "再次比较",
+      "ja": "もう一度比較",
+      "ko": "다시 비교",
+      "ar": "المقارنة مجدداً",
+      "hi": "दोबारा तुलना करें"
+    }
+  },
+  {
+    "source": "Сравнить сценарии",
+    "translations": {
+      "ru": "Сравнить сценарии",
+      "en": "Compare scenarios",
+      "es": "Comparar escenarios",
+      "pt": "Comparar cenários",
+      "fr": "Comparer les scénarios",
+      "de": "Szenarien vergleichen",
+      "it": "Confronta scenari",
+      "zh": "比较场景",
+      "ja": "シナリオを比較",
+      "ko": "시나리오 비교",
+      "ar": "مقارنة السيناريوهات",
+      "hi": "परिदृश्यों की तुलना करें"
+    }
+  },
+  {
+    "source": "Сценарий проверки",
+    "translations": {
+      "ru": "Сценарий проверки",
+      "en": "Verification scenario",
+      "es": "Escenario de verificación",
+      "pt": "Cenário de verificação",
+      "fr": "Scénario de vérification",
+      "de": "Prüfszenario",
+      "it": "Scenario di verifica",
+      "zh": "验证场景",
+      "ja": "検証シナリオ",
+      "ko": "검증 시나리오",
+      "ar": "سيناريو التحقق",
+      "hi": "सत्यापन परिदृश्य"
+    }
+  },
+  {
+    "source": "Текущая карточка",
+    "translations": {
+      "ru": "Текущая карточка",
+      "en": "Current task card",
+      "es": "Ficha de tarea actual",
+      "pt": "Cartão de tarefa atual",
+      "fr": "Fiche de tâche actuelle",
+      "de": "Aktuelle Aufgabenkarte",
+      "it": "Scheda attività attuale",
+      "zh": "当前任务卡片",
+      "ja": "現在のタスクカード",
+      "ko": "현재 작업 카드",
+      "ar": "بطاقة المهمة الحالية",
+      "hi": "वर्तमान कार्य कार्ड"
+    }
+  },
+  {
+    "source": "Текущие проверки",
+    "translations": {
+      "ru": "Текущие проверки",
+      "en": "Current checks",
+      "es": "Comprobaciones actuales",
+      "pt": "Verificações atuais",
+      "fr": "Vérifications actuelles",
+      "de": "Aktuelle Prüfungen",
+      "it": "Verifiche attuali",
+      "zh": "当前检查",
+      "ja": "現在の検証",
+      "ko": "현재 검사",
+      "ar": "الفحوص الحالية",
+      "hi": "वर्तमान जाँचें"
+    }
+  },
+  {
+    "source": "Три способа проверить решение",
+    "translations": {
+      "ru": "Три способа проверить решение",
+      "en": "Three ways to check a decision",
+      "es": "Tres formas de comprobar una decisión",
+      "pt": "Três formas de verificar uma decisão",
+      "fr": "Trois façons de vérifier une décision",
+      "de": "Drei Wege, eine Entscheidung zu prüfen",
+      "it": "Tre modi per verificare una decisione",
+      "zh": "检查决策的三种方式",
+      "ja": "判断を検証する3つの方法",
+      "ko": "결정을 검증하는 세 가지 방법",
+      "ar": "ثلاث طرق للتحقق من القرار",
+      "hi": "निर्णय की जाँच के तीन तरीके"
+    }
+  },
+  {
+    "source": "Убрать доказательства",
+    "translations": {
+      "ru": "Убрать доказательства",
+      "en": "Remove evidence",
+      "es": "Eliminar pruebas",
+      "pt": "Remover evidências",
+      "fr": "Retirer les preuves",
+      "de": "Nachweise entfernen",
+      "it": "Rimuovi prove",
+      "zh": "移除证据",
+      "ja": "証拠を取り除く",
+      "ko": "증거 제거",
+      "ar": "إزالة الأدلة",
+      "hi": "साक्ष्य हटाएँ"
+    }
+  },
+  {
+    "source": "Файл проверяется локально и не добавляется в реестр. Используйте только синтетические данные.",
+    "translations": {
+      "ru": "Файл проверяется локально и не добавляется в реестр. Используйте только синтетические данные.",
+      "en": "The file is checked locally and is not added to the registry. Use synthetic data only.",
+      "es": "El archivo se comprueba localmente y no se añade al registro. Utilice solo datos sintéticos.",
+      "pt": "O arquivo é verificado localmente e não é adicionado ao registro. Use apenas dados sintéticos.",
+      "fr": "Le fichier est vérifié localement et n’est pas ajouté au registre. Utilisez uniquement des données synthétiques.",
+      "de": "Die Datei wird lokal geprüft und nicht zum Register hinzugefügt. Verwenden Sie ausschließlich synthetische Daten.",
+      "it": "Il file viene verificato localmente e non viene aggiunto al registro. Usa solo dati sintetici.",
+      "zh": "文件在本地检查，不会添加到登记表。请仅使用合成数据。",
+      "ja": "ファイルはローカルで検証され、台帳には追加されません。合成データのみを使用してください。",
+      "ko": "파일은 로컬에서 검사하며 목록에 추가하지 않습니다. 합성 데이터만 사용하세요.",
+      "ar": "يُفحص الملف محلياً ولا يُضاف إلى السجل. استخدم البيانات الاصطناعية فقط.",
+      "hi": "फ़ाइल की जाँच स्थानीय रूप से होती है और उसे रजिस्ट्री में नहीं जोड़ा जाता। केवल सिंथेटिक डेटा का उपयोग करें।"
+    }
+  },
+  {
+    "source": "Целостность SHA-256 и совпадение проверок не подтверждают автора файла или независимость Стража.",
+    "translations": {
+      "ru": "Проверка целостности по SHA-256 и совпадение результатов не подтверждают автора файла или независимость Стража.",
+      "en": "Passing the SHA-256 integrity check and matching check results do not verify the file’s author or the Guardian’s independence.",
+      "es": "Superar la comprobación de integridad SHA-256 y obtener resultados coincidentes no verifica al autor del archivo ni la independencia del Guardián.",
+      "pt": "Passar na verificação de integridade SHA-256 e obter resultados iguais não verifica o autor do arquivo nem a independência do Guardião.",
+      "fr": "Une vérification d’intégrité SHA-256 réussie et des résultats concordants ne confirment ni l’auteur du fichier ni l’indépendance du Gardien.",
+      "de": "Eine bestandene SHA-256-Integritätsprüfung und übereinstimmende Prüfergebnisse bestätigen weder den Dateiautor noch die Unabhängigkeit des Wächters.",
+      "it": "Il superamento della verifica di integrità SHA-256 e la corrispondenza dei risultati non verificano l’autore del file né l’indipendenza del Guardiano.",
+      "zh": "通过 SHA-256 完整性检查且检查结果一致，并不能验证文件作者或守护者的独立性。",
+      "ja": "SHA-256による整合性の検証に合格し、検証結果が一致しても、ファイルの作成者やガーディアンの独立性を確認することはできません。",
+      "ko": "SHA-256 무결성 검사를 통과하고 검사 결과가 일치하더라도 파일 작성자나 가디언의 독립성이 검증되지는 않습니다.",
+      "ar": "اجتياز فحص السلامة باستخدام SHA-256 وتطابق نتائج الفحوص لا يثبتان هوية مؤلف الملف أو استقلالية الحارس.",
+      "hi": "SHA-256 अखंडता जाँच सफल होने और जाँच परिणाम मिलने से फ़ाइल के लेखक या संरक्षक की स्वतंत्रता सत्यापित नहीं होती।"
+    }
+  },
+  {
+    "source": "Целостность и пересчёт подтверждены",
+    "translations": {
+      "ru": "Контрольная сумма и результаты пересчёта совпали",
+      "en": "Checksum and recomputed results match",
+      "es": "La suma de comprobación y los resultados recalculados coinciden",
+      "pt": "A soma de verificação e os resultados recalculados correspondem",
+      "fr": "La somme de contrôle et les résultats recalculés concordent",
+      "de": "Prüfsumme und neu berechnete Ergebnisse stimmen überein",
+      "it": "La somma di controllo e i risultati ricalcolati corrispondono",
+      "zh": "校验和及重新计算的结果一致",
+      "ja": "チェックサムと再計算した結果が一致しています",
+      "ko": "체크섬과 다시 계산한 결과가 일치합니다",
+      "ar": "تطابق مجموع التحقق والنتائج المعاد حسابها",
+      "hi": "चेकसम और दोबारा गणना किए गए परिणाम मेल खाते हैं"
+    }
+  },
+  {
+    "source": "Что изменится, если убрать доказательства или нарушить границы?",
+    "translations": {
+      "ru": "Что изменится, если убрать доказательства или нарушить границы?",
+      "en": "What changes if evidence is removed or boundaries are breached?",
+      "es": "¿Qué cambia si se eliminan pruebas o se sobrepasan los límites?",
+      "pt": "O que muda se as evidências forem removidas ou os limites forem violados?",
+      "fr": "Que change le retrait des preuves ou le dépassement des limites ?",
+      "de": "Was ändert sich, wenn Nachweise entfernt oder Grenzen verletzt werden?",
+      "it": "Cosa cambia se si rimuovono le prove o si oltrepassano i limiti?",
+      "zh": "如果移除证据或突破边界，会发生什么变化？",
+      "ja": "証拠を取り除いたり、範囲の制限に違反したりすると、何が変わりますか？",
+      "ko": "증거를 제거하거나 범위를 위반하면 무엇이 달라지나요?",
+      "ar": "ما الذي يتغير عند إزالة الأدلة أو تجاوز الحدود؟",
+      "hi": "साक्ष्य हटाने या सीमाएँ तोड़ने पर क्या बदलता है?"
+    }
+  },
+  {
+    "source": "Контрольная сумма не совпала: содержимое изменено.",
+    "translations": {
+      "ru": "Контрольная сумма не совпала: целостность содержимого не подтверждена.",
+      "en": "Checksum mismatch: content integrity is unverified.",
+      "es": "La suma de comprobación no coincide: la integridad del contenido no está verificada.",
+      "pt": "A soma de verificação não corresponde: a integridade do conteúdo não foi verificada.",
+      "fr": "La somme de contrôle ne correspond pas : l’intégrité du contenu n’est pas vérifiée.",
+      "de": "Die Prüfsumme stimmt nicht überein: Die Integrität des Inhalts ist nicht bestätigt.",
+      "it": "La somma di controllo non corrisponde: l’integrità del contenuto non è verificata.",
+      "zh": "校验和不匹配：内容完整性未经验证。",
+      "ja": "チェックサムが一致しません。内容の整合性は未確認です。",
+      "ko": "체크섬 불일치: 내용의 무결성이 검증되지 않았습니다.",
+      "ar": "مجموع التحقق غير مطابق: سلامة المحتوى غير متحقق منها.",
+      "hi": "चेकसम मेल नहीं खाता: सामग्री की अखंडता सत्यापित नहीं है।"
+    }
+  },
+  {
+    "source": "Сохранённые результаты не совпали с пересчётом.",
+    "translations": {
+      "ru": "Сохранённые результаты не совпали с пересчётом.",
+      "en": "The saved results do not match the recomputed results.",
+      "es": "Los resultados guardados no coinciden con los recalculados.",
+      "pt": "Os resultados salvos não correspondem aos recalculados.",
+      "fr": "Les résultats enregistrés ne correspondent pas aux résultats recalculés.",
+      "de": "Die gespeicherten Ergebnisse stimmen nicht mit den neu berechneten überein.",
+      "it": "I risultati salvati non corrispondono a quelli ricalcolati.",
+      "zh": "保存的结果与重新计算的结果不一致。",
+      "ja": "保存された結果は再計算した結果と一致しません。",
+      "ko": "저장된 결과가 다시 계산한 결과와 일치하지 않습니다.",
+      "ar": "النتائج المحفوظة لا تطابق النتائج المعاد حسابها.",
+      "hi": "सहेजे गए परिणाम दोबारा गणना किए गए परिणामों से मेल नहीं खाते।"
+    }
+  },
+  {
+    "source": "Контекст проверки",
+    "translations": {
+      "ru": "Контекст проверки",
+      "en": "Validation context",
+      "es": "Contexto de validación",
+      "pt": "Contexto de validação",
+      "fr": "Contexte de validation",
+      "de": "Validierungskontext",
+      "it": "Contesto di verifica",
+      "zh": "验证上下文",
+      "ja": "検証コンテキスト",
+      "ko": "검증 맥락",
+      "ar": "سياق التحقق",
+      "hi": "सत्यापन संदर्भ"
+    }
+  }
+]

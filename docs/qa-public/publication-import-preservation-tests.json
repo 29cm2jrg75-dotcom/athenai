@@ -1,0 +1,45 @@
+{
+  "scope": "Measured QA of import backup preservation. Synthetic fixtures only. Not a real Guardian L3 decision, browser concurrency proof or publication receipt.",
+  "date": "2026-12-06",
+  "timezone": "Europe/Samara",
+  "candidate": "import-preservation-and-publication-links-20261206",
+  "command": "node --test tests/*.test.mjs",
+  "result": "PASS",
+  "summary": {
+    "tests": 393,
+    "pass": 393,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "change": "confirmImport checks the observed workspace against the expected raw value before writing the backup; backups preserve exact stored or recovery bytes. The existing persist guard remains in place.",
+  "regression_tests": {
+    "file": "tests/import-ui.test.mjs",
+    "count": 3,
+    "checks": [
+      "A pre-existing stale-tab conflict leaves the workspace, previous backup, pending import, clocks and dialogs unchanged, with zero storage writes.",
+      "A valid import preserves the exact original JSON bytes, validates the replacement and adds one import event.",
+      "Recovery preserves malformed input bytes before installing a validated replacement."
+    ],
+    "method": "The actual handlers are read from app.mjs and evaluated with controlled storage and dialog adapters and the production validator.",
+    "negative_control": "Before the patch, the author observed two failing tests and one passing recovery control.",
+    "browser_integration": "Not performed; a preview navigation was interrupted before a loaded result could be confirmed."
+  },
+  "independent_patch_review": {
+    "result": "PASS",
+    "tests": 3,
+    "note": "A separate technical reviewer read the exact code delta and ran the three regression scenarios. This does not substitute for the existing Guardian L3."
+  },
+  "runtime_app_sha256": "7061d3f5b071f7213faf278ad910a8df4b7768dccd14181af1d121f61b341625",
+  "core_sha256": "b242d09aeac1a0ca32d38d598f9e201fefe19d64a3063cac39492095cf7b6796",
+  "test_sha256": "1f04af220a5e346d1560b04bced55e8b8c93473a732c792cf912d85b553f7dbd",
+  "github_target_url": "https://github.com/29cm2jrg75-dotcom/athenai",
+  "github_state_at_preparation": "Public empty repository confirmed; source upload not yet performed.",
+  "guardian_l3": "Separate review of this exact candidate required. Earlier v6 PASS is not inherited.",
+  "published_candidate": "No claim of deployment from this source snapshot.",
+  "limitations": [
+    "Read-check-write-read is not an atomic transaction between independent tabs.",
+    "Indexing, visitor counts, real identities, real API activity and production server operation are not established."
+  ]
+}

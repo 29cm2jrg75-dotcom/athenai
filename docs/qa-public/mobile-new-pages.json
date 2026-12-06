@@ -1,0 +1,66 @@
+[
+  {
+    "client": 375,
+    "dir": "ltr",
+    "lang": "ru",
+    "scroll": 375,
+    "title": "Каждая передача.Каждое решение.",
+    "route": "overview"
+  },
+  {
+    "client": 375,
+    "dir": "ltr",
+    "lang": "ru",
+    "scroll": 375,
+    "title": "Персональный доступ",
+    "route": "access"
+  },
+  {
+    "client": 375,
+    "dir": "ltr",
+    "lang": "ru",
+    "scroll": 375,
+    "title": "Файлы и обмен",
+    "route": "files"
+  },
+  {
+    "client": 375,
+    "dir": "ltr",
+    "lang": "ru",
+    "scroll": 375,
+    "title": "Код и свой хостинг",
+    "route": "portability"
+  },
+  {
+    "client": 375,
+    "dir": "rtl",
+    "lang": "ar",
+    "scroll": 375,
+    "title": "كل عملية تسليم.كل قرار.",
+    "route": "overview"
+  },
+  {
+    "client": 375,
+    "dir": "rtl",
+    "lang": "ar",
+    "scroll": 375,
+    "title": "الوصول الشخصي",
+    "route": "access"
+  },
+  {
+    "client": 375,
+    "dir": "rtl",
+    "lang": "ar",
+    "scroll": 375,
+    "title": "الملفات والتبادل",
+    "route": "files"
+  },
+  {
+    "client": 375,
+    "dir": "rtl",
+    "lang": "ar",
+    "scroll": 375,
+    "title": "الكود والاستضافة الذاتية",
+    "route": "portability"
+  }
+]

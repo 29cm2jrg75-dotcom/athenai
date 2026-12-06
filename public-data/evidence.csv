@@ -1,0 +1,3 @@
+"evidence_id","project_id","synthetic","task_id","summary","reference","revision","kind","knowledge"
+"EVD-001","HALAB-DEMO","true","HND-001","Синтетический пример: состав полей карточки задан в учебном образце; это не результат работы реального агента.","fixture:evd-001","1","synthetic","confirmed"
+"EVD-007","HALAB-DEMO","true","HND-007","Синтетический пример: учебный результат связан с текущей ревизией и критериями; реальная независимая аттестация не проводилась.","fixture:evd-007","1","synthetic","confirmed"

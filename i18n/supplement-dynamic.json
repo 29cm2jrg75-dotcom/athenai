@@ -1,0 +1,206 @@
+[
+  {
+    "source": "Активная локальная сессия",
+    "translations": {
+      "ru": "Активная локальная сессия",
+      "en": "Active local session",
+      "es": "Sesión local activa",
+      "pt": "Sessão local ativa",
+      "fr": "Session locale active",
+      "de": "Aktive lokale Sitzung",
+      "it": "Sessione locale attiva",
+      "zh": "进行中的本地会话",
+      "ja": "実行中のローカルセッション",
+      "ko": "진행 중인 로컬 세션",
+      "ar": "جلسة محلية نشطة",
+      "hi": "सक्रिय स्थानीय सत्र"
+    }
+  },
+  {
+    "source": "{n0} д {n1} ч",
+    "translations": {
+      "ru": "{n0} д {n1} ч",
+      "en": "{n0} d {n1} h",
+      "es": "{n0} d {n1} h",
+      "pt": "{n0} d {n1} h",
+      "fr": "{n0} j {n1} h",
+      "de": "{n0} T. {n1} Std.",
+      "it": "{n0} g {n1} h",
+      "zh": "{n0} 天 {n1} 小时",
+      "ja": "{n0} 日 {n1} 時間",
+      "ko": "{n0}일 {n1}시간",
+      "ar": "{n0} يوم {n1} ساعة",
+      "hi": "{n0} दिन {n1} घंटे"
+    }
+  },
+  {
+    "source": "{n0} ч {n1} мин",
+    "translations": {
+      "ru": "{n0} ч {n1} мин",
+      "en": "{n0} h {n1} min",
+      "es": "{n0} h {n1} min",
+      "pt": "{n0} h {n1} min",
+      "fr": "{n0} h {n1} min",
+      "de": "{n0} Std. {n1} Min.",
+      "it": "{n0} h {n1} min",
+      "zh": "{n0} 小时 {n1} 分钟",
+      "ja": "{n0} 時間 {n1} 分",
+      "ko": "{n0}시간 {n1}분",
+      "ar": "{n0} ساعة {n1} دقيقة",
+      "hi": "{n0} घंटे {n1} मिनट"
+    }
+  },
+  {
+    "source": "{n0} мин",
+    "translations": {
+      "ru": "{n0} мин",
+      "en": "{n0} min",
+      "es": "{n0} min",
+      "pt": "{n0} min",
+      "fr": "{n0} min",
+      "de": "{n0} Min.",
+      "it": "{n0} min",
+      "zh": "{n0} 分钟",
+      "ja": "{n0} 分",
+      "ko": "{n0}분",
+      "ar": "{n0} دقيقة",
+      "hi": "{n0} मिनट"
+    }
+  },
+  {
+    "source": "{n0} записей без полного тарифа",
+    "translations": {
+      "ru": "Записи без полного тарифа: {n0}",
+      "en": "Records with incomplete rates: {n0}",
+      "es": "Registros con tarifas incompletas: {n0}",
+      "pt": "Registros com tarifas incompletas: {n0}",
+      "fr": "Entrées aux tarifs incomplets : {n0}",
+      "de": "Einträge mit unvollständigen Tarifen: {n0}",
+      "it": "Voci con tariffe incomplete: {n0}",
+      "zh": "{n0} 条记录的费率不完整",
+      "ja": "料金情報が不完全な記録 {n0} 件",
+      "ko": "요율이 불완전한 기록 {n0}건",
+      "ar": "سجلات بأسعار غير مكتملة: {n0}",
+      "hi": "अधूरी दरों वाले {n0} रिकॉर्ड"
+    }
+  },
+  {
+    "source": "известная часть",
+    "translations": {
+      "ru": "известная часть",
+      "en": "known portion",
+      "es": "parte conocida",
+      "pt": "parte conhecida",
+      "fr": "part connue",
+      "de": "bekannter Anteil",
+      "it": "quota nota",
+      "zh": "已知部分",
+      "ja": "既知の部分",
+      "ko": "확인된 부분",
+      "ar": "الجزء المعروف",
+      "hi": "ज्ञात हिस्सा"
+    }
+  },
+  {
+    "source": "есть неизвестный тариф",
+    "translations": {
+      "ru": "есть неизвестный тариф",
+      "en": "a rate is unknown",
+      "es": "hay una tarifa desconocida",
+      "pt": "há uma tarifa desconhecida",
+      "fr": "un tarif est inconnu",
+      "de": "ein Tarif ist unbekannt",
+      "it": "è presente una tariffa sconosciuta",
+      "zh": "存在未知费率",
+      "ja": "不明な料金あり",
+      "ko": "알 수 없는 요율 있음",
+      "ar": "يوجد سعر غير معروف",
+      "hi": "अज्ञात दर है"
+    }
+  },
+  {
+    "source": "{n0}/{n1} тестов Стража PASS. Результат сохранён и перечитан.",
+    "translations": {
+      "ru": "Тесты Стража: пройдено {n0} из {n1}. Результат сохранён и перечитан.",
+      "en": "{n0}/{n1} Guardian tests passed. Result saved and read back.",
+      "es": "{n0}/{n1} pruebas del Guardián superadas. Resultado guardado y releído.",
+      "pt": "{n0}/{n1} testes do Guardião passaram. Resultado salvo e relido.",
+      "fr": "{n0}/{n1} tests du Gardien réussis. Résultat enregistré et relu.",
+      "de": "{n0}/{n1} Wächtertests bestanden. Ergebnis gespeichert und erneut gelesen.",
+      "it": "{n0}/{n1} test del Guardiano superati. Risultato salvato e riletto.",
+      "zh": "守卫测试 {n0}/{n1} 项通过。结果已保存并回读。",
+      "ja": "ガーディアンのテスト {n0}/{n1} 件が成功。結果を保存し、再読み取りしました。",
+      "ko": "가디언 테스트 {n0}/{n1}개 통과. 결과를 저장하고 다시 읽었습니다.",
+      "ar": "نجح {n0}/{n1} من اختبارات الحارس. حُفظت النتيجة وأُعيدت قراءتها.",
+      "hi": "प्रहरी के {n0}/{n1} परीक्षण सफल हुए। परिणाम सहेजा गया और दोबारा पढ़ा गया।"
+    }
+  },
+  {
+    "source": "Источник:",
+    "translations": {
+      "ru": "Источник:",
+      "en": "Source:",
+      "es": "Fuente:",
+      "pt": "Fonte:",
+      "fr": "Source :",
+      "de": "Quelle:",
+      "it": "Fonte:",
+      "zh": "来源：",
+      "ja": "出典：",
+      "ko": "출처:",
+      "ar": "المصدر:",
+      "hi": "स्रोत:"
+    }
+  },
+  {
+    "source": "Поиск по названию, task_id, scope и агенту",
+    "translations": {
+      "ru": "Поиск по названию, идентификатору, границам задачи и агенту",
+      "en": "Search by title, task_id, scope and agent",
+      "es": "Buscar por título, task_id, scope y agente",
+      "pt": "Buscar por título, task_id, scope e agente",
+      "fr": "Rechercher par titre, task_id, scope et agent",
+      "de": "Nach Titel, task_id, scope und Agent suchen",
+      "it": "Cerca per titolo, task_id, scope e agente",
+      "zh": "按标题、task_id、scope 和代理搜索",
+      "ja": "タイトル、task_id、scope、エージェントで検索",
+      "ko": "제목, task_id, scope 및 에이전트로 검색",
+      "ar": "البحث بالعنوان وtask_id وscope والوكيل",
+      "hi": "शीर्षक, task_id, scope और एजेंट से खोजें"
+    }
+  },
+  {
+    "source": "Название, ID, область или агент…",
+    "translations": {
+      "ru": "Название, идентификатор, область или агент…",
+      "en": "Title, ID, scope or agent…",
+      "es": "Título, ID, alcance o agente…",
+      "pt": "Título, ID, escopo ou agente…",
+      "fr": "Titre, ID, périmètre ou agent…",
+      "de": "Titel, ID, Umfang oder Agent…",
+      "it": "Titolo, ID, ambito o agente…",
+      "zh": "标题、ID、范围或代理…",
+      "ja": "タイトル、ID、範囲、エージェント…",
+      "ko": "제목, ID, 범위 또는 에이전트…",
+      "ar": "العنوان أو ID أو النطاق أو الوكيل…",
+      "hi": "शीर्षक, ID, दायरा या एजेंट…"
+    }
+  },
+  {
+    "source": "{n0} задач · {n1} записей знаний · {n2} попыток",
+    "translations": {
+      "ru": "Задачи: {n0} · Записи знаний: {n1} · Попытки: {n2}",
+      "en": "Tasks: {n0} · Knowledge entries: {n1} · Attempts: {n2}",
+      "es": "Tareas: {n0} · Registros de conocimiento: {n1} · Intentos: {n2}",
+      "pt": "Tarefas: {n0} · Registros de conhecimento: {n1} · Tentativas: {n2}",
+      "fr": "Tâches : {n0} · Entrées de connaissances : {n1} · Tentatives : {n2}",
+      "de": "Aufgaben: {n0} · Wissenseinträge: {n1} · Versuche: {n2}",
+      "it": "Attività: {n0} · Voci di conoscenza: {n1} · Tentativi: {n2}",
+      "zh": "任务：{n0} · 知识记录：{n1} · 尝试：{n2}",
+      "ja": "タスク：{n0} · 知識項目：{n1} · 試行：{n2}",
+      "ko": "작업: {n0} · 지식 항목: {n1} · 시도: {n2}",
+      "ar": "المهام: {n0} · سجلات المعرفة: {n1} · المحاولات: {n2}",
+      "hi": "कार्य: {n0} · ज्ञान प्रविष्टियाँ: {n1} · प्रयास: {n2}"
+    }
+  }
+]

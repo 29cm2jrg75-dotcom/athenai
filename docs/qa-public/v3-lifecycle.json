@@ -1,0 +1,10 @@
+{
+  "serverRestartRetainedProfileAndFile": true,
+  "fileDeleteReadbackAfterReload": true,
+  "logoutGuestConfirmed": true,
+  "reloginRetainedPreferences": true,
+  "accountDeletionConfirmed": true,
+  "accountDeletionGuestAfterReload": true,
+  "motionPauseObserved": true,
+  "viewportTest": "desktop 1348 CSS px; browser zoom shortcut did not change viewport, mobile not claimed"
+}

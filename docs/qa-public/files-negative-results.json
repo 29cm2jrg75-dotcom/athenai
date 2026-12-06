@@ -1,0 +1,14 @@
+[
+  {
+    "fixture": "synthetic-blocked.svg",
+    "result": "Файлы не добавлены.\nРазрешены только TXT, MD, CSV и JSON."
+  },
+  {
+    "fixture": "synthetic-too-large.txt",
+    "result": "Файлы не добавлены.\nФайл пуст или превышает ограничение размера."
+  },
+  {
+    "fixture": "synthetic-mixed.csv",
+    "result": "Файлы не добавлены.\nCSV некорректен или содержит формулу. Используйте обычный текст в ячейках."
+  }
+]

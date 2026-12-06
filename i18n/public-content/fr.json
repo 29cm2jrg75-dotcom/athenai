@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "subtitle": "HaLab · laboratoire de transmission de tâches",
+    "skip": "Aller au contenu",
+    "nav": "Rubriques du site",
+    "lab": "Laboratoire",
+    "about": "À propos de HaLab",
+    "guide": "Premier scénario",
+    "language": "Choisir une langue",
+    "contents": "Sur cette page",
+    "openLab": "Ouvrir le laboratoire",
+    "download": "Télécharger le code source",
+    "devGuide": "Guide de développement",
+    "license": "Licence MIT",
+    "downloadsLanguageNote": "L’archive contient le code et les tests. Le guide de développement est en russe.",
+    "footer": "HaLab est un projet de démonstration indépendant d’AthenOS, créé avec l’aide de l’IA. Ce n’est pas un produit OpenAI et aucun soutien d’OpenAI n’est revendiqué.",
+    "offlineTitle": "AthenOS · HaLab — guide hors ligne",
+    "offlineReturnTitle": "Revenir au laboratoire",
+    "offlineReturnHint": "Ce guide s’est ouvert dans un autre onglet. Revenez à l’onglet initial du laboratoire pour continuer. Les modifications restent dans ce navigateur."
+  },
+  "about": {
+    "title": "À quoi sert HaLab — laboratoire de tâches entre agents IA",
+    "description": "Explorez la transmission de tâches entre agents IA : rôles, autorisations, preuves, révisions et critères d’acceptation sur des exemples modifiables.",
+    "eyebrow": "Un laboratoire pédagogique interactif",
+    "heading": "Comprendre la transmission entre agents",
+    "intro": "HaLab aide à définir qui transmet une tâche, ce que l’exécutant peut faire et les preuves nécessaires pour accepter son résultat. Modifiez des fiches fictives et observez la réponse des contrôles. L’objectif est une spécification vérifiable pour une future automatisation.",
+    "roleHeading": "Trois responsabilités dans une transmission",
+    "roles": [
+      [
+        "Source",
+        "Définit la tâche",
+        "Périmètre, actions autorisées et critères d’acceptation."
+      ],
+      [
+        "Exécutant",
+        "Prépare le résultat",
+        "Un résultat et des preuves liés à la révision actuelle."
+      ],
+      [
+        "Gardien",
+        "Examine les fondements",
+        "Un rôle de vérification distinct dans le modèle pédagogique."
+      ]
+    ],
+    "problemsHeading": "Les problèmes à étudier",
+    "problems": [
+      [
+        "Demande incomplète",
+        "Précisez le résultat attendu, les pièces jointes et les limites avant de modéliser la transmission."
+      ],
+      [
+        "Exigences modifiées",
+        "Comparez la fiche à une version de référence. Les preuves d’une révision antérieure ne valident pas automatiquement la suivante."
+      ],
+      [
+        "Clôture prématurée",
+        "Vérifiez la présence d’un résultat, de preuves actuelles et d’un examen distinct."
+      ],
+      [
+        "Nouvelles tentatives et blocages",
+        "Examinez l’historique simulé et repérez la condition empêchant l’étape suivante."
+      ]
+    ],
+    "audienceHeading": "À qui cela peut servir",
+    "audience": "Les développeurs peuvent discuter du contrat entre agents. Les enseignants peuvent préparer des exercices d’attribution et d’acceptation de travaux. Les équipes peuvent transformer une idée d’automatisation en exigences explicites sans connecter leurs systèmes de travail.",
+    "toolsHeading": "Le contenu du laboratoire",
+    "tools": "Registre et tableau des tâches, autorisations, critères d’acceptation, journaux de décisions et de blocages, scénarios « Et si », comparaison à une référence et paquets JSON de vérification reproductibles. L’interface et ces guides publics sont disponibles en douze langues.",
+    "knowledgeHeading": "Séparer faits et hypothèses",
+    "knowledge": "Utilisez confirmed pour un fait vérifié, unknown pour une question ouverte et tentative pour une hypothèse initiale. Indiquez la source et les limites de la vérification. L’absence d’erreur détectée ne prouve pas la sécurité de tout le système.",
+    "boundaryHeading": "Les limites de la démonstration",
+    "boundary": "Les tâches, dates, jetons, coûts et progressions intégrés sont synthétiques. HaLab n’exécute pas de véritables agents et n’appelle ni API payante, ni CRM, ni relais distant. PASS concerne les règles du modèle pédagogique ; il ne certifie ni exécution réelle ni sécurité du système.",
+    "storageHeading": "Où vont vos modifications",
+    "storage": "Les modifications restent dans votre navigateur et peuvent être exportées en JSON. Utilisez des informations fictives : aucune donnée personnelle, clé API ou secret professionnel. Le formulaire de connexion de démonstration ne crée pas de compte réel et ne protège pas les données par mot de passe.",
+    "analytics": "L’application n’ajoute aucun script d’analyse tiers ni compteur public de visiteurs. La plateforme d’hébergement peut mesurer les visites selon ses propres règles ; ces mesures sont distinctes des métriques fictives des agents.",
+    "reuseHeading": "Adapter le code à votre projet",
+    "reuse": "Téléchargez et modifiez le code source. Il comprend l’interface, les tests, les instructions et un prototype de serveur distinct. Ce prototype ne fonctionne pas sur cette page et doit être évalué avant toute inscription réelle, livraison de courriels ou utilisation en production.",
+    "compatibility": "La compatibilité avec Hermes Core et AthenOS Preview reste une question distincte. Les exigences Apple Silicon, macOS 15+, HTTPS relay, enregistrement des appareils et SQLite issues des documents d’origine nécessitent des contrôles indépendants de compatibilité et de sécurité.",
+    "guideLink": "Suivre le premier scénario de transmission"
+  },
+  "guide": {
+    "title": "Vérifier une transmission entre agents IA — guide HaLab",
+    "description": "Un exercice HaLab : examiner le périmètre et les autorisations, questionner les preuves, comparer les révisions et expliquer PASS ou FAIL.",
+    "eyebrow": "Votre premier exercice",
+    "heading": "Vérifier une transmission étape par étape",
+    "intro": "Cet exercice montre pourquoi le statut d’une tâche doit s’appuyer sur des conditions et des preuves. Tout se déroule sur des exemples fictifs. Le laboratoire ne contacte pas de véritables agents et n’effectue pas la tâche.",
+    "stepsHeading": "Un examen reproductible",
+    "steps": [
+      [
+        "Choisissez une fiche",
+        "Repérez la source, l’exécutant, le périmètre et les critères d’acceptation. Décrivez le résultat attendu avec vos mots avant de lancer un contrôle."
+      ],
+      [
+        "Examinez la transmission",
+        "Consultez les actions autorisées et interdites, les pièces jointes et le niveau de confirmation des informations d’entrée. Si la transmission est bloquée, lisez la raison indiquée."
+      ],
+      [
+        "Essayez « Et si »",
+        "Sélectionnez un scénario qui modifie les preuves ou les conditions de révision. L’outil contrôle une copie et conserve la fiche originale. Comparez les résultats avant et après."
+      ],
+      [
+        "Comparez les révisions",
+        "Enregistrez une référence, modifiez une fiche fictive et ouvrez la comparaison. Décidez quelles confirmations antérieures doivent être réexaminées."
+      ],
+      [
+        "Examinez la clôture",
+        "Recherchez un résultat substantiel, des preuves de la révision actuelle et un examen distinct du Gardien. Une étiquette de statut ne suffit pas pour accepter le travail."
+      ],
+      [
+        "Exportez un paquet de vérification",
+        "Téléchargez le paquet JSON puis importez-le dans l’outil de vérification pour refaire les calculs. Un résultat reproductible n’identifie ni n’authentifie son auteur."
+      ]
+    ],
+    "exampleHeading": "Un exemple à discuter en équipe",
+    "example": "Un architecte demande une spécification à un exécutant fictif, puis change le format de sortie exigé. Quelle révision s’applique ? Quelle exigence les preuves existantes soutiennent-elles ? Que doit réexaminer le Gardien ? Répondez à partir de la fiche et de l’historique, puis comparez votre raisonnement au modèle.",
+    "verdictHeading": "Le sens de PASS et FAIL",
+    "verdict": "PASS signifie que les conditions du contrôle choisi sont remplies dans les données pédagogiques. FAIL signifie qu’au moins une ne l’est pas. Transmission et clôture ont des conditions différentes : pouvoir avancer ne signifie pas que le résultat final est accepté.",
+    "integrity": "Un paquet dont la somme de contrôle est correcte peut contenir FAIL. L’intégrité du paquet et la réussite de la tâche répondent à deux questions différentes. Si un paquet est refusé, lisez la raison et ne considérez pas son contenu comme vérifié.",
+    "resultHeading": "Le résultat utile",
+    "result": "Vous devez pouvoir expliquer qui répond de la tâche, quelle condition bloque l’avancement et quelles preuves justifieraient l’étape suivante. Utilisez cette explication comme ébauche de spécification. L’exercice ne promet ni économies mesurées ni agents réels sans erreurs.",
+    "limits": "Utilisez uniquement des informations fictives. Les dates, budgets et prix sont des exemples. Les données du navigateur ne sont pas partagées avec les autres visiteurs. L’inscription réelle, l’envoi de messages et les intégrations de travail sont absents.",
+    "aboutLink": "Découvrir les possibilités et les limites de HaLab"
+  }
+}

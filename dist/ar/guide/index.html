@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="تمرين عملي في HaLab: راجع نطاق المهمة والصلاحيات، وافحص الأدلة، وقارن الإصدارات، واشرح نتيجة PASS أو FAIL.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#080b12">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="كيف تفحص تسليم مهمة بين وكلاء الذكاء الاصطناعي — دليل HaLab">
+  <meta property="og:description" content="تمرين عملي في HaLab: راجع نطاق المهمة والصلاحيات، وافحص الأدلة، وقارن الإصدارات، واشرح نتيجة PASS أو FAIL.">
+  <meta property="og:locale" content="ar_AR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="كيف تفحص تسليم مهمة بين وكلاء الذكاء الاصطناعي — دليل HaLab">
+  <meta name="twitter:description" content="تمرين عملي في HaLab: راجع نطاق المهمة والصلاحيات، وافحص الأدلة، وقارن الإصدارات، واشرح نتيجة PASS أو FAIL.">
+  <title>كيف تفحص تسليم مهمة بين وكلاء الذكاء الاصطناعي — دليل HaLab</title>
+  <link rel="icon" href="../../athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="../../public.css">
+
+
+
+
+
+
+<!-- athenos-public-seo:start -->
+  <link rel="alternate" hreflang="ru" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <link rel="alternate" hreflang="en" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/guide/">
+  <link rel="alternate" hreflang="es" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/es/guide/">
+  <link rel="alternate" hreflang="pt" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/de/guide/">
+  <link rel="alternate" hreflang="it" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ko/guide/">
+  <link rel="alternate" hreflang="ar" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <link rel="alternate" hreflang="hi" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <script type="application/ld+json" id="athenos-public-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/#page","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/","name":"افحص تسليم المهمة خطوة بخطوة","description":"تمرين عملي في HaLab: راجع نطاق المهمة والصلاحيات، وافحص الأدلة، وقارن الإصدارات، واشرح نتيجة PASS أو FAIL.","inLanguage":"ar","isPartOf":{"@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab"},"breadcrumb":{"@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"المختبر","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"},{"@type":"ListItem","position":2,"name":"السيناريو الأول","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/"}]}]}</script>
+<!-- athenos-public-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#content">انتقل إلى المحتوى</a>
+  <header><a class="brand" href="../../?lang=ar"><img src="../../athenos-mark.png" alt="" width="44" height="44"><span>ATHENOS <small>HaLab · مختبر تسليم المهام بين الوكلاء</small></span></a><nav aria-label="أقسام الموقع"><a href="../../?lang=ar">المختبر</a><a href="../about/">عن HaLab</a></nav></header>
+  <nav class="language-nav" aria-label="اختر اللغة"><a href="../../guide/" lang="ru" hreflang="ru" dir="auto">Русский</a><a href="../../en/guide/" lang="en" hreflang="en" dir="auto">English</a><a href="../../es/guide/" lang="es" hreflang="es" dir="auto">Español</a><a href="../../pt/guide/" lang="pt" hreflang="pt" dir="auto">Português</a><a href="../../fr/guide/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="../../de/guide/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="../../it/guide/" lang="it" hreflang="it" dir="auto">Italiano</a><a href="../../zh/guide/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="../../ja/guide/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="../../ko/guide/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="./" lang="ar" hreflang="ar" dir="auto" aria-current="page">العربية</a><a href="../../hi/guide/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a></nav>
+  <main id="content" tabindex="-1">
+    <ol class="breadcrumbs" aria-label="أقسام الموقع"><li><a href="../../">المختبر</a></li><li aria-current="page">السيناريو الأول</li></ol>
+    <p class="eyebrow">تمرينك الأول</p>
+    <h1>افحص تسليم المهمة خطوة بخطوة</h1>
+    <p class="lead">في هذا التمرين تدرس لماذا يجب أن تستند حالة المهمة إلى شروط وأدلة. كل العمل يجري على أمثلة افتراضية. لا يتصل المختبر بوكلاء حقيقيين ولا ينفّذ المهمة نفسها.</p>
+    <a class="button" href="../../?lang=ar">افتح المختبر</a>
+    <nav class="contents-nav" aria-label="في هذه الصفحة"><a href="#steps">مراجعة يمكنك تكرارها</a><a href="#example">مثال للنقاش مع الفريق</a><a href="#verdict">معنى PASS وFAIL</a><a href="#result">النتيجة المفيدة من التمرين</a></nav>
+    <section id="steps"><h2>مراجعة يمكنك تكرارها</h2><ol class="steps"><li><strong>اختر بطاقة مهمة</strong>حدّد المصدر والمنفّذ ونطاق العمل ومعايير القبول. صف النتيجة المتوقعة بكلماتك قبل تشغيل الفحص.</li><li><strong>افحص التسليم</strong>راجع الإجراءات المسموح بها والمحظورة والمرفقات ومستوى تأكيد معلومات الإدخال. إذا مُنع التسليم، اقرأ السبب المذكور.</li><li><strong>جرّب «ماذا لو»</strong>اختر سيناريو يغيّر الأدلة أو شروط المراجعة. تفحص الأداة نسخة من البطاقة وتحافظ على الأصل. قارن النتائج قبل التغيير وبعده.</li><li><strong>قارن الإصدارات</strong>احفظ نسخة مرجعية وعدّل بطاقة افتراضية ثم افتح المقارنة. حدّد التأكيدات السابقة التي تحتاج إلى مراجعة جديدة.</li><li><strong>راجع الإكمال</strong>ابحث عن نتيجة ذات مضمون، وأدلة تخص الإصدار الحالي، ومراجعة منفصلة من الحارس. تسمية الحالة وحدها لا تكفي لقبول العمل.</li><li><strong>صدّر حزمة تحقق</strong>نزّل حزمة JSON ثم حمّلها في أداة التحقق لإعادة الحساب. إمكانية تكرار النتيجة لا تحدّد هوية مؤلفها ولا تثبت صحتها من حيث المصدر.</li></ol></section><section id="example"><h2>مثال للنقاش مع الفريق</h2><p>طلب مهندس معماري من منفّذ افتراضي إعداد مواصفات، ثم غيّر تنسيق الناتج المطلوب. أي إصدار يسري الآن؟ أي متطلب تدعمه الأدلة الموجودة؟ ماذا يجب أن يعيد الحارس فحصه؟ أجب اعتمادًا على البطاقة والسجل ثم قارن استدلالك بالنموذج.</p></section><section id="verdict"><h2>معنى PASS وFAIL</h2><p>تعني PASS أن شروط الفحص المختار متحققة في البيانات التعليمية. وتعني FAIL أن شرطًا واحدًا على الأقل غير متحقق. للتسليم والإكمال شروط مختلفة؛ السماح بالتقدم لا يعني قبول النتيجة النهائية.</p>
+<p>قد تتضمن الحزمة ذات المجموع الاختباري الصحيح نتيجة FAIL. سلامة الحزمة ونجاح المهمة يجيبان عن سؤالين مختلفين. إذا رُفضت حزمة، اقرأ السبب ولا تعتبر محتواها قد تم التحقق منه.</p></section><section id="result"><h2>النتيجة المفيدة من التمرين</h2><p>ينبغي أن تستطيع شرح المسؤول عن المهمة، والشرط الذي يمنع التقدم، والأدلة التي تبرر الخطوة التالية. استخدم هذا الشرح كمسودة للمواصفات. لا يعد التمرين بوفر مقاس أو بوكلاء حقيقيين لا يخطئون.</p></section><aside class="note">استخدم تفاصيل افتراضية فقط. تواريخ السيناريو وميزانياته وأسعاره أمثلة. لا تُشارك بيانات المتصفح مع الزوار الآخرين. لا توجد عملية تسجيل حقيقية أو إرسال رسائل أو تكاملات عمل.</aside>
+    <a class="button" href="../../?lang=ar">افتح المختبر</a>
+    <p><a href="../about/">تعرّف على إمكانات HaLab وحدوده</a></p>
+  </main>
+  <footer>HaLab مشروع توضيحي مستقل من AthenOS أُنشئ بمساعدة الذكاء الاصطناعي. ليس منتجًا تابعًا لـ OpenAI ولا يدّعي الحصول على تأييد منها.</footer>
+</body>
+</html>

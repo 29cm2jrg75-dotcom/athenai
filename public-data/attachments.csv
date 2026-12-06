@@ -1,0 +1,3 @@
+"attachment_id","project_id","synthetic","task_id","name","reference","sha256","verification","real_file_integrity"
+"ATT-001","HALAB-DEMO","true","HND-001","synthetic-contract.json","fixture:contract-v1","aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","synthetic","unknown"
+"ATT-002","HALAB-DEMO","true","HND-003","unverified-fixture.json","fixture:missing-content","","unverified","unknown"

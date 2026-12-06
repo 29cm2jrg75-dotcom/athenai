@@ -1,0 +1,359 @@
+[
+  {
+    "source": "Код и свой хостинг",
+    "translations": {
+      "ru": "Код и свой хостинг",
+      "en": "Code and self-hosting",
+      "es": "Código y alojamiento propio",
+      "pt": "Código e hospedagem própria",
+      "fr": "Code et auto-hébergement",
+      "de": "Code und eigenes Hosting",
+      "it": "Codice e hosting autonomo",
+      "zh": "代码与自托管",
+      "ja": "コードとセルフホスティング",
+      "ko": "코드 및 자체 호스팅",
+      "ar": "الكود والاستضافة الذاتية",
+      "hi": "कोड और स्वयं होस्टिंग"
+    }
+  },
+  {
+    "source": "Открытый код, понятная структура и перенос без привязки к платформе.",
+    "translations": {
+      "ru": "Открытый код, понятная структура и перенос без привязки к платформе.",
+      "en": "Open code, a clear structure and portability across platforms.",
+      "es": "Código abierto, estructura clara y portabilidad entre plataformas.",
+      "pt": "Código aberto, estrutura clara e portabilidade entre plataformas.",
+      "fr": "Code ouvert, structure claire et portabilité entre plateformes.",
+      "de": "Offener Code, klare Struktur und plattformübergreifende Portabilität.",
+      "it": "Codice aperto, struttura chiara e portabilità tra piattaforme.",
+      "zh": "开放代码、清晰结构，可迁移至其他平台。",
+      "ja": "公開コード、明確な構成、プラットフォーム間の移行。",
+      "ko": "공개 코드, 명확한 구조, 플랫폼 간 이전.",
+      "ar": "كود مفتوح وبنية واضحة وإمكانية النقل بين المنصات.",
+      "hi": "खुला कोड, स्पष्ट संरचना और विभिन्न प्लेटफ़ॉर्म पर स्थानांतरण।"
+    }
+  },
+  {
+    "source": "Ваш проект. Ваш домен.",
+    "translations": {
+      "ru": "Ваш проект. Ваш домен.",
+      "en": "Your project. Your domain.",
+      "es": "Tu proyecto. Tu dominio.",
+      "pt": "Seu projeto. Seu domínio.",
+      "fr": "Votre projet. Votre domaine.",
+      "de": "Ihr Projekt. Ihre Domain.",
+      "it": "Il tuo progetto. Il tuo dominio.",
+      "zh": "您的项目，您的域名。",
+      "ja": "あなたのプロジェクト。あなたのドメイン。",
+      "ko": "나의 프로젝트. 나의 도메인.",
+      "ar": "مشروعك. نطاقك.",
+      "hi": "आपकी परियोजना। आपका डोमेन।"
+    }
+  },
+  {
+    "source": "Скачайте полный исходный код, изменяйте интерфейс и сценарии, размещайте статическое демо на своём хостинге.",
+    "translations": {
+      "ru": "Скачайте полный исходный код, изменяйте интерфейс и сценарии, размещайте статическое демо на своём хостинге.",
+      "en": "Download the full source, edit the interface and scenarios, and host the static demo yourself.",
+      "es": "Descarga el código completo, edita la interfaz y los escenarios y aloja la demo estática en tu servidor.",
+      "pt": "Baixe o código completo, edite a interface e os cenários e hospede a demonstração estática por conta própria.",
+      "fr": "Téléchargez le code complet, adaptez l’interface et les scénarios, puis hébergez la démo statique.",
+      "de": "Laden Sie den vollständigen Code herunter, bearbeiten Sie Oberfläche und Szenarien und hosten Sie die statische Demo selbst.",
+      "it": "Scarica il codice completo, modifica interfaccia e scenari e ospita la demo statica sul tuo hosting.",
+      "zh": "下载完整源码，修改界面和场景，并在自己的主机上托管静态演示。",
+      "ja": "ソース全体をダウンロードし、画面やシナリオを編集して独自の環境に静的デモを配置できます。",
+      "ko": "전체 소스를 내려받아 인터페이스와 시나리오를 수정하고 정적 데모를 직접 호스팅하세요.",
+      "ar": "نزّل الشيفرة المصدرية كاملة وعدّل الواجهة والسيناريوهات واستضف العرض الثابت بنفسك.",
+      "hi": "पूरा स्रोत कोड डाउनलोड करें, इंटरफ़ेस और परिदृश्य बदलें और स्थिर डेमो अपने होस्ट पर चलाएँ।"
+    }
+  },
+  {
+    "source": "Инструкция по переносу",
+    "translations": {
+      "ru": "Инструкция по переносу",
+      "en": "Migration guide",
+      "es": "Guía de migración",
+      "pt": "Guia de migração",
+      "fr": "Guide de migration",
+      "de": "Umzugsanleitung",
+      "it": "Guida alla migrazione",
+      "zh": "迁移指南",
+      "ja": "移行ガイド",
+      "ko": "이전 안내서",
+      "ar": "دليل النقل",
+      "hi": "स्थानांतरण मार्गदर्शिका"
+    }
+  },
+  {
+    "source": "Архив содержит код, переводы, тесты и документы. История Git, личные данные владельца, секреты и служебный идентификатор Sites исключены.",
+    "translations": {
+      "ru": "Архив содержит код, переводы, тесты и документы. История Git, личные данные владельца, секреты и служебный идентификатор Sites исключены.",
+      "en": "The archive contains code, translations, tests and docs. Git history, the owner's personal data, secrets and the internal Sites identifier are excluded.",
+      "es": "El archivo incluye código, traducciones, pruebas y documentos. Excluye el historial Git, los datos personales del propietario, los secretos y el identificador interno de Sites.",
+      "pt": "O arquivo inclui código, traduções, testes e documentos. Exclui o histórico Git, os dados pessoais do proprietário, os segredos e o identificador interno de Sites.",
+      "fr": "L’archive contient code, traductions, tests et documents. L’historique Git, les données personnelles du propriétaire, les secrets et l’identifiant interne Sites sont exclus.",
+      "de": "Das Archiv enthält Code, Übersetzungen, Tests und Dokumentation. Git-Verlauf, persönliche Daten des Eigentümers, geheime Zugangsdaten und die interne Sites-Kennung sind ausgeschlossen.",
+      "it": "L’archivio contiene codice, traduzioni, test e documenti. Esclude la cronologia Git, i dati personali del proprietario, i segreti e l’identificativo interno di Sites.",
+      "zh": "压缩包包含代码、翻译、测试与文档，不含 Git 历史、所有者个人信息、机密信息和 Sites 内部标识符。",
+      "ja": "アーカイブにはコード、翻訳、テスト、文書が含まれます。Git履歴、所有者の個人情報、秘密情報、Sitesの内部識別子は含みません。",
+      "ko": "압축 파일에는 코드, 번역, 테스트, 문서가 포함됩니다. Git 기록, 소유자의 개인정보, 비밀 정보 및 Sites 내부 식별자는 제외됩니다.",
+      "ar": "يحتوي الأرشيف على الكود والترجمات والاختبارات والوثائق. ولا يتضمن سجل Git أو البيانات الشخصية للمالك أو المعلومات السرية أو المعرّف الداخلي لـ Sites.",
+      "hi": "आर्काइव में कोड, अनुवाद, परीक्षण और दस्तावेज़ हैं। Git इतिहास, मालिक का निजी डेटा, गोपनीय जानकारी और Sites का आंतरिक पहचानकर्ता शामिल नहीं हैं।"
+    }
+  },
+  {
+    "source": "Структура исходного кода",
+    "translations": {
+      "ru": "Структура исходного кода",
+      "en": "Source structure",
+      "es": "Estructura del código",
+      "pt": "Estrutura do código",
+      "fr": "Structure du code",
+      "de": "Quellcodestruktur",
+      "it": "Struttura del codice",
+      "zh": "源码结构",
+      "ja": "ソース構成",
+      "ko": "소스 구조",
+      "ar": "بنية الشيفرة المصدرية",
+      "hi": "स्रोत कोड की संरचना"
+    }
+  },
+  {
+    "source": "Получите исходники",
+    "translations": {
+      "ru": "Получите исходники",
+      "en": "Get the source",
+      "es": "Obtén el código",
+      "pt": "Obtenha o código",
+      "fr": "Obtenir le code",
+      "de": "Quellcode erhalten",
+      "it": "Ottieni il codice",
+      "zh": "获取源码",
+      "ja": "ソースを取得",
+      "ko": "소스 받기",
+      "ar": "احصل على الشيفرة المصدرية",
+      "hi": "स्रोत कोड प्राप्त करें"
+    }
+  },
+  {
+    "source": "Распакуйте ZIP и прочитайте README. Для работы интерфейса внешние библиотеки не нужны.",
+    "translations": {
+      "ru": "Распакуйте ZIP и прочитайте README. Для работы интерфейса внешние библиотеки не нужны.",
+      "en": "Unzip the archive and read README. The interface needs no external libraries.",
+      "es": "Descomprime el ZIP y lee README. La interfaz no necesita bibliotecas externas.",
+      "pt": "Descompacte o ZIP e leia README. A interface não precisa de bibliotecas externas.",
+      "fr": "Décompressez le ZIP et lisez README. L’interface ne nécessite aucune bibliothèque externe.",
+      "de": "Entpacken Sie das ZIP und lesen Sie README. Die Oberfläche benötigt keine externen Bibliotheken.",
+      "it": "Estrai lo ZIP e leggi README. L’interfaccia non richiede librerie esterne.",
+      "zh": "解压 ZIP 并阅读 README。界面运行无需外部库。",
+      "ja": "ZIPを展開してREADMEをお読みください。画面の実行に外部ライブラリは不要です。",
+      "ko": "ZIP을 풀고 README를 읽으세요. 인터페이스에는 외부 라이브러리가 필요하지 않습니다.",
+      "ar": "فك ضغط ZIP واقرأ README. لا تحتاج الواجهة إلى مكتبات خارجية.",
+      "hi": "ZIP खोलें और README पढ़ें। इंटरफ़ेस के लिए बाहरी लाइब्रेरी आवश्यक नहीं है।"
+    }
+  },
+  {
+    "source": "Лицензия MIT",
+    "translations": {
+      "ru": "Лицензия MIT",
+      "en": "MIT license",
+      "es": "Licencia MIT",
+      "pt": "Licença MIT",
+      "fr": "Licence MIT",
+      "de": "MIT-Lizenz",
+      "it": "Licenza MIT",
+      "zh": "MIT 许可证",
+      "ja": "MITライセンス",
+      "ko": "MIT 라이선스",
+      "ar": "ترخيص MIT",
+      "hi": "MIT लाइसेंस"
+    }
+  },
+  {
+    "source": "Настройте под себя",
+    "translations": {
+      "ru": "Настройте под себя",
+      "en": "Make it your own",
+      "es": "Personalízalo",
+      "pt": "Personalize",
+      "fr": "Personnaliser",
+      "de": "Individuell anpassen",
+      "it": "Personalizza",
+      "zh": "按需定制",
+      "ja": "自分用に設定",
+      "ko": "맞춤 설정",
+      "ar": "خصّصه كما تريد",
+      "hi": "अपने अनुसार बदलें"
+    }
+  },
+  {
+    "source": "Меняйте стили, учебные данные и переводы. Запустите тесты перед созданием новой версии.",
+    "translations": {
+      "ru": "Меняйте стили, учебные данные и переводы. Запустите тесты перед созданием новой версии.",
+      "en": "Edit styles, demo data and translations. Run tests before creating a new version.",
+      "es": "Edita estilos, datos de ejemplo y traducciones. Ejecuta las pruebas antes de crear una nueva versión.",
+      "pt": "Edite estilos, dados demonstrativos e traduções. Execute os testes antes de criar uma nova versão.",
+      "fr": "Modifiez les styles, les exemples et les traductions. Lancez les tests avant de créer une version.",
+      "de": "Ändern Sie Stile, Demodaten und Übersetzungen. Führen Sie vor einer neuen Version die Tests aus.",
+      "it": "Modifica stili, dati demo e traduzioni. Esegui i test prima di creare una nuova versione.",
+      "zh": "修改样式、演示数据与翻译。创建新版本前请运行测试。",
+      "ja": "スタイル、学習用データ、翻訳を変更し、新しいバージョンを作る前にテストを実行してください。",
+      "ko": "스타일, 데모 데이터, 번역을 수정하세요. 새 버전을 만들기 전에 테스트를 실행하세요.",
+      "ar": "عدّل الأنماط والبيانات التجريبية والترجمات. شغّل الاختبارات قبل إنشاء إصدار جديد.",
+      "hi": "शैली, डेमो डेटा और अनुवाद बदलें। नया संस्करण बनाने से पहले परीक्षण चलाएँ।"
+    }
+  },
+  {
+    "source": "Выберите хостинг",
+    "translations": {
+      "ru": "Выберите хостинг",
+      "en": "Choose hosting",
+      "es": "Elige alojamiento",
+      "pt": "Escolha a hospedagem",
+      "fr": "Choisir l’hébergement",
+      "de": "Hosting wählen",
+      "it": "Scegli l’hosting",
+      "zh": "选择托管服务",
+      "ja": "ホスティングを選択",
+      "ko": "호스팅 선택",
+      "ar": "اختر الاستضافة",
+      "hi": "होस्टिंग चुनें"
+    }
+  },
+  {
+    "source": "Разместите папку dist на статическом HTTPS-хостинге. Домен и доступ настраиваются отдельно.",
+    "translations": {
+      "ru": "Разместите папку dist на статическом HTTPS-хостинге. Домен и доступ настраиваются отдельно.",
+      "en": "Host the dist folder on static HTTPS hosting. Configure the domain and access separately.",
+      "es": "Aloja la carpeta dist en un servicio estático HTTPS. Configura el dominio y el acceso por separado.",
+      "pt": "Hospede a pasta dist em hospedagem estática HTTPS. Configure domínio e acesso separadamente.",
+      "fr": "Hébergez le dossier dist sur un hébergement statique HTTPS. Configurez séparément le domaine et l’accès.",
+      "de": "Veröffentlichen Sie den dist-Ordner auf einem statischen HTTPS-Hosting. Domain und Zugriff werden separat eingerichtet.",
+      "it": "Ospita la cartella dist su un hosting statico HTTPS. Configura dominio e accesso separatamente.",
+      "zh": "将 dist 文件夹放到静态 HTTPS 托管服务。域名与访问权限需单独配置。",
+      "ja": "distフォルダーを静的HTTPSホストに配置してください。ドメインとアクセスは別途設定します。",
+      "ko": "dist 폴더를 정적 HTTPS 호스팅에 배포하세요. 도메인과 접근 권한은 별도로 설정합니다.",
+      "ar": "استضف مجلد dist على استضافة ثابتة عبر HTTPS. اضبط النطاق والوصول بشكل منفصل.",
+      "hi": "dist फ़ोल्डर को स्थिर HTTPS होस्टिंग पर रखें। डोमेन और पहुँच अलग से कॉन्फ़िगर करें।"
+    }
+  },
+  {
+    "source": "Скачать план переноса",
+    "translations": {
+      "ru": "Скачать план переноса",
+      "en": "Download migration plan",
+      "es": "Descargar plan de migración",
+      "pt": "Baixar plano de migração",
+      "fr": "Télécharger le plan de migration",
+      "de": "Umzugsplan herunterladen",
+      "it": "Scarica il piano di migrazione",
+      "zh": "下载迁移计划",
+      "ja": "移行計画をダウンロード",
+      "ko": "이전 계획 내려받기",
+      "ar": "تنزيل خطة النقل",
+      "hi": "स्थानांतरण योजना डाउनलोड करें"
+    }
+  },
+  {
+    "source": "Доступ и файлы",
+    "translations": {
+      "ru": "Доступ и файлы",
+      "en": "Access and files",
+      "es": "Acceso y archivos",
+      "pt": "Acesso e arquivos",
+      "fr": "Accès et fichiers",
+      "de": "Zugriff und Dateien",
+      "it": "Accesso e file",
+      "zh": "访问与文件",
+      "ja": "アクセスとファイル",
+      "ko": "접근 및 파일",
+      "ar": "الوصول والملفات",
+      "hi": "पहुँच और फ़ाइलें"
+    }
+  },
+  {
+    "source": "Настоящие аккаунты требуют серверной реализации. Перенос статического демо не добавляет авторизацию.",
+    "translations": {
+      "ru": "Настоящие аккаунты требуют серверной реализации. Перенос статического демо не добавляет авторизацию.",
+      "en": "Real accounts require a server implementation. Moving the static demo does not add authorization.",
+      "es": "Las cuentas reales requieren implementación en servidor. Migrar la demo estática no añade autorización.",
+      "pt": "Contas reais exigem implementação no servidor. Migrar a demonstração estática não adiciona autorização.",
+      "fr": "Les comptes réels nécessitent un serveur. Migrer la démo statique n’ajoute pas d’autorisation.",
+      "de": "Echte Konten erfordern eine Serverimplementierung. Der Umzug der statischen Demo ergänzt keine Autorisierung.",
+      "it": "Gli account reali richiedono un’implementazione server. La migrazione della demo statica non aggiunge autorizzazione.",
+      "zh": "真实账户需要服务器实现。迁移静态演示不会增加授权机制。",
+      "ja": "実際のアカウントにはサーバー実装が必要です。静的デモを移しても認可機能は追加されません。",
+      "ko": "실제 계정에는 서버 구현이 필요합니다. 정적 데모 이전만으로 권한 관리가 추가되지는 않습니다.",
+      "ar": "تتطلب الحسابات الحقيقية تنفيذًا على الخادم. نقل العرض الثابت لا يضيف تفويضًا.",
+      "hi": "वास्तविक खातों के लिए सर्वर कार्यान्वयन चाहिए। स्थिर डेमो को स्थानांतरित करने से अनुमति नियंत्रण नहीं जुड़ता।"
+    }
+  },
+  {
+    "source": "План переноса — локальный шаблон запроса. Он не отправляется владельцу и не меняет домен, DNS или хостинг.",
+    "translations": {
+      "ru": "План переноса — локальный шаблон запроса. Он не отправляется владельцу и не меняет домен, DNS или хостинг.",
+      "en": "The migration plan is a local request template. It is not sent to the owner and does not change the domain, DNS or hosting.",
+      "es": "El plan es una plantilla local de solicitud. No se envía al propietario ni cambia dominio, DNS o alojamiento.",
+      "pt": "O plano é um modelo local de solicitação. Não é enviado ao proprietário nem altera domínio, DNS ou hospedagem.",
+      "fr": "Le plan est un modèle local de demande. Il n’est pas envoyé au propriétaire et ne modifie ni domaine, ni DNS, ni hébergement.",
+      "de": "Der Umzugsplan ist eine lokale Anfragevorlage. Er wird nicht versendet und ändert weder Domain noch DNS oder Hosting.",
+      "it": "Il piano è un modello locale di richiesta. Non viene inviato al proprietario e non modifica dominio, DNS o hosting.",
+      "zh": "迁移计划是本地请求模板，不会发送给所有者，也不会更改域名、DNS 或托管服务。",
+      "ja": "移行計画はローカルな依頼テンプレートです。所有者への送信やドメイン、DNS、ホスティングの変更は行いません。",
+      "ko": "이전 계획은 로컬 요청 서식입니다. 소유자에게 전송되거나 도메인, DNS, 호스팅을 변경하지 않습니다.",
+      "ar": "خطة النقل قالب طلب محلي. لا تُرسل إلى المالك ولا تغيّر النطاق أو DNS أو الاستضافة.",
+      "hi": "स्थानांतरण योजना एक स्थानीय अनुरोध नमूना है। यह मालिक को नहीं भेजी जाती और डोमेन, DNS या होस्टिंग नहीं बदलती।"
+    }
+  },
+  {
+    "source": "Персональный доступ",
+    "translations": {
+      "ru": "Персональный доступ",
+      "en": "Personal access",
+      "es": "Acceso personal",
+      "pt": "Acesso pessoal",
+      "fr": "Accès personnel",
+      "de": "Persönlicher Zugang",
+      "it": "Accesso personale",
+      "zh": "个人访问",
+      "ja": "個人アクセス",
+      "ko": "개인 접근",
+      "ar": "الوصول الشخصي",
+      "hi": "व्यक्तिगत पहुँच"
+    }
+  },
+  {
+    "source": "Личный кабинет",
+    "translations": {
+      "ru": "Личный кабинет",
+      "en": "Personal dashboard",
+      "es": "Panel personal",
+      "pt": "Área pessoal",
+      "fr": "Espace personnel",
+      "de": "Persönlicher Bereich",
+      "it": "Area personale",
+      "zh": "个人空间",
+      "ja": "個人ワークスペース",
+      "ko": "개인 공간",
+      "ar": "المساحة الشخصية",
+      "hi": "व्यक्तिगत कार्यक्षेत्र"
+    }
+  },
+  {
+    "source": "Файлы",
+    "translations": {
+      "ru": "Файлы",
+      "en": "Files",
+      "es": "Archivos",
+      "pt": "Arquivos",
+      "fr": "Fichiers",
+      "de": "Dateien",
+      "it": "File",
+      "zh": "文件",
+      "ja": "ファイル",
+      "ko": "파일",
+      "ar": "الملفات",
+      "hi": "फ़ाइलें"
+    }
+  }
+]

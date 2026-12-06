@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/sitemap.xml

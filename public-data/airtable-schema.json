@@ -1,0 +1,1202 @@
+{
+  "format_version": "athenos-public-dataset/v1",
+  "title": "AthenOS · HaLab — Public Demo",
+  "remote_base_id": null,
+  "remote_share_url": null,
+  "initial_import_types": "all fields as text; convert selected fields only after read-back",
+  "no_automations": true,
+  "no_external_forms": true,
+  "import_order": [
+    "projects",
+    "tasks",
+    "handoffs",
+    "handoff_examples",
+    "attachments",
+    "evidence",
+    "acceptance_criteria",
+    "reviews",
+    "knowledge",
+    "sources",
+    "decisions",
+    "blocks",
+    "events",
+    "test_cases",
+    "releases"
+  ],
+  "tables": [
+    {
+      "name": "projects",
+      "csv": "projects.csv",
+      "primary_key": "project_id",
+      "columns": [
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "purpose",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "mode",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "languages",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "scenario_time",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "operational_metrics",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "deployment_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "indexing_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "github_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "airtable_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "external_guardian_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "publication_evidence",
+          "type": "json_text",
+          "description": ""
+        }
+      ],
+      "relations": []
+    },
+    {
+      "name": "tasks",
+      "csv": "tasks.csv",
+      "primary_key": "task_id",
+      "columns": [
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "source_agent",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "target_agent",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "scope",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "knowledge",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "revision",
+          "type": "integer"
+        },
+        {
+          "name": "priority",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "requested_action",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "allowed_actions",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "blocked_actions",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "attachment_ids",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "evidence_ids",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "criterion_ids",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "result",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "block_reason",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "created_at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "updated_at",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "handoffs",
+      "csv": "handoffs.csv",
+      "primary_key": "attempt_id",
+      "columns": [
+        {
+          "name": "attempt_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "revision",
+          "type": "integer"
+        },
+        {
+          "name": "idempotency_key",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "reason",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "prior_attempt_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "retry_reason",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "canonical_payload",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "created_at",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "handoff_examples",
+      "csv": "handoff_examples.csv",
+      "primary_key": "example_id",
+      "columns": [
+        {
+          "name": "example_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "case_name",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "expected",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "actual",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "matches_expected",
+          "type": "boolean"
+        },
+        {
+          "name": "part_of_workspace_history",
+          "type": "boolean"
+        },
+        {
+          "name": "attempt_json",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "scenario_time",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "attachments",
+      "csv": "attachments.csv",
+      "primary_key": "attachment_id",
+      "columns": [
+        {
+          "name": "attachment_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "reference",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "sha256",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "verification",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "real_file_integrity",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "evidence",
+      "csv": "evidence.csv",
+      "primary_key": "evidence_id",
+      "columns": [
+        {
+          "name": "evidence_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "summary",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "reference",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "revision",
+          "type": "integer"
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "knowledge",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "acceptance_criteria",
+      "csv": "acceptance_criteria.csv",
+      "primary_key": "criterion_id",
+      "columns": [
+        {
+          "name": "criterion_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "text",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "met",
+          "type": "boolean"
+        },
+        {
+          "name": "evidence_ids",
+          "type": "json_text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "reviews",
+      "csv": "reviews.csv",
+      "primary_key": "review_id",
+      "columns": [
+        {
+          "name": "review_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "reviewer_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "verdict",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "reviewed_revision",
+          "type": "integer_or_null"
+        },
+        {
+          "name": "evidence_ids",
+          "type": "json_text",
+          "description": ""
+        },
+        {
+          "name": "note",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "provenance",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "real_identity",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "real_independence",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "knowledge",
+      "csv": "knowledge.csv",
+      "primary_key": "claim_id",
+      "columns": [
+        {
+          "name": "claim_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "title",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "knowledge",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "source_statement",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "implication",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "next_step",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "blocking",
+          "type": "boolean"
+        },
+        {
+          "name": "checked_at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "date_scope",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "sources",
+      "csv": "sources.csv",
+      "primary_key": "source_id",
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "record_kind",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "url",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "verification",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "summary",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "checked_at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "snapshot_at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "public_source_commit",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "sha256",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "current_freshness",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "decisions",
+      "csv": "decisions.csv",
+      "primary_key": "decision_id",
+      "columns": [
+        {
+          "name": "decision_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "rationale",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "knowledge",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "source",
+          "type": "long_text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "blocks",
+      "csv": "blocks.csv",
+      "primary_key": "block_id",
+      "columns": [
+        {
+          "name": "block_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "revision",
+          "type": "integer"
+        },
+        {
+          "name": "reason",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "record_scope",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "resolution_status",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "events",
+      "csv": "events.csv",
+      "primary_key": "event_id",
+      "columns": [
+        {
+          "name": "event_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "task_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "at",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "type",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "actor",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "revision",
+          "type": "integer"
+        },
+        {
+          "name": "summary",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "changes",
+          "type": "json_text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        },
+        {
+          "field": "task_id",
+          "table": "tasks",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "test_cases",
+      "csv": "test_cases.csv",
+      "primary_key": "test_id",
+      "columns": [
+        {
+          "name": "test_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "synthetic",
+          "type": "boolean"
+        },
+        {
+          "name": "suite",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "category",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "expected",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "actual",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "pass",
+          "type": "boolean"
+        },
+        {
+          "name": "detail",
+          "type": "long_text",
+          "description": ""
+        },
+        {
+          "name": "verification_scope",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "external_guardian_status",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "releases",
+      "csv": "releases.csv",
+      "primary_key": "release_id",
+      "columns": [
+        {
+          "name": "release_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "project_id",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "record_kind",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "knowledge",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "deployment_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "indexing_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "github_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "airtable_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "external_guardian_status",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "site_url",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "github_url",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "airtable_share_url",
+          "type": "text",
+          "description": ""
+        },
+        {
+          "name": "evidence_refs",
+          "type": "json_text",
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "field": "project_id",
+          "table": "projects",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "table": "tasks",
+      "name": "Все задачи",
+      "filter": null
+    },
+    {
+      "table": "tasks",
+      "name": "inbox",
+      "filter": {
+        "field": "status",
+        "equals": "inbox"
+      }
+    },
+    {
+      "table": "tasks",
+      "name": "assigned",
+      "filter": {
+        "field": "status",
+        "equals": "assigned"
+      }
+    },
+    {
+      "table": "tasks",
+      "name": "in_progress",
+      "filter": {
+        "field": "status",
+        "equals": "in_progress"
+      }
+    },
+    {
+      "table": "tasks",
+      "name": "blocked",
+      "filter": {
+        "field": "status",
+        "equals": "blocked"
+      }
+    },
+    {
+      "table": "tasks",
+      "name": "completed",
+      "filter": {
+        "field": "status",
+        "equals": "completed"
+      }
+    },
+    {
+      "table": "tasks",
+      "name": "review",
+      "filter": {
+        "field": "status",
+        "equals": "review"
+      }
+    },
+    {
+      "table": "knowledge",
+      "name": "confirmed",
+      "filter": {
+        "field": "knowledge",
+        "equals": "confirmed"
+      }
+    },
+    {
+      "table": "knowledge",
+      "name": "unknown",
+      "filter": {
+        "field": "knowledge",
+        "equals": "unknown"
+      }
+    },
+    {
+      "table": "knowledge",
+      "name": "tentative",
+      "filter": {
+        "field": "knowledge",
+        "equals": "tentative"
+      }
+    }
+  ],
+  "publication": {
+    "public_share_status": "unknown",
+    "viewer_copy_status": "unknown",
+    "evidence": []
+  }
+}

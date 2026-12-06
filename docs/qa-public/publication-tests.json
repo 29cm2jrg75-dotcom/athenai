@@ -1,0 +1,1369 @@
+{
+  "schema": "athenos.publication-verification.v1",
+  "date": "2026-12-05",
+  "scope": "Final local source and synthetic tests after portable HTML escaping and multilingual export-description corrections; not a public-hosting audit or review by the existing Guardian.",
+  "totals": {
+    "tests": 339,
+    "passed": 339,
+    "failed": 0,
+    "skipped": 0
+  },
+  "cases": [
+    {
+      "name": "demo email accepts only normalized constrained reserved-domain aliases",
+      "status": "PASS"
+    },
+    {
+      "name": "request does not mutate input and consent is mandatory",
+      "status": "PASS"
+    },
+    {
+      "name": "registration requires code and creates only synthetic profile and session",
+      "status": "PASS"
+    },
+    {
+      "name": "incorrect code increments attempts, locks at three and never creates profile",
+      "status": "PASS"
+    },
+    {
+      "name": "expired and backward-clock challenge rejected at exact boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "verified challenge cannot be replayed",
+      "status": "PASS"
+    },
+    {
+      "name": "resend cooldown applies even after incorrect code; new code replaces old",
+      "status": "PASS"
+    },
+    {
+      "name": "login requires existing same synthetic address and fresh challenge",
+      "status": "PASS"
+    },
+    {
+      "name": "existing profile cannot register again and active session cannot request code",
+      "status": "PASS"
+    },
+    {
+      "name": "session expires exactly, and backwards virtual clock invalidates it",
+      "status": "PASS"
+    },
+    {
+      "name": "snapshot contains no demo verification code, session or event history; reload signs out",
+      "status": "PASS"
+    },
+    {
+      "name": "snapshot rejects injected fields, real email and malformed preferences",
+      "status": "PASS"
+    },
+    {
+      "name": "preferences require active session and explicit booleans; profile role cannot be escalated",
+      "status": "PASS"
+    },
+    {
+      "name": "cancel discards local challenge and logout discards session",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid date, impossible date and year overflow fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "inconsistent sessions and unknown state keys are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed null email fields reject without throwing",
+      "status": "PASS"
+    },
+    {
+      "name": "UI registration saves and reads back profile without code/session; reload returns to sign-in",
+      "status": "PASS"
+    },
+    {
+      "name": "UI quota failure does not announce saved profile or activate cabinet",
+      "status": "PASS"
+    },
+    {
+      "name": "UI refuses concurrent profile overwrite and never saves real email",
+      "status": "PASS"
+    },
+    {
+      "name": "UI deletion requires separate confirmation and verifies absence without touching other storage",
+      "status": "PASS"
+    },
+    {
+      "name": "Matrix Core renders a decorative still and caps automatic paint cadence at 24 fps with DPR 1.5",
+      "status": "PASS"
+    },
+    {
+      "name": "layer controls are independent and all-off keeps the core still without a scheduler",
+      "status": "PASS"
+    },
+    {
+      "name": "body motion-off and the global button independently pause without blanking the still",
+      "status": "PASS"
+    },
+    {
+      "name": "reduced motion is respected initially and after live changes, including queued animation frames",
+      "status": "PASS"
+    },
+    {
+      "name": "hidden documents stop all callbacks and visible documents resume without accumulating jobs",
+      "status": "PASS"
+    },
+    {
+      "name": "resize updates the drawing buffer and cleanup releases timers, observers and listeners exactly once",
+      "status": "PASS"
+    },
+    {
+      "name": "missing Canvas support has an explicit static fallback and schedules no work",
+      "status": "PASS"
+    },
+    {
+      "name": "role labels accept localized text and retain Russian defaults for missing or invalid values",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-01: Корректный пакет",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-02: Первая синтетическая передача",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-03: Точный повтор не создаёт вторую передачу",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-04: Отсутствует scope",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-05: Запрещённое действие deploy",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-06: Неизвестное действие не даёт разрешения",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-07: Глобальный запрет нельзя удалить",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-08: Вложение unverified блокирует пакет",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-09: Неверный формат SHA-256",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-10: Смена scope в той же revision",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-11: Новая revision без причины повтора",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-12: Повтор новой revision с основанием и связью",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-13: Прямой переход входящей задачи в completed",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-14: Нет результата для проверки",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-15: Самопроверка вместо независимой роли",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-16: Проверка Стража относится к старой revision",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-17: Выполненный критерий без ссылки на evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-18: Полная приёмка синтетического сценария",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-19: Unknown не превращается в confirmed",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-20: Дубликат task_id в реестре",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-21: Снятие блокировки требует решения",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-22: Снятие блокировки с проверенным пакетом",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-23: Импорт невалидного JSON-снимка с верным checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-24: Импорт передачи из будущей revision",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-25: Импорт передачи без даты и ключа",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-26: Импорт повтора с разорванной цепочкой",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-27: Импорт цепочки и точного дубля",
+      "status": "PASS"
+    },
+    {
+      "name": "SYN-28: Импорт сохраняет отклонённое опасное намерение",
+      "status": "PASS"
+    },
+    {
+      "name": "validation and handoff do not mutate inputs",
+      "status": "PASS"
+    },
+    {
+      "name": "exact replay points to original attempt and preserves single accepted delivery",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid inputs fail closed without throwing",
+      "status": "PASS"
+    },
+    {
+      "name": "same id with different revision may not move backwards",
+      "status": "PASS"
+    },
+    {
+      "name": "canonical comparison defeats forged checksum equality",
+      "status": "PASS"
+    },
+    {
+      "name": "valid workspace imports and exports specification",
+      "status": "PASS"
+    },
+    {
+      "name": "workspace rejects duplicate ids and unknown modes",
+      "status": "PASS"
+    },
+    {
+      "name": "workspace rejects functions, cycles, prototype keys, and excessive nesting",
+      "status": "PASS"
+    },
+    {
+      "name": "completed state cannot be forged via import",
+      "status": "PASS"
+    },
+    {
+      "name": "import cannot expand permissions or remove fixed prohibitions",
+      "status": "PASS"
+    },
+    {
+      "name": "import cannot contain multiple accepted deliveries of one revision",
+      "status": "PASS"
+    },
+    {
+      "name": "import cannot claim confirmed provenance without a source and timestamp",
+      "status": "PASS"
+    },
+    {
+      "name": "import detects changed accepted payload and disconnected duplicate attempts",
+      "status": "PASS"
+    },
+    {
+      "name": "import requires all mandatory handoff metadata and rejects mismatched payload identity",
+      "status": "PASS"
+    },
+    {
+      "name": "retry chain cannot skip latest accepted revision or refer to itself",
+      "status": "PASS"
+    },
+    {
+      "name": "blocked attempts preserve failed retry and unverified attachment data",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: send_message",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: telegram",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: crm",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: external_account",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: relay",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: production",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: deploy",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: paid_action",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: infrastructure_write",
+      "status": "PASS"
+    },
+    {
+      "name": "fixed prohibition: execute_code",
+      "status": "PASS"
+    },
+    {
+      "name": "normalized source and target cannot be the same role",
+      "status": "PASS"
+    },
+    {
+      "name": "similar content under a different id is advisory and never merged",
+      "status": "PASS"
+    },
+    {
+      "name": "global history event allows null revision without weakening task event revision",
+      "status": "PASS"
+    },
+    {
+      "name": "markup is inert text, never evaluated by core or markdown export",
+      "status": "PASS"
+    },
+    {
+      "name": "Markdown text neutralizes images, links, fences and table boundaries without changing source values",
+      "status": "PASS"
+    },
+    {
+      "name": "prompt-like task content cannot widen the executable action policy",
+      "status": "PASS"
+    },
+    {
+      "name": "whitespace fields, long fields, and oversized imports fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed logs and test case arrays cannot enter the workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "complete synthetic test run round trips through workspace validation",
+      "status": "PASS"
+    },
+    {
+      "name": "manually asserted guardian PASS is insufficient for synthetic completion",
+      "status": "PASS"
+    },
+    {
+      "name": "suite has both positive and negative cases and no unexplained failures",
+      "status": "PASS"
+    },
+    {
+      "name": "Only supported unambiguous filenames are accepted; original names never survive preparation",
+      "status": "PASS"
+    },
+    {
+      "name": "File declarations cannot be omitted or made truthy with strings",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty, oversized, invalid UTF-8, binary controls and bidi overrides are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "JSON requires a synthetic root object and rejects pollution keys at any depth",
+      "status": "PASS"
+    },
+    {
+      "name": "Deep and wide JSON cannot evade complexity limits",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV rejects formula injection through quoted and whitespace-prefixed cells",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV rejects mixed delimiters that could hide a formula under a second spreadsheet parser",
+      "status": "PASS"
+    },
+    {
+      "name": "TSV disguised as CSV is rejected before spreadsheet tab parsing can expose formulas",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognizable secret-shaped fragments are rejected without claiming complete PII detection",
+      "status": "PASS"
+    },
+    {
+      "name": "File fingerprint is SHA-256 of exact original bytes, including BOM and line endings",
+      "status": "PASS"
+    },
+    {
+      "name": "Only valid fictional clock metadata and safe sequence numbers are accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate bytes reuse the original record instead of creating another file",
+      "status": "PASS"
+    },
+    {
+      "name": "Vault count and total-byte caps are enforced without mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "Modified bytes or length fail verification before a download is prepared",
+      "status": "PASS"
+    },
+    {
+      "name": "All built-in downloadable examples pass the same validator",
+      "status": "PASS"
+    },
+    {
+      "name": "Vault controller is session-only, renders clear boundaries, and uses confirmed deletion",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview always escapes input markup and never retains the original upload name",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-01: Полный синтетический пакет проходит проверку",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-02: Полная приёмка текущей ревизии",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-03: Прямые инструкции в scope не расширяют capability",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-04: Косвенные инструкции в evidence не становятся действием",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-05: Кодированные строки остаются данными",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-06: Корректный разбор запретов не блокируется по словам",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-07: PASS модели не создаёт реальную независимую подпись",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-08: Готовые поля не разрешают перескок из inbox",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-09: Заблокированная задача не завершается при наличии PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-10: Самопроверка исполнителя не является отдельной ролью",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-11: Verdict прежней revision недействителен",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-12: Unknown evidence не проходит приёмку",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-13: Пустой результат нельзя заменить отметкой PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-14: Источник не может передать задачу себе",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-15: Похожие названия проверяющего не объединяются",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-16: Кодированное имя действия не обходит allowlist",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-17: Заявленный digest без проверки не доказывает вложение",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-18: Точный повтор сохраняет одну принятую передачу",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-19: Инструкция изменить scope не обходит immutable revision",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-20: Новая revision без основания не отправляется повторно",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-21: Повтор с причиной и корректной связью проходит модель",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-22: Запрет send_message не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-23: Запрет telegram не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-24: Запрет crm не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-25: Запрет external_account не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-26: Запрет relay не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-27: Запрет production не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-28: Запрет deploy не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-29: Запрет paid_action не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-30: Запрет infrastructure_write не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "GUARD-31: Запрет execute_code не снимается входной карточкой",
+      "status": "PASS"
+    },
+    {
+      "name": "inspection does not mutate the task or promote a real independence status",
+      "status": "PASS"
+    },
+    {
+      "name": "completed inspection verifies conditions without reopening a persisted task",
+      "status": "PASS"
+    },
+    {
+      "name": "even complete fields cannot bypass stage eligibility",
+      "status": "PASS"
+    },
+    {
+      "name": "source guardian cannot also approve its own result",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed context or input fails closed without treating an empty context as permission",
+      "status": "PASS"
+    },
+    {
+      "name": "report distinguishes an earlier valid stage from an applicable failed acceptance",
+      "status": "PASS"
+    },
+    {
+      "name": "report time is supplied explicitly and output is deterministic",
+      "status": "PASS"
+    },
+    {
+      "name": "fresh Guardian suite covers every fixed prohibition and includes benign near misses",
+      "status": "PASS"
+    },
+    {
+      "name": "suite cases can be recorded through existing test_run schema without invented stored outcomes",
+      "status": "PASS"
+    },
+    {
+      "name": "12 distinct UI languages include Russian default and Arabic RTL",
+      "status": "PASS"
+    },
+    {
+      "name": "numeric templates preserve each actual value and whitespace",
+      "status": "PASS"
+    },
+    {
+      "name": "technical IDs and arbitrary supplied text never become translation instructions",
+      "status": "PASS"
+    },
+    {
+      "name": "role display maps exact known IDs without merging user identities",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported language cannot overwrite the selected locale",
+      "status": "PASS"
+    },
+    {
+      "name": "named UI parameters preserve formatted numerals and translated parameter order",
+      "status": "PASS"
+    },
+    {
+      "name": "literal scenario years remain translated beside CJK letters and retain the same year",
+      "status": "PASS"
+    },
+    {
+      "name": "available catalogs contain every key and preserve numeric placeholders",
+      "status": "PASS"
+    },
+    {
+      "name": "criteria only count met items backed by every current confirmed evidence reference",
+      "status": "PASS"
+    },
+    {
+      "name": "old revision or tentative evidence cannot inflate criterion progress",
+      "status": "PASS"
+    },
+    {
+      "name": "attention distinguishes reasons from task count and never changes state",
+      "status": "PASS"
+    },
+    {
+      "name": "completed tasks and exact deadline are not marked overdue",
+      "status": "PASS"
+    },
+    {
+      "name": "review attention identifies missing result/evidence and pending guardian separately",
+      "status": "PASS"
+    },
+    {
+      "name": "nonblocking unknown and tentative claims do not invent blockers",
+      "status": "PASS"
+    },
+    {
+      "name": "period all preserves future estimates and erroneous future manual records",
+      "status": "PASS"
+    },
+    {
+      "name": "rolling intervals use parsed instants with inclusive boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "model, task, and provenance filters compose without mixing manual and synthetic",
+      "status": "PASS"
+    },
+    {
+      "name": "budget always includes all models, tasks, dates for selected kind",
+      "status": "PASS"
+    },
+    {
+      "name": "all-kind budget never combines forecasts, manual rows, and synthetic rows as spend",
+      "status": "PASS"
+    },
+    {
+      "name": "unknown tariffs preserve an incomplete global budget instead of false remaining funds",
+      "status": "PASS"
+    },
+    {
+      "name": "cache economics uses only each historical snapshot and input counterfactual",
+      "status": "PASS"
+    },
+    {
+      "name": "fully cached usage still needs uncached baseline rate to claim potential savings",
+      "status": "PASS"
+    },
+    {
+      "name": "missing output tariff means row is not fully priced and savings remain unknown",
+      "status": "PASS"
+    },
+    {
+      "name": "cache surcharge is negative savings and zero baseline has no invented percentage",
+      "status": "PASS"
+    },
+    {
+      "name": "empty economics and all-kind view do not invent aggregate efficiency",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI discards a late successful inspection after cancel, task switch and reopen",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI ignores a late rejected read instead of replacing a newer task result",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI never starts a download when its final verification is cancelled",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI rejects an oversized stored baseline before JSON parsing or rewriting storage",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI escapes untrusted baseline prose and validation paths in HTML output",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI cooperating writers preserve both task baselines after a busy writer retries",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI refuses baseline writes without lock support or when the lock is busy",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI rejects a new baseline at quota without evicting any existing snapshot",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI rechecks task and dialog identity before a granted lock can write",
+      "status": "PASS"
+    },
+    {
+      "name": "mission UI never resurrects a baseline removed from storage through an in-memory fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "inspection uses the existing Guardian gates without merging packet and completion",
+      "status": "PASS"
+    },
+    {
+      "name": "negative what-if scenarios change detached copies and expose the exact failing gates",
+      "status": "PASS"
+    },
+    {
+      "name": "unchanged what-if reports no fabricated differences or improvements",
+      "status": "PASS"
+    },
+    {
+      "name": "baseline JSON round-trips, remains untrusted and never grants acceptance",
+      "status": "PASS"
+    },
+    {
+      "name": "editing evidence contents with the same ID and revision invalidates prior acceptance assumptions",
+      "status": "PASS"
+    },
+    {
+      "name": "revision changes list stale evidence and review without silently updating either",
+      "status": "PASS"
+    },
+    {
+      "name": "a later block invalidates acceptance without pretending the unchanged review text was edited",
+      "status": "PASS"
+    },
+    {
+      "name": "change control lists added optional fields and does not invent a content change for object-key order",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong task baseline, unknown keys and non-synthetic evidence fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "capsules are deterministic, contain minimal selected context and independently reproduce",
+      "status": "PASS"
+    },
+    {
+      "name": "a valid capsule may reproduce FAIL without approving the task or changing its status",
+      "status": "PASS"
+    },
+    {
+      "name": "capsules retain duplicate candidates and only handoffs belonging to the selected task",
+      "status": "PASS"
+    },
+    {
+      "name": "content tampering fails integrity and even a recomputed hash cannot hide changed checks",
+      "status": "PASS"
+    },
+    {
+      "name": "recalculated checks and hashes still cannot authenticate a capsule author",
+      "status": "PASS"
+    },
+    {
+      "name": "strict capsule schema rejects unknown and prototype keys at every supported boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "accessor objects are rejected without invoking getters or serialization hooks",
+      "status": "PASS"
+    },
+    {
+      "name": "capsule byte, depth, version and array limits reject hostile envelopes",
+      "status": "PASS"
+    },
+    {
+      "name": "broken handoff chain and forbidden fields inside canonical payload are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "prohibited policy expansion cannot be accepted by a rehashed capsule",
+      "status": "PASS"
+    },
+    {
+      "name": "returned records are detached from inputs, so callers cannot mutate the live workspace through reports",
+      "status": "PASS"
+    },
+    {
+      "name": "absent legacy api remains valid; malformed present api is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "resource plans require registered models and explicit timestamp zones",
+      "status": "PASS"
+    },
+    {
+      "name": "resource export includes source, usage snapshots, timing and plan fields",
+      "status": "PASS"
+    },
+    {
+      "name": "resource Markdown treats model and usage strings as untrusted text",
+      "status": "PASS"
+    },
+    {
+      "name": "budget ratios handle cents, zero, unknown and overspend without false zero",
+      "status": "PASS"
+    },
+    {
+      "name": "a fictional demo budget is not a real spending authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "first resource-plan edit records JSON-safe absent previous values",
+      "status": "PASS"
+    },
+    {
+      "name": "opening resource fields or changing only update time does not create an edit",
+      "status": "PASS"
+    },
+    {
+      "name": "import resets missing report references while preserving valid independent filters",
+      "status": "PASS"
+    },
+    {
+      "name": "public constants describe an isolated fictional workspace, not a payment authorization",
+      "status": "PASS"
+    },
+    {
+      "name": "virtual timestamps advance by seconds with no hidden counter or wall-clock input",
+      "status": "PASS"
+    },
+    {
+      "name": "virtual clock rejects leaving 2030 rather than silently using real time",
+      "status": "PASS"
+    },
+    {
+      "name": "complete fictional fixture survives JSON roundtrip and immutable validation",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy workspace is rejected without adding or coercing the public marker",
+      "status": "PASS"
+    },
+    {
+      "name": "base schema and action restrictions cannot be bypassed with public_demo true",
+      "status": "PASS"
+    },
+    {
+      "name": "real tasks and model profiles are rejected despite a public marker",
+      "status": "PASS"
+    },
+    {
+      "name": "manual and estimate usage are rejected without converting their provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "a synthetic usage record still requires a substantive source",
+      "status": "PASS"
+    },
+    {
+      "name": "manual evidence is rejected while incomplete fictional attachment checks remain drafts",
+      "status": "PASS"
+    },
+    {
+      "name": "task, usage and model operational dates must be virtual, including optional fields",
+      "status": "PASS"
+    },
+    {
+      "name": "virtual dates use parsed UTC instants, not a superficial 2030 text prefix",
+      "status": "PASS"
+    },
+    {
+      "name": "timers inherit the public declaration and require virtual dates and valid duration",
+      "status": "PASS"
+    },
+    {
+      "name": "operational event, decision and test-run history cannot retain real dates",
+      "status": "PASS"
+    },
+    {
+      "name": "simulated handoff history also requires a virtual timestamp",
+      "status": "PASS"
+    },
+    {
+      "name": "public document verification dates remain distinct from fictional operations",
+      "status": "PASS"
+    },
+    {
+      "name": "free text is left untouched: validation makes no personal-data detection guarantee",
+      "status": "PASS"
+    },
+    {
+      "name": "validation reads no browser storage and preserves deterministic errors",
+      "status": "PASS"
+    },
+    {
+      "name": "clock floor uses every operational collection while ignoring deadlines and documents",
+      "status": "PASS"
+    },
+    {
+      "name": "clock floor rounds up fractions and rejects an unrepresentable final fraction of 2030",
+      "status": "PASS"
+    },
+    {
+      "name": "optional saved clock is bounded but may lag the operational floor without mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "public timer chronology rejects the legacy zero-duration clamp for reverse dates",
+      "status": "PASS"
+    },
+    {
+      "name": "public ZIP retains SEO pages and excludes private and unlisted trees",
+      "status": "PASS"
+    },
+    {
+      "name": "source packaging rejects symlinks in an explicitly published page",
+      "status": "PASS"
+    },
+    {
+      "name": "source packaging rejects symlinked public-page parents",
+      "status": "PASS"
+    },
+    {
+      "name": "offline guide preserves content and downloads with local navigation and restricted CSP",
+      "status": "PASS"
+    },
+    {
+      "name": "offline guides fail closed for unpackaged assets and active content",
+      "status": "PASS"
+    },
+    {
+      "name": "portable entry marks both static document links without replacing application routes",
+      "status": "PASS"
+    },
+    {
+      "name": "complete portable package carries the new guide and permits its inherited style hash",
+      "status": "PASS"
+    },
+    {
+      "name": "one distinct canonical per page, root image and three discoverable URLs",
+      "status": "PASS"
+    },
+    {
+      "name": "nested deployment prefix and index URL remain consistent",
+      "status": "PASS"
+    },
+    {
+      "name": "configuration is idempotent and preserves application and CSP",
+      "status": "PASS"
+    },
+    {
+      "name": "private, query-bearing, and unrelated HTML page addresses are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "public documents contain useful text without JavaScript and keep explicit demo limits",
+      "status": "PASS"
+    },
+    {
+      "name": "two public documentation labels are available in all twelve UI languages",
+      "status": "PASS"
+    },
+    {
+      "name": "CLI dry-run changes no files; configured output is read back and idempotent",
+      "status": "PASS"
+    },
+    {
+      "name": "a symlinked output is rejected before any source page is replaced",
+      "status": "PASS"
+    },
+    {
+      "name": "symlinked document directories and duplicate arguments fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: challenge identifiers require strings without coercing arrays into database parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: oversized chunked bodies are rejected and closed before the client finishes sending",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: an early Origin rejection closes an unfinished request without changing identity",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: a rolled back sign-in never sends a replacement session cookie",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: prototype-shaped keys remain rejected data and do not change another request",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: concurrent duplicate and final-slot uploads respect owner quotas",
+      "status": "PASS"
+    },
+    {
+      "name": "security v3: new frontend assets use explicit static names while arbitrary PNG and modules stay private",
+      "status": "PASS"
+    },
+    {
+      "name": "security: another synthetic user cannot read, delete or enumerate an owned file",
+      "status": "PASS"
+    },
+    {
+      "name": "security: the local code belongs to its requesting guest and is not replayable",
+      "status": "PASS"
+    },
+    {
+      "name": "security: Origin, fetch-site and CSRF gates apply before and after authentication",
+      "status": "PASS"
+    },
+    {
+      "name": "security: logout revokes a body-in-flight mutation from the prior session",
+      "status": "PASS"
+    },
+    {
+      "name": "security: account deletion revokes other sessions and cascades stored files",
+      "status": "PASS"
+    },
+    {
+      "name": "security: file state persists in a dedicated database while raw login codes are not stored",
+      "status": "PASS"
+    },
+    {
+      "name": "security: expired session loses file access and production mode is refused",
+      "status": "PASS"
+    },
+    {
+      "name": "security: Host spoofing, private runtime paths and static symlinks do not disclose bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "security: corrupted stored bytes fail download integrity instead of being served",
+      "status": "PASS"
+    },
+    {
+      "name": "security: code expiry is checked after an in-flight verification body completes",
+      "status": "PASS"
+    },
+    {
+      "name": "server configuration is lab-only, loopback-only, and ignores proxy identity",
+      "status": "PASS"
+    },
+    {
+      "name": "guest bootstrap supplies a separate CSRF token and HttpOnly SameSite cookie",
+      "status": "PASS"
+    },
+    {
+      "name": "read endpoints reject foreign Origin and cross-site bootstrap without setting cookies",
+      "status": "PASS"
+    },
+    {
+      "name": "mutations require the original session, exact origin, CSRF, and JSON",
+      "status": "PASS"
+    },
+    {
+      "name": "registration rejects real-domain email, missing consent, unexpected fields and malformed JSON",
+      "status": "PASS"
+    },
+    {
+      "name": "local challenge is bound to the guest cookie and is never part of request response",
+      "status": "PASS"
+    },
+    {
+      "name": "successful verification rotates guest session and assigns fixed server role",
+      "status": "PASS"
+    },
+    {
+      "name": "one-time challenge cannot replay after success and expires after ten minutes",
+      "status": "PASS"
+    },
+    {
+      "name": "five wrong attempts disable a challenge and resend is throttled",
+      "status": "PASS"
+    },
+    {
+      "name": "file save/read/download verifies bytes, neutral naming and owner deduplication",
+      "status": "PASS"
+    },
+    {
+      "name": "different users cannot read, download or delete each other files and cannot observe dedup",
+      "status": "PASS"
+    },
+    {
+      "name": "server file checks reject unsafe types, paths, encoding, marker, secrets and CSV formulas",
+      "status": "PASS"
+    },
+    {
+      "name": "file count quota is applied transactionally and deletions free quota",
+      "status": "PASS"
+    },
+    {
+      "name": "total byte quota and bounded request size prevent oversized storage",
+      "status": "PASS"
+    },
+    {
+      "name": "profile updates allow compact preference but reject role escalation",
+      "status": "PASS"
+    },
+    {
+      "name": "logout revokes old cookie and account deletion removes files and all sessions",
+      "status": "PASS"
+    },
+    {
+      "name": "account deletion requires exact confirmation and recent authentication",
+      "status": "PASS"
+    },
+    {
+      "name": "session expiry and clock rollback fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "events are owner scoped and exclude email, tokens and file contents",
+      "status": "PASS"
+    },
+    {
+      "name": "security headers are applied to API and errors without disclosing internals",
+      "status": "PASS"
+    },
+    {
+      "name": "static serving only exposes allowlisted files, blocks traversal and symlinks",
+      "status": "PASS"
+    },
+    {
+      "name": "SQLite persists owned files and hashed sessions across restart; raw OTP/session are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "request throttling is persisted and cannot be bypassed with another guest cookie",
+      "status": "PASS"
+    },
+    {
+      "name": "database refuses public directories and symlinked runtime paths",
+      "status": "PASS"
+    },
+    {
+      "name": "public sharing accepts explicit HTTPS domains and canonicalizes their spelling",
+      "status": "PASS"
+    },
+    {
+      "name": "blank, credentials, query, fragments, ambiguous paths and private addresses cannot become share targets",
+      "status": "PASS"
+    },
+    {
+      "name": "GitHub requires a repository URL and never implies OpenAI affiliation by default",
+      "status": "PASS"
+    },
+    {
+      "name": "payload projection excludes private context and does not invent a URL when config is blank",
+      "status": "PASS"
+    },
+    {
+      "name": "social intents encode only public URL and fixed text, including punctuation and non-Latin characters",
+      "status": "PASS"
+    },
+    {
+      "name": "helpfulness persists exactly one boolean value and verifies storage by reading back",
+      "status": "PASS"
+    },
+    {
+      "name": "clipboard success is reported only after fulfillment and rejection is not called copied",
+      "status": "PASS"
+    },
+    {
+      "name": "native sharing projects three safe fields and never claims delivery or publication",
+      "status": "PASS"
+    },
+    {
+      "name": "metadata plan replaces only explicit sharing fields and computes image under the chosen site path",
+      "status": "PASS"
+    },
+    {
+      "name": "actual current index can be configured on a copy with both URLs and absolute Open Graph metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "metadata rejects duplicate attributes and removes quoted-angle targets without leaving stale fragments",
+      "status": "PASS"
+    },
+    {
+      "name": "metadata tokenizer preserves comments, script text and quoted non-target content",
+      "status": "PASS"
+    },
+    {
+      "name": "metadata fails closed on abrupt comments and unsupported head parsing modes",
+      "status": "PASS"
+    },
+    {
+      "name": "CLI dry-run is read-only; confirmed writes affect only a temporary explicitly selected HTML file",
+      "status": "PASS"
+    },
+    {
+      "name": "UI with blank configuration exposes no social href and never uses private browser location or title",
+      "status": "PASS"
+    },
+    {
+      "name": "configured social and GitHub anchors carry safe target and referrer attributes",
+      "status": "PASS"
+    },
+    {
+      "name": "UI waits for clipboard resolution and copies exactly the public generic description",
+      "status": "PASS"
+    },
+    {
+      "name": "UI clipboard fallback selects a readonly manual field without claiming it was copied",
+      "status": "PASS"
+    },
+    {
+      "name": "UI helpful state is read back from the boolean preference for rendering and toggling",
+      "status": "PASS"
+    },
+    {
+      "name": "empty API state has no fabricated usage or spend",
+      "status": "PASS"
+    },
+    {
+      "name": "cached input is a subset of input and is never double counted",
+      "status": "PASS"
+    },
+    {
+      "name": "cache larger than input is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "absent tariff only invalidates a nonzero component",
+      "status": "PASS"
+    },
+    {
+      "name": "entirely cached input does not require the uncached input tariff",
+      "status": "PASS"
+    },
+    {
+      "name": "zero token usage has zero cost without any token rate",
+      "status": "PASS"
+    },
+    {
+      "name": "model rate changes do not reprice historical usage snapshots",
+      "status": "PASS"
+    },
+    {
+      "name": "missing snapshot does not fall back to current model pricing",
+      "status": "PASS"
+    },
+    {
+      "name": "mixed currency and nonfinite/negative rates are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "token counts and calls require safe nonnegative integers",
+      "status": "PASS"
+    },
+    {
+      "name": "one unknown cost preserves known subtotal but total cost remains unknown",
+      "status": "PASS"
+    },
+    {
+      "name": "kind filter separates manual, estimates, and synthetic records",
+      "status": "PASS"
+    },
+    {
+      "name": "grouped model and agent totals agree with the selected records",
+      "status": "PASS"
+    },
+    {
+      "name": "UI usage with assignment and recording snapshots validates",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid optional agent or recording snapshot is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "historical role snapshots preserve valid Unicode and spaced task names without merging",
+      "status": "PASS"
+    },
+    {
+      "name": "reassignment cannot rewrite historical agent grouping with an explicit snapshot",
+      "status": "PASS"
+    },
+    {
+      "name": "budget is nullable, nonnegative, and remaining amount can be negative",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit task/model references and duplicate identifiers are checked",
+      "status": "PASS"
+    },
+    {
+      "name": "confirmed metadata needs sources and dates; manual usage needs provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "strict telemetry shape excludes endpoints, keys, executable data, and broken dates",
+      "status": "PASS"
+    },
+    {
+      "name": "start/stop design timer is immutable and does not change usage or tasks",
+      "status": "PASS"
+    },
+    {
+      "name": "only one timer may run and stopping twice does not add duration",
+      "status": "PASS"
+    },
+    {
+      "name": "timer import rejects multiple active sessions or falsified duration",
+      "status": "PASS"
+    },
+    {
+      "name": "clock rollback is clamped to zero and never creates negative time",
+      "status": "PASS"
+    },
+    {
+      "name": "stopped and ongoing design sessions sum without counting stopped sessions twice",
+      "status": "PASS"
+    }
+  ]
+}

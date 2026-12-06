@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="HaLab — интерактивная лаборатория передачи задач между ИИ-агентами: роли, критерии приёмки, доказательства и проверка изменений на учебных примерах.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="HaLab — лаборатория передачи задач между ИИ-агентами">
+  <meta property="og:description" content="Исследуйте передачу задач, проверяйте границы агентов и воспроизводите результаты. Открытый код, 12 языков, только синтетические данные.">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HaLab — лаборатория передачи задач между ИИ-агентами">
+  <meta name="twitter:description" content="Исследуйте передачу задач, проверяйте границы агентов и воспроизводите результаты. Открытый код, 12 языков, только синтетические данные.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>HaLab — лаборатория передачи задач между ИИ-агентами · AthenOS</title>
+  <link rel="icon" href="./athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./access.css">
+  <link rel="stylesheet" href="./files.css">
+  <script type="module" src="./app.mjs"></script>
+
+
+
+
+
+
+<!-- athenos-root-seo:start -->
+  <script type="application/ld+json" id="athenos-site-schema">{"@context":"https://schema.org","@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab","inLanguage":["ru","en","es","pt","fr","de","it","zh-Hans","ja","ko","ar","hi"]}</script>
+<!-- athenos-root-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <canvas id="matrix-rain" aria-hidden="true"></canvas>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="AthenOS Handoff Lab — обзор"><img class="brand-asset" src="./athenos-mark.png" alt="" width="48" height="48"><span><strong>ATHEN<span>OS</span></strong><small>HANDOFF LAB</small></span></a>
+      <div class="workspace-label"><span class="live-dot"></span> ИССЛЕДОВАТЕЛЬСКИЙ КОНТУР</div>
+      <nav id="navigation" aria-label="Основные разделы"></nav>
+      <div class="sidebar-bottom">
+        <div class="boundary-mark"><span id="shield-icon"></span><span>DESIGN ONLY<small>Реальные системы не подключены</small></span></div>
+        <div class="sidebar-meta"><span>HERMES CORE</span><span>ATHENOS PREVIEW</span></div>
+        <button class="sidebar-policy" data-action="page" data-page="boundaries">Границы эксперимента</button>
+        <button class="identity identity-link" data-action="page" data-page="access"><span class="avatar">D</span><span>Демо-пользователь<small>Личный кабинет</small></span><span data-icon="chevron"></span></button>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false"></button>
+        <div class="breadcrumb"><span>ATHENOS</span><span class="slash">/</span><span id="crumb">Обзор</span></div>
+        <div class="top-clock"><span data-clock>—</span><small>Сценарий 2030 · UTC</small></div><div class="top-actions"><label class="language-picker"><span class="sr-only">Язык интерфейса</span><select id="language-select" aria-label="Язык интерфейса" translate="no"><option value="ru">Русский</option></select></label><button class="command-trigger" data-action="command" aria-label="Быстрый поиск, Ctrl K"><span data-icon="search"></span><span>Поиск</span><kbd>⌘ K</kbd></button><span class="mode-tag">DESIGN ONLY</span><button class="icon-button" id="motion-toggle" title="Переключить анимацию" aria-label="Выключить цифровой дождь" aria-pressed="true"></button><button class="button secondary compact" data-action="export-json" aria-label="Экспорт JSON"><span data-icon="download"></span><span class="optional-label">Экспорт JSON</span></button><button class="button primary compact" data-action="new-task" aria-label="Новая задача"><span data-icon="plus"></span><span class="new-task-label">Новая задача</span></button></div>
+      </header>
+      <div class="storage-strip"><span id="storage-status"><span class="live-dot"></span>Проверка локального хранения…</span><span>Все передачи — симуляция <span class="separator">·</span> Страж: реальная проверка не выполнена</span></div>
+      <main id="main" tabindex="-1"><section class="page-head"><div><h1>Лаборатория передачи задач между ИИ-агентами</h1><p>HaLab помогает исследовать роли, условия передачи и доказательства выполнения на вымышленных примерах. Интерактивный интерфейс загружается с помощью JavaScript.</p><p><a href="./about/" data-public-doc="about">Для чего нужен HaLab</a> · <a href="./guide/" data-public-doc="guide">Как проверить первую передачу задачи</a></p></div></section><noscript><p>JavaScript отключён. Описание и учебное руководство доступны по ссылкам выше без JavaScript.</p></noscript></main>
+      <footer class="footer"><span>ATHENOS <span class="muted">/</span> HANDOFF LAB <span class="muted">·</span> v3.0</span><span>Изменения хранятся в этом браузере. Для переноса используйте JSON.</span><span><a href="./about/" data-public-doc="about">О HaLab</a> · <a href="./guide/" data-public-doc="guide">Руководство</a></span><span>Сценарий 2030 · UTC</span></footer>
+    </div>
+  </div>
+  <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title"></dialog>
+  <dialog id="small-dialog" class="small-dialog" aria-labelledby="small-dialog-title"></dialog>
+  <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title"></dialog>
+  <dialog id="discard-dialog" class="small-dialog discard-dialog" aria-labelledby="discard-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+</body>
+</html>

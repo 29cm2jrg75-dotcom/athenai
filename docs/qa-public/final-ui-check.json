@@ -1,0 +1,41 @@
+{
+  "metrics": [
+    {
+      "font": "23.5195px",
+      "scroll": 157,
+      "text": "081 завершено в модели",
+      "width": 157
+    },
+    {
+      "font": "23.5195px",
+      "scroll": 157,
+      "text": "4/16",
+      "width": 157
+    },
+    {
+      "font": "23.5195px",
+      "scroll": 157,
+      "text": "02:20:00",
+      "width": 157
+    },
+    {
+      "font": "23.5195px",
+      "scroll": 157,
+      "text": "73 300 000",
+      "width": 157
+    },
+    {
+      "font": "23.5219px",
+      "scroll": 157,
+      "text": "417,70 $",
+      "width": 157
+    }
+  ],
+  "pause": {
+    "bodyPaused": true,
+    "core": null,
+    "rain": "off",
+    "toggle": "false"
+  },
+  "appErrors": []
+}

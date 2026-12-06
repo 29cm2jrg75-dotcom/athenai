@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "self-hosting-request-template",
+  "synthetic": true,
+  "created_at": "2030-01-15T12:40:01.000Z",
+  "request_submitted": false,
+  "hosting_changes_performed": false,
+  "example_domain": "demo.example.test",
+  "source_license": "MIT for original project code; third-party rights excluded",
+  "requested_scope": {
+    "static_site": true,
+    "local_server_prototype": true,
+    "real_email_registration": "real delivery and identity verification are not configured",
+    "persistent_file_storage": "local SQLite prototype; target hosting and production review required",
+    "external_integrations": false
+  },
+  "confirmed": [
+    "Source archive and development instructions are included.",
+    "Static demo uses only synthetic operational fixtures.",
+    "Demo access does not authenticate real identities or authorize server requests."
+  ],
+  "unknown": [
+    "Hosting provider and region",
+    "Domain ownership and DNS permissions",
+    "Identity and email provider",
+    "Data retention, backup, quotas and incident handling",
+    "Server-side authorization and isolation"
+  ],
+  "acceptance_criteria": [
+    "Review exact source version and archive contents",
+    "Test HTTPS and CSP on the target origin",
+    "Review data/privacy policy and operator contact before real sign-up",
+    "Test session expiry, replay prevention, logout and authorization on every server route",
+    "Keep uploaded objects outside executable web paths; enforce per-user access and limits",
+    "Obtain explicit approval for deployment and DNS changes"
+  ]
+}

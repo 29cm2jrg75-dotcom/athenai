@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-05T18:51:10.336Z",
+  "public_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/",
+  "method": "Anonymous bounded HTTP GET; no cookies or credentials",
+  "scope": "HTTP metadata checks only",
+  "existing_guardian_review": "unknown",
+  "search_index_status": "unknown",
+  "traffic_metrics": "not_collected",
+  "pages": [
+    {
+      "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/",
+      "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "public, max-age=0, must-revalidate"
+      },
+      "bytes": 9048,
+      "metadata": {
+        "title": "HaLab — лаборатория передачи задач между ИИ-агентами · AthenOS",
+        "description": [
+          "HaLab — интерактивная лаборатория передачи задач между ИИ-агентами: роли, критерии приёмки, доказательства и проверка изменений на учебных примерах."
+        ],
+        "html_language": "ru",
+        "canonical": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"
+        ],
+        "alternates": [],
+        "robots": [],
+        "h1_count": 1,
+        "open_graph_url": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"
+        ],
+        "csp_meta": [
+          "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        ]
+      },
+      "checks": [
+        {
+          "id": "http_200",
+          "status": "PASS"
+        },
+        {
+          "id": "html_content_type",
+          "status": "PASS"
+        },
+        {
+          "id": "title_present",
+          "status": "PASS"
+        },
+        {
+          "id": "one_description",
+          "status": "PASS"
+        },
+        {
+          "id": "one_h1",
+          "status": "PASS"
+        },
+        {
+          "id": "html_language_present",
+          "status": "PASS"
+        },
+        {
+          "id": "canonical_self",
+          "status": "PASS"
+        },
+        {
+          "id": "open_graph_url_self",
+          "status": "PASS"
+        },
+        {
+          "id": "no_noindex_directive",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/about/",
+      "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/about/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "public, max-age=0, must-revalidate"
+      },
+      "bytes": 11431,
+      "metadata": {
+        "title": "Для чего нужен HaLab — лаборатория передачи задач ИИ-агентам",
+        "description": [
+          "Для чего нужен HaLab: изучение передачи задач между ИИ-агентами, проверка условий и подтверждений, обучение и прототипирование процессов."
+        ],
+        "html_language": "ru",
+        "canonical": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/about/"
+        ],
+        "alternates": [],
+        "robots": [],
+        "h1_count": 1,
+        "open_graph_url": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/about/"
+        ],
+        "csp_meta": [
+          "default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        ]
+      },
+      "checks": [
+        {
+          "id": "http_200",
+          "status": "PASS"
+        },
+        {
+          "id": "html_content_type",
+          "status": "PASS"
+        },
+        {
+          "id": "title_present",
+          "status": "PASS"
+        },
+        {
+          "id": "one_description",
+          "status": "PASS"
+        },
+        {
+          "id": "one_h1",
+          "status": "PASS"
+        },
+        {
+          "id": "html_language_present",
+          "status": "PASS"
+        },
+        {
+          "id": "canonical_self",
+          "status": "PASS"
+        },
+        {
+          "id": "open_graph_url_self",
+          "status": "PASS"
+        },
+        {
+          "id": "no_noindex_directive",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/",
+      "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "public, max-age=0, must-revalidate"
+      },
+      "bytes": 10064,
+      "metadata": {
+        "title": "Как проверить передачу задачи между ИИ-агентами — руководство HaLab",
+        "description": [
+          "Учебный сценарий HaLab: откройте карточку, проверьте условия передачи задачи, сравните изменения и разберите подтверждения выполнения."
+        ],
+        "html_language": "ru",
+        "canonical": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/"
+        ],
+        "alternates": [],
+        "robots": [],
+        "h1_count": 1,
+        "open_graph_url": [
+          "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/"
+        ],
+        "csp_meta": [
+          "default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        ]
+      },
+      "checks": [
+        {
+          "id": "http_200",
+          "status": "PASS"
+        },
+        {
+          "id": "html_content_type",
+          "status": "PASS"
+        },
+        {
+          "id": "title_present",
+          "status": "PASS"
+        },
+        {
+          "id": "one_description",
+          "status": "PASS"
+        },
+        {
+          "id": "one_h1",
+          "status": "PASS"
+        },
+        {
+          "id": "html_language_present",
+          "status": "PASS"
+        },
+        {
+          "id": "canonical_self",
+          "status": "PASS"
+        },
+        {
+          "id": "open_graph_url_self",
+          "status": "PASS"
+        },
+        {
+          "id": "no_noindex_directive",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "robots_http_200",
+      "status": "PASS"
+    },
+    {
+      "id": "robots_text_content",
+      "status": "PASS"
+    },
+    {
+      "id": "robots_sitemap_declared",
+      "status": "PASS"
+    },
+    {
+      "id": "robots_no_universal_block",
+      "status": "PASS"
+    },
+    {
+      "id": "sitemap_http_200",
+      "status": "PASS"
+    },
+    {
+      "id": "sitemap_xml_content",
+      "status": "PASS"
+    },
+    {
+      "id": "page_titles_unique",
+      "status": "PASS"
+    },
+    {
+      "id": "missing_page_returns_404_or_410",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "No search-engine index, ranking, accessibility, runtime behavior or security certification is implied.",
+    "URL validation is structural; this CLI is for the operator-owned domain and is not an SSRF-safe server API.",
+    "Robots evaluation detects a universal root block only; crawler-specific policy remains a separate check."
+  ],
+  "robots": {
+    "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/robots.txt",
+    "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/robots.txt",
+    "status": 200,
+    "headers": {
+      "content-type": "text/plain",
+      "cache-control": "public, max-age=0, must-revalidate"
+    },
+    "bytes": 118,
+    "evaluation": {
+      "sitemap_declared": true,
+      "universal_block": false,
+      "scope": "Basic universal Disallow:/ detection; not a full crawler-specific robots evaluator."
+    }
+  },
+  "sitemap": {
+    "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/sitemap.xml",
+    "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/sitemap.xml",
+    "status": 200,
+    "headers": {
+      "content-type": "text/xml",
+      "cache-control": "public, max-age=0, must-revalidate"
+    },
+    "bytes": 416,
+    "urls": [
+      "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/",
+      "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/about/",
+      "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/"
+    ]
+  },
+  "missing_page": {
+    "requested_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/__halab_missing_page_probe__",
+    "final_url": "https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/__halab_missing_page_probe__",
+    "status": 404,
+    "headers": {},
+    "bytes": 0
+  },
+  "summary": {
+    "pages": 3,
+    "checks": 35,
+    "passed": 35,
+    "failed": 0
+  },
+  "result": "PASS"
+}

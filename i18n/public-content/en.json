@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "subtitle": "HaLab · agent handoff laboratory",
+    "skip": "Skip to content",
+    "nav": "Site sections",
+    "lab": "Laboratory",
+    "about": "About HaLab",
+    "guide": "First scenario",
+    "language": "Choose a language",
+    "contents": "On this page",
+    "openLab": "Open the laboratory",
+    "download": "Download source code",
+    "devGuide": "Developer guide",
+    "license": "MIT licence",
+    "downloadsLanguageNote": "The source archive includes code and tests. The developer guide is in Russian.",
+    "footer": "HaLab is an independent AthenOS demonstration project created with AI assistance. It is not an OpenAI product and does not claim OpenAI endorsement.",
+    "offlineTitle": "AthenOS · HaLab — offline guide",
+    "offlineReturnTitle": "Return to the laboratory",
+    "offlineReturnHint": "This guide opened in a separate tab. Return to the original laboratory tab to continue. Changes in the laboratory are stored in that browser."
+  },
+  "about": {
+    "title": "What HaLab does — an AI agent handoff laboratory",
+    "description": "Explore task handoffs between AI agents: roles, permissions, evidence, revisions and acceptance criteria in an editable synthetic laboratory.",
+    "eyebrow": "An interactive learning laboratory",
+    "heading": "Make agent handoffs understandable",
+    "intro": "HaLab helps you define who hands over a task, what the executor may do and what evidence is required before accepting a result. Edit fictional task cards and observe how the checks respond. The goal is a reviewable specification for future automation.",
+    "roleHeading": "Three responsibilities in a handoff",
+    "roles": [
+      [
+        "Source",
+        "Defines the task",
+        "Scope, permitted actions and acceptance criteria."
+      ],
+      [
+        "Executor",
+        "Prepares the result",
+        "An outcome and evidence tied to the current revision."
+      ],
+      [
+        "Guardian",
+        "Reviews the grounds",
+        "A separate reviewing role in the learning model."
+      ]
+    ],
+    "problemsHeading": "Problems you can investigate",
+    "problems": [
+      [
+        "An incomplete request",
+        "Specify the expected result, attachments and limits before modelling the transfer."
+      ],
+      [
+        "Changed requirements",
+        "Compare the current card with a baseline. Evidence for an earlier revision does not automatically validate a later one."
+      ],
+      [
+        "Premature completion",
+        "Check whether the result, current evidence and a separate review are actually present."
+      ],
+      [
+        "Retries and blockers",
+        "Inspect the simulated attempt history and find the condition preventing the next step."
+      ]
+    ],
+    "audienceHeading": "Who can use it",
+    "audience": "Developers can discuss the contract between agents. Teachers can build exercises in assigning and accepting work. Teams can turn a vague automation idea into explicit requirements without connecting working systems.",
+    "toolsHeading": "What the laboratory contains",
+    "tools": "A task registry and board, permissions, acceptance criteria, decision and blocker logs, a What if tool, baseline comparison and reproducible JSON verification packages. The interface and these public guides are available in twelve languages.",
+    "knowledgeHeading": "Facts and assumptions stay separate",
+    "knowledge": "Use confirmed for a checked fact, unknown for an unresolved question and tentative for an initial assumption. Record the source and the limits of the check. Finding no error is not proof that the whole system is safe.",
+    "boundaryHeading": "The boundary of this demonstration",
+    "boundary": "Built-in tasks, dates, token counts, costs and progress are synthetic. HaLab does not run real agents or call paid APIs, CRM or a remote relay. PASS refers to rules in the learning model; it does not certify real execution or system security.",
+    "storageHeading": "Where your changes go",
+    "storage": "Changes stay in your browser and can be exported as JSON. Use only fictional information: never enter personal data, API keys or work secrets. The demonstration sign-in form does not create a real account or protect data with a password.",
+    "analytics": "The application adds no third-party analytics script or public visitor counter. The hosting platform may measure visits under its own rules; those measurements are separate from the fictional agent metrics.",
+    "reuseHeading": "Adapt it to your own project",
+    "reuse": "Download and edit the source. It includes the interface, tests, instructions and a separate server prototype. That prototype does not run on this page and needs its own assessment before real registration, email delivery or production use.",
+    "compatibility": "Compatibility with Hermes Core and AthenOS Preview remains a separate question. Apple Silicon, macOS 15+, HTTPS relay, device registration and SQLite requirements from the source materials require independent compatibility and security checks.",
+    "guideLink": "Work through the first handoff scenario"
+  },
+  "guide": {
+    "title": "How to check an AI agent handoff — HaLab guide",
+    "description": "A practical HaLab exercise: review task scope and permissions, challenge the evidence, compare revisions and explain PASS or FAIL.",
+    "eyebrow": "Your first exercise",
+    "heading": "Check an agent handoff step by step",
+    "intro": "In this exercise you investigate why a task status must follow its conditions and evidence. Everything happens on fictional examples. The laboratory does not contact real agents or carry out the task itself.",
+    "stepsHeading": "A review you can reproduce",
+    "steps": [
+      [
+        "Choose a task card",
+        "Identify the source, executor, scope and acceptance criteria. Describe the expected result in your own words before running a check."
+      ],
+      [
+        "Inspect the handoff",
+        "Look at permitted and blocked actions, attachments and the confidence assigned to input information. If the check blocks the transfer, read its stated reason."
+      ],
+      [
+        "Try What if",
+        "Select a scenario that changes evidence or review conditions. The tool checks a copy of the card, preserving the original. Compare the before and after results."
+      ],
+      [
+        "Compare revisions",
+        "Save a baseline, edit a fictional card, then open the comparison. Decide which earlier confirmations must be reviewed again after the change."
+      ],
+      [
+        "Review completion",
+        "Look for a substantive result, evidence for the current revision and a separate Guardian review. A status label alone is insufficient grounds for acceptance."
+      ],
+      [
+        "Export a verification package",
+        "Download the JSON package and load it into the verification tool to recompute the checks. A reproducible result does not identify or authenticate its author."
+      ]
+    ],
+    "exampleHeading": "A team discussion example",
+    "example": "An architect asks a fictional executor for a specification, then changes the required output format. Which revision now applies? Which requirement does the existing evidence support? What must the Guardian examine again? Answer from the card and history, then compare your reasoning with the model.",
+    "verdictHeading": "What PASS and FAIL mean",
+    "verdict": "PASS means that the conditions of the selected check hold in the learning data. FAIL means that at least one does not. Transfer and completion have different conditions: permission to proceed is not acceptance of the final result.",
+    "integrity": "A package with a correct checksum can contain FAIL. Package integrity and task success answer different questions. If a package is rejected, read the reason and do not treat its contents as verified.",
+    "resultHeading": "The useful outcome",
+    "result": "You should be able to explain who owns the task, which condition blocks progress and what evidence would justify the next step. Use that explanation as a draft specification. The exercise does not promise measured savings or error-free real agents.",
+    "limits": "Use fictional details only. Scenario dates, budgets and prices are examples. Browser data is not shared with other visitors. Real registration, message delivery and working integrations are absent.",
+    "aboutLink": "Explore the capabilities and limits of HaLab"
+  }
+}

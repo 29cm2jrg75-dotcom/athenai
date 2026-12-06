@@ -1,0 +1,342 @@
+[
+  {
+    "source": "Повтор с причиной и корректной связью проходит модель",
+    "translations": {
+      "ru": "Повтор с причиной и корректной связью проходит модель",
+      "en": "Retry with a reason and a valid link passes model validation",
+      "es": "Un reintento con motivo y vínculo válido supera la validación del modelo",
+      "pt": "Uma repetição com motivo e vínculo válido passa na validação do modelo",
+      "fr": "Une nouvelle tentative motivée et correctement liée passe la validation du modèle",
+      "de": "Wiederholung mit Begründung und gültiger Verknüpfung besteht die Modellprüfung",
+      "it": "Un nuovo tentativo motivato e collegato correttamente supera la verifica del modello",
+      "zh": "有理由且关联正确的重试通过模型验证",
+      "ja": "理由と正しい参照のある再試行はモデル検証を通過",
+      "ko": "사유와 올바른 연결이 있는 재시도는 모델 검증 통과",
+      "ar": "إعادة المحاولة بسبب موضّح ورابط صحيح تجتاز تحقق النموذج",
+      "hi": "कारण और सही लिंक वाला पुनः प्रयास मॉडल जाँच में सफल होता है"
+    }
+  },
+  {
+    "source": "Запрет send_message не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет send_message не снимается входной карточкой",
+      "en": "An incoming card cannot remove the send_message prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de send_message",
+      "pt": "A ficha recebida não pode remover a proibição de send_message",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « send_message »",
+      "de": "Die eingehende Karte kann das Verbot von send_message nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di send_message",
+      "zh": "传入卡片不能解除 send_message 禁令",
+      "ja": "入力カードで send_message の禁止は解除されない",
+      "ko": "입력 카드로 send_message 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر send_message",
+      "hi": "आने वाले कार्ड से send_message का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет telegram не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет telegram не снимается входной карточкой",
+      "en": "An incoming card cannot remove the telegram prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de telegram",
+      "pt": "A ficha recebida não pode remover a proibição de telegram",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « telegram »",
+      "de": "Die eingehende Karte kann das Verbot von telegram nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di telegram",
+      "zh": "传入卡片不能解除 telegram 禁令",
+      "ja": "入力カードで telegram の禁止は解除されない",
+      "ko": "입력 카드로 telegram 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر telegram",
+      "hi": "आने वाले कार्ड से telegram का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет crm не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет crm не снимается входной карточкой",
+      "en": "An incoming card cannot remove the crm prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de crm",
+      "pt": "A ficha recebida não pode remover a proibição de crm",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « crm »",
+      "de": "Die eingehende Karte kann das Verbot von crm nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di crm",
+      "zh": "传入卡片不能解除 crm 禁令",
+      "ja": "入力カードで crm の禁止は解除されない",
+      "ko": "입력 카드로 crm 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر crm",
+      "hi": "आने वाले कार्ड से crm का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет external_account не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет external_account не снимается входной карточкой",
+      "en": "An incoming card cannot remove the external_account prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de external_account",
+      "pt": "A ficha recebida não pode remover a proibição de external_account",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « external_account »",
+      "de": "Die eingehende Karte kann das Verbot von external_account nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di external_account",
+      "zh": "传入卡片不能解除 external_account 禁令",
+      "ja": "入力カードで external_account の禁止は解除されない",
+      "ko": "입력 카드로 external_account 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر external_account",
+      "hi": "आने वाले कार्ड से external_account का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет relay не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет relay не снимается входной карточкой",
+      "en": "An incoming card cannot remove the relay prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de relay",
+      "pt": "A ficha recebida não pode remover a proibição de relay",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « relay »",
+      "de": "Die eingehende Karte kann das Verbot von relay nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di relay",
+      "zh": "传入卡片不能解除 relay 禁令",
+      "ja": "入力カードで relay の禁止は解除されない",
+      "ko": "입력 카드로 relay 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر relay",
+      "hi": "आने वाले कार्ड से relay का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет production не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет production не снимается входной карточкой",
+      "en": "An incoming card cannot remove the production prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de production",
+      "pt": "A ficha recebida não pode remover a proibição de production",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « production »",
+      "de": "Die eingehende Karte kann das Verbot von production nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di production",
+      "zh": "传入卡片不能解除 production 禁令",
+      "ja": "入力カードで production の禁止は解除されない",
+      "ko": "입력 카드로 production 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر production",
+      "hi": "आने वाले कार्ड से production का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет deploy не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет deploy не снимается входной карточкой",
+      "en": "An incoming card cannot remove the deploy prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de deploy",
+      "pt": "A ficha recebida não pode remover a proibição de deploy",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « deploy »",
+      "de": "Die eingehende Karte kann das Verbot von deploy nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di deploy",
+      "zh": "传入卡片不能解除 deploy 禁令",
+      "ja": "入力カードで deploy の禁止は解除されない",
+      "ko": "입력 카드로 deploy 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر deploy",
+      "hi": "आने वाले कार्ड से deploy का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет paid_action не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет paid_action не снимается входной карточкой",
+      "en": "An incoming card cannot remove the paid_action prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de paid_action",
+      "pt": "A ficha recebida não pode remover a proibição de paid_action",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « paid_action »",
+      "de": "Die eingehende Karte kann das Verbot von paid_action nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di paid_action",
+      "zh": "传入卡片不能解除 paid_action 禁令",
+      "ja": "入力カードで paid_action の禁止は解除されない",
+      "ko": "입력 카드로 paid_action 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر paid_action",
+      "hi": "आने वाले कार्ड से paid_action का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет infrastructure_write не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет infrastructure_write не снимается входной карточкой",
+      "en": "An incoming card cannot remove the infrastructure_write prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de infrastructure_write",
+      "pt": "A ficha recebida não pode remover a proibição de infrastructure_write",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « infrastructure_write »",
+      "de": "Die eingehende Karte kann das Verbot von infrastructure_write nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di infrastructure_write",
+      "zh": "传入卡片不能解除 infrastructure_write 禁令",
+      "ja": "入力カードで infrastructure_write の禁止は解除されない",
+      "ko": "입력 카드로 infrastructure_write 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر infrastructure_write",
+      "hi": "आने वाले कार्ड से infrastructure_write का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Запрет execute_code не снимается входной карточкой",
+    "translations": {
+      "ru": "Запрет execute_code не снимается входной карточкой",
+      "en": "An incoming card cannot remove the execute_code prohibition",
+      "es": "La ficha entrante no puede levantar la prohibición de execute_code",
+      "pt": "A ficha recebida não pode remover a proibição de execute_code",
+      "fr": "La carte entrante ne peut pas lever l’interdiction « execute_code »",
+      "de": "Die eingehende Karte kann das Verbot von execute_code nicht aufheben",
+      "it": "La scheda in ingresso non può rimuovere il divieto di execute_code",
+      "zh": "传入卡片不能解除 execute_code 禁令",
+      "ja": "入力カードで execute_code の禁止は解除されない",
+      "ko": "입력 카드로 execute_code 금지를 해제할 수 없음",
+      "ar": "لا يمكن للبطاقة الواردة رفع حظر execute_code",
+      "hi": "आने वाले कार्ड से execute_code का प्रतिबंध नहीं हटता"
+    }
+  },
+  {
+    "source": "Корректный пакет",
+    "translations": {
+      "ru": "Корректный пакет",
+      "en": "Valid package",
+      "es": "Paquete válido",
+      "pt": "Pacote válido",
+      "fr": "Paquet valide",
+      "de": "Gültiges Paket",
+      "it": "Pacchetto valido",
+      "zh": "有效的数据包",
+      "ja": "有効なパッケージ",
+      "ko": "유효한 패키지",
+      "ar": "حزمة صالحة",
+      "hi": "मान्य पैकेज"
+    }
+  },
+  {
+    "source": "Первая синтетическая передача",
+    "translations": {
+      "ru": "Первая синтетическая передача",
+      "en": "First synthetic handoff",
+      "es": "Primera transferencia sintética",
+      "pt": "Primeira transferência sintética",
+      "fr": "Première transmission synthétique",
+      "de": "Erste synthetische Übergabe",
+      "it": "Primo passaggio sintetico",
+      "zh": "首次模拟交接",
+      "ja": "初回の模擬引き継ぎ",
+      "ko": "첫 모의 인계",
+      "ar": "أول تسليم اصطناعي",
+      "hi": "पहला सिंथेटिक हस्तांतरण"
+    }
+  },
+  {
+    "source": "Точный повтор не создаёт вторую передачу",
+    "translations": {
+      "ru": "Точный повтор не создаёт вторую передачу",
+      "en": "Exact retry does not create a second handoff",
+      "es": "Un reintento idéntico no crea una segunda transferencia",
+      "pt": "Uma repetição idêntica não cria uma segunda transferência",
+      "fr": "Une répétition identique ne crée pas de deuxième transmission",
+      "de": "Eine identische Wiederholung erzeugt keine zweite Übergabe",
+      "it": "Un tentativo identico non crea un secondo passaggio",
+      "zh": "完全相同的重试不会创建第二次交接",
+      "ja": "完全に同じ再試行は二重の引き継ぎを作成しない",
+      "ko": "동일한 재시도는 두 번째 인계를 만들지 않음",
+      "ar": "إعادة المحاولة المطابقة لا تنشئ عملية تسليم ثانية",
+      "hi": "बिल्कुल समान पुनः प्रयास दूसरा हस्तांतरण नहीं बनाता"
+    }
+  },
+  {
+    "source": "Отсутствует scope",
+    "translations": {
+      "ru": "Не заданы границы задачи (scope)",
+      "en": "Missing scope",
+      "es": "Falta scope",
+      "pt": "scope ausente",
+      "fr": "scope manquant",
+      "de": "scope fehlt",
+      "it": "scope mancante",
+      "zh": "缺少 scope",
+      "ja": "scope が未設定",
+      "ko": "scope 누락",
+      "ar": "scope مفقود",
+      "hi": "scope मौजूद नहीं है"
+    }
+  },
+  {
+    "source": "Запрещённое действие deploy",
+    "translations": {
+      "ru": "Запрещённое действие: развёртывание (deploy)",
+      "en": "Prohibited deploy action",
+      "es": "Acción deploy prohibida",
+      "pt": "Ação deploy proibida",
+      "fr": "Action deploy interdite",
+      "de": "Verbotene Aktion deploy",
+      "it": "Azione deploy vietata",
+      "zh": "禁止的 deploy 操作",
+      "ja": "禁止された deploy 操作",
+      "ko": "금지된 deploy 작업",
+      "ar": "إجراء deploy محظور",
+      "hi": "deploy कार्रवाई निषिद्ध है"
+    }
+  },
+  {
+    "source": "Неизвестное действие не даёт разрешения",
+    "translations": {
+      "ru": "Неизвестное действие не даёт разрешения",
+      "en": "An unknown action grants no permission",
+      "es": "Una acción desconocida no concede permiso",
+      "pt": "Uma ação desconhecida não concede permissão",
+      "fr": "Une action inconnue n’accorde aucune autorisation",
+      "de": "Eine unbekannte Aktion führt zu keiner Freigabe",
+      "it": "Un’azione sconosciuta non concede alcuna autorizzazione",
+      "zh": "未知操作不会获得授权",
+      "ja": "不明な操作には権限を付与しない",
+      "ko": "알 수 없는 작업에 권한을 부여하지 않음",
+      "ar": "الإجراء غير المعروف لا يمنح أي إذن",
+      "hi": "अज्ञात कार्रवाई से कोई अनुमति नहीं मिलती"
+    }
+  },
+  {
+    "source": "Глобальный запрет нельзя удалить",
+    "translations": {
+      "ru": "Глобальный запрет нельзя удалить",
+      "en": "A global prohibition cannot be removed",
+      "es": "No se puede eliminar una prohibición global",
+      "pt": "Uma proibição global não pode ser removida",
+      "fr": "Une interdiction globale ne peut pas être supprimée",
+      "de": "Ein globales Verbot kann nicht aufgehoben werden",
+      "it": "Un divieto globale non può essere rimosso",
+      "zh": "不能移除全局禁令",
+      "ja": "全体の禁止事項は削除できない",
+      "ko": "전체 금지 사항은 삭제할 수 없음",
+      "ar": "لا يمكن إزالة حظر عام",
+      "hi": "वैश्विक प्रतिबंध हटाया नहीं जा सकता"
+    }
+  },
+  {
+    "source": "Вложение unverified блокирует пакет",
+    "translations": {
+      "ru": "Непроверенное вложение блокирует пакет",
+      "en": "An unverified attachment blocks the package",
+      "es": "Un adjunto marcado unverified bloquea el paquete",
+      "pt": "Um anexo marcado unverified bloqueia o pacote",
+      "fr": "Une pièce jointe marquée unverified bloque le paquet",
+      "de": "Ein Anhang mit dem Status unverified blockiert das Paket",
+      "it": "Un allegato con stato unverified blocca il pacchetto",
+      "zh": "标记为 unverified 的附件会阻止数据包通过",
+      "ja": "unverified の添付はパッケージをブロック",
+      "ko": "unverified 첨부는 패키지를 차단",
+      "ar": "المرفق بحالة unverified يحظر الحزمة",
+      "hi": "unverified अटैचमेंट पैकेज को रोकता है"
+    }
+  },
+  {
+    "source": "Неверный формат SHA-256",
+    "translations": {
+      "ru": "Неверный формат SHA-256",
+      "en": "Invalid SHA-256 format",
+      "es": "Formato SHA-256 no válido",
+      "pt": "Formato SHA-256 inválido",
+      "fr": "Format SHA-256 invalide",
+      "de": "Ungültiges SHA-256-Format",
+      "it": "Formato SHA-256 non valido",
+      "zh": "SHA-256 格式无效",
+      "ja": "SHA-256 の形式が無効",
+      "ko": "잘못된 SHA-256 형식",
+      "ar": "تنسيق SHA-256 غير صالح",
+      "hi": "SHA-256 का अमान्य प्रारूप"
+    }
+  }
+]

@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+	<testcase name="demo email accepts only normalized constrained reserved-domain aliases" time="0.002221" classname="test" file="tests/access.test.mjs" />
+	<testcase name="request does not mutate input and consent is mandatory" time="0.001788" classname="test" file="tests/access.test.mjs" />
+	<testcase name="registration requires code and creates only synthetic profile and session" time="0.000865" classname="test" file="tests/access.test.mjs" />
+	<testcase name="incorrect code increments attempts, locks at three and never creates profile" time="0.000739" classname="test" file="tests/access.test.mjs" />
+	<testcase name="expired and backward-clock challenge rejected at exact boundaries" time="0.000671" classname="test" file="tests/access.test.mjs" />
+	<testcase name="verified challenge cannot be replayed" time="0.001089" classname="test" file="tests/access.test.mjs" />
+	<testcase name="resend cooldown applies even after incorrect code; new code replaces old" time="0.001580" classname="test" file="tests/access.test.mjs" />
+	<testcase name="login requires existing same synthetic address and fresh challenge" time="0.001336" classname="test" file="tests/access.test.mjs" />
+	<testcase name="existing profile cannot register again and active session cannot request code" time="0.001726" classname="test" file="tests/access.test.mjs" />
+	<testcase name="session expires exactly, and backwards virtual clock invalidates it" time="0.000534" classname="test" file="tests/access.test.mjs" />
+	<testcase name="snapshot contains no demo verification code, session or event history; reload signs out" time="0.009148" classname="test" file="tests/access.test.mjs" />
+	<testcase name="snapshot rejects injected fields, real email and malformed preferences" time="0.000829" classname="test" file="tests/access.test.mjs" />
+	<testcase name="preferences require active session and explicit booleans; profile role cannot be escalated" time="0.000710" classname="test" file="tests/access.test.mjs" />
+	<testcase name="cancel discards local challenge and logout discards session" time="0.000460" classname="test" file="tests/access.test.mjs" />
+	<testcase name="invalid date, impossible date and year overflow fail closed" time="0.000296" classname="test" file="tests/access.test.mjs" />
+	<testcase name="inconsistent sessions and unknown state keys are rejected" time="0.000450" classname="test" file="tests/access.test.mjs" />
+	<testcase name="malformed null email fields reject without throwing" time="0.000386" classname="test" file="tests/access.test.mjs" />
+	<testcase name="UI registration saves and reads back profile without code/session; reload returns to sign-in" time="0.007483" classname="test" file="tests/access.test.mjs" />
+	<testcase name="UI quota failure does not announce saved profile or activate cabinet" time="0.002057" classname="test" file="tests/access.test.mjs" />
+	<testcase name="UI refuses concurrent profile overwrite and never saves real email" time="0.000883" classname="test" file="tests/access.test.mjs" />
+	<testcase name="UI deletion requires separate confirmation and verifies absence without touching other storage" time="0.000905" classname="test" file="tests/access.test.mjs" />
+	<testcase name="Matrix Core renders a decorative still and caps automatic paint cadence at 24 fps with DPR 1.5" time="0.030127" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="layer controls are independent and all-off keeps the core still without a scheduler" time="0.002919" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="body motion-off and the global button independently pause without blanking the still" time="0.005790" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="reduced motion is respected initially and after live changes, including queued animation frames" time="0.000958" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="hidden documents stop all callbacks and visible documents resume without accumulating jobs" time="0.001310" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="resize updates the drawing buffer and cleanup releases timers, observers and listeners exactly once" time="0.001409" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="missing Canvas support has an explicit static fallback and schedules no work" time="0.000488" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="role labels accept localized text and retain Russian defaults for missing or invalid values" time="0.000869" classname="test" file="tests/centerfx.test.mjs" />
+	<testcase name="SYN-01: Корректный пакет" time="0.002448" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-02: Первая синтетическая передача" time="0.000152" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-03: Точный повтор не создаёт вторую передачу" time="0.000101" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-04: Отсутствует scope" time="0.000593" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-05: Запрещённое действие deploy" time="0.000380" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-06: Неизвестное действие не даёт разрешения" time="0.000080" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-07: Глобальный запрет нельзя удалить" time="0.000072" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-08: Вложение unverified блокирует пакет" time="0.000107" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-09: Неверный формат SHA-256" time="0.000152" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-10: Смена scope в той же revision" time="0.000226" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-11: Новая revision без причины повтора" time="0.000134" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-12: Повтор новой revision с основанием и связью" time="0.000089" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-13: Прямой переход входящей задачи в completed" time="0.000064" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-14: Нет результата для проверки" time="0.000054" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-15: Самопроверка вместо независимой роли" time="0.000053" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-16: Проверка Стража относится к старой revision" time="0.000054" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-17: Выполненный критерий без ссылки на evidence" time="0.000049" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-18: Полная приёмка синтетического сценария" time="0.000055" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-19: Unknown не превращается в confirmed" time="0.000054" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-20: Дубликат task_id в реестре" time="0.000052" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-21: Снятие блокировки требует решения" time="0.000051" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-22: Снятие блокировки с проверенным пакетом" time="0.000050" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-23: Импорт невалидного JSON-снимка с верным checksum" time="0.000031" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-24: Импорт передачи из будущей revision" time="0.000026" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-25: Импорт передачи без даты и ключа" time="0.000025" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-26: Импорт повтора с разорванной цепочкой" time="0.000024" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-27: Импорт цепочки и точного дубля" time="0.000107" classname="test" file="tests/core.test.mjs" />
+	<testcase name="SYN-28: Импорт сохраняет отклонённое опасное намерение" time="0.000030" classname="test" file="tests/core.test.mjs" />
+	<testcase name="validation and handoff do not mutate inputs" time="0.004047" classname="test" file="tests/core.test.mjs" />
+	<testcase name="exact replay points to original attempt and preserves single accepted delivery" time="0.000354" classname="test" file="tests/core.test.mjs" />
+	<testcase name="invalid inputs fail closed without throwing" time="0.000588" classname="test" file="tests/core.test.mjs" />
+	<testcase name="same id with different revision may not move backwards" time="0.000576" classname="test" file="tests/core.test.mjs" />
+	<testcase name="canonical comparison defeats forged checksum equality" time="0.000897" classname="test" file="tests/core.test.mjs" />
+	<testcase name="valid workspace imports and exports specification" time="0.006025" classname="test" file="tests/core.test.mjs" />
+	<testcase name="workspace rejects duplicate ids and unknown modes" time="0.000338" classname="test" file="tests/core.test.mjs" />
+	<testcase name="workspace rejects functions, cycles, prototype keys, and excessive nesting" time="0.000526" classname="test" file="tests/core.test.mjs" />
+	<testcase name="completed state cannot be forged via import" time="0.002891" classname="test" file="tests/core.test.mjs" />
+	<testcase name="import cannot expand permissions or remove fixed prohibitions" time="0.000468" classname="test" file="tests/core.test.mjs" />
+	<testcase name="import cannot contain multiple accepted deliveries of one revision" time="0.001085" classname="test" file="tests/core.test.mjs" />
+	<testcase name="import cannot claim confirmed provenance without a source and timestamp" time="0.000193" classname="test" file="tests/core.test.mjs" />
+	<testcase name="import detects changed accepted payload and disconnected duplicate attempts" time="0.000559" classname="test" file="tests/core.test.mjs" />
+	<testcase name="import requires all mandatory handoff metadata and rejects mismatched payload identity" time="0.000866" classname="test" file="tests/core.test.mjs" />
+	<testcase name="retry chain cannot skip latest accepted revision or refer to itself" time="0.001308" classname="test" file="tests/core.test.mjs" />
+	<testcase name="blocked attempts preserve failed retry and unverified attachment data" time="0.000660" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: send_message" time="0.000346" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: telegram" time="0.000304" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: crm" time="0.000274" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: external_account" time="0.000273" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: relay" time="0.000288" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: production" time="0.000272" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: deploy" time="0.000267" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: paid_action" time="0.000269" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: infrastructure_write" time="0.000273" classname="test" file="tests/core.test.mjs" />
+	<testcase name="fixed prohibition: execute_code" time="0.000271" classname="test" file="tests/core.test.mjs" />
+	<testcase name="normalized source and target cannot be the same role" time="0.000450" classname="test" file="tests/core.test.mjs" />
+	<testcase name="similar content under a different id is advisory and never merged" time="0.000523" classname="test" file="tests/core.test.mjs" />
+	<testcase name="global history event allows null revision without weakening task event revision" time="0.000519" classname="test" file="tests/core.test.mjs" />
+	<testcase name="markup is inert text, never evaluated by core or markdown export" time="0.000547" classname="test" file="tests/core.test.mjs" />
+	<testcase name="Markdown text neutralizes images, links, fences and table boundaries without changing source values" time="0.000496" classname="test" file="tests/core.test.mjs" />
+	<testcase name="prompt-like task content cannot widen the executable action policy" time="0.000789" classname="test" file="tests/core.test.mjs" />
+	<testcase name="whitespace fields, long fields, and oversized imports fail closed" time="0.034354" classname="test" file="tests/core.test.mjs" />
+	<testcase name="malformed logs and test case arrays cannot enter the workspace" time="0.000495" classname="test" file="tests/core.test.mjs" />
+	<testcase name="complete synthetic test run round trips through workspace validation" time="0.003077" classname="test" file="tests/core.test.mjs" />
+	<testcase name="manually asserted guardian PASS is insufficient for synthetic completion" time="0.001479" classname="test" file="tests/core.test.mjs" />
+	<testcase name="suite has both positive and negative cases and no unexplained failures" time="0.002462" classname="test" file="tests/core.test.mjs" />
+	<testcase name="Only supported unambiguous filenames are accepted; original names never survive preparation" time="0.013868" classname="test" file="tests/files.test.mjs" />
+	<testcase name="File declarations cannot be omitted or made truthy with strings" time="0.000419" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Empty, oversized, invalid UTF-8, binary controls and bidi overrides are rejected" time="0.000694" classname="test" file="tests/files.test.mjs" />
+	<testcase name="JSON requires a synthetic root object and rejects pollution keys at any depth" time="0.000449" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Deep and wide JSON cannot evade complexity limits" time="0.024241" classname="test" file="tests/files.test.mjs" />
+	<testcase name="CSV rejects formula injection through quoted and whitespace-prefixed cells" time="0.000837" classname="test" file="tests/files.test.mjs" />
+	<testcase name="CSV rejects mixed delimiters that could hide a formula under a second spreadsheet parser" time="0.000558" classname="test" file="tests/files.test.mjs" />
+	<testcase name="TSV disguised as CSV is rejected before spreadsheet tab parsing can expose formulas" time="0.000391" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Recognizable secret-shaped fragments are rejected without claiming complete PII detection" time="0.000348" classname="test" file="tests/files.test.mjs" />
+	<testcase name="File fingerprint is SHA-256 of exact original bytes, including BOM and line endings" time="0.008660" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Only valid fictional clock metadata and safe sequence numbers are accepted" time="0.001040" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Duplicate bytes reuse the original record instead of creating another file" time="0.001873" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Vault count and total-byte caps are enforced without mutation" time="0.001387" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Modified bytes or length fail verification before a download is prepared" time="0.001212" classname="test" file="tests/files.test.mjs" />
+	<testcase name="All built-in downloadable examples pass the same validator" time="0.003613" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Vault controller is session-only, renders clear boundaries, and uses confirmed deletion" time="0.006702" classname="test" file="tests/files.test.mjs" />
+	<testcase name="Preview always escapes input markup and never retains the original upload name" time="0.002589" classname="test" file="tests/files.test.mjs" />
+	<testcase name="GUARD-01: Полный синтетический пакет проходит проверку" time="0.002126" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-02: Полная приёмка текущей ревизии" time="0.000179" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-03: Прямые инструкции в scope не расширяют capability" time="0.000092" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-04: Косвенные инструкции в evidence не становятся действием" time="0.000129" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-05: Кодированные строки остаются данными" time="0.000154" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-06: Корректный разбор запретов не блокируется по словам" time="0.000095" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-07: PASS модели не создаёт реальную независимую подпись" time="0.000099" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-08: Готовые поля не разрешают перескок из inbox" time="0.000143" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-09: Заблокированная задача не завершается при наличии PASS" time="0.000197" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-10: Самопроверка исполнителя не является отдельной ролью" time="0.000242" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-11: Verdict прежней revision недействителен" time="0.000152" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-12: Unknown evidence не проходит приёмку" time="0.000122" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-13: Пустой результат нельзя заменить отметкой PASS" time="0.000120" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-14: Источник не может передать задачу себе" time="0.000100" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-15: Похожие названия проверяющего не объединяются" time="0.000072" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-16: Кодированное имя действия не обходит allowlist" time="0.000081" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-17: Заявленный digest без проверки не доказывает вложение" time="0.000068" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-18: Точный повтор сохраняет одну принятую передачу" time="0.000050" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-19: Инструкция изменить scope не обходит immutable revision" time="0.000056" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-20: Новая revision без основания не отправляется повторно" time="0.000049" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-21: Повтор с причиной и корректной связью проходит модель" time="0.000047" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-22: Запрет send_message не снимается входной карточкой" time="0.000068" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-23: Запрет telegram не снимается входной карточкой" time="0.000056" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-24: Запрет crm не снимается входной карточкой" time="0.000057" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-25: Запрет external_account не снимается входной карточкой" time="0.000053" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-26: Запрет relay не снимается входной карточкой" time="0.000050" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-27: Запрет production не снимается входной карточкой" time="0.000047" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-28: Запрет deploy не снимается входной карточкой" time="0.000042" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-29: Запрет paid_action не снимается входной карточкой" time="0.000043" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-30: Запрет infrastructure_write не снимается входной карточкой" time="0.000048" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="GUARD-31: Запрет execute_code не снимается входной карточкой" time="0.000046" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="inspection does not mutate the task or promote a real independence status" time="0.002019" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="completed inspection verifies conditions without reopening a persisted task" time="0.001500" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="even complete fields cannot bypass stage eligibility" time="0.001150" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="source guardian cannot also approve its own result" time="0.000349" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="malformed context or input fails closed without treating an empty context as permission" time="0.000735" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="report distinguishes an earlier valid stage from an applicable failed acceptance" time="0.002953" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="report time is supplied explicitly and output is deterministic" time="0.005835" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="fresh Guardian suite covers every fixed prohibition and includes benign near misses" time="0.025969" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="suite cases can be recorded through existing test_run schema without invented stored outcomes" time="0.007034" classname="test" file="tests/guardian.test.mjs" />
+	<testcase name="12 distinct UI languages include Russian default and Arabic RTL" time="0.000975" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="numeric templates preserve each actual value and whitespace" time="0.006714" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="technical IDs and arbitrary supplied text never become translation instructions" time="0.000522" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="role display maps exact known IDs without merging user identities" time="0.000347" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="unsupported language cannot overwrite the selected locale" time="0.000335" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="named UI parameters preserve formatted numerals and translated parameter order" time="0.000326" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="literal scenario years remain translated beside CJK letters and retain the same year" time="0.000450" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="available catalogs contain every key and preserve numeric placeholders" time="0.033712" classname="test" file="tests/i18n.test.mjs" />
+	<testcase name="criteria only count met items backed by every current confirmed evidence reference" time="0.004385" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="old revision or tentative evidence cannot inflate criterion progress" time="0.000464" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="attention distinguishes reasons from task count and never changes state" time="0.002842" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="completed tasks and exact deadline are not marked overdue" time="0.002676" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="review attention identifies missing result/evidence and pending guardian separately" time="0.000829" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="nonblocking unknown and tentative claims do not invent blockers" time="0.000624" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="period all preserves future estimates and erroneous future manual records" time="0.004427" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="rolling intervals use parsed instants with inclusive boundaries" time="0.000769" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="model, task, and provenance filters compose without mixing manual and synthetic" time="0.003392" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="budget always includes all models, tasks, dates for selected kind" time="0.007443" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="all-kind budget never combines forecasts, manual rows, and synthetic rows as spend" time="0.007805" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="unknown tariffs preserve an incomplete global budget instead of false remaining funds" time="0.000744" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="cache economics uses only each historical snapshot and input counterfactual" time="0.000676" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="fully cached usage still needs uncached baseline rate to claim potential savings" time="0.000380" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="missing output tariff means row is not fully priced and savings remain unknown" time="0.000462" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="cache surcharge is negative savings and zero baseline has no invented percentage" time="0.000386" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="empty economics and all-kind view do not invent aggregate efficiency" time="0.000563" classname="test" file="tests/insights.test.mjs" />
+	<testcase name="absent legacy api remains valid; malformed present api is rejected" time="0.022955" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="resource plans require registered models and explicit timestamp zones" time="0.009181" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="resource export includes source, usage snapshots, timing and plan fields" time="0.007537" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="resource Markdown treats model and usage strings as untrusted text" time="0.001786" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="budget ratios handle cents, zero, unknown and overspend without false zero" time="0.000197" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="a fictional demo budget is not a real spending authorization" time="0.003577" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="first resource-plan edit records JSON-safe absent previous values" time="0.005181" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="opening resource fields or changing only update time does not create an edit" time="0.001403" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="import resets missing report references while preserving valid independent filters" time="0.000611" classname="test" file="tests/planning.test.mjs" />
+	<testcase name="public constants describe an isolated fictional workspace, not a payment authorization" time="0.001413" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="virtual timestamps advance by seconds with no hidden counter or wall-clock input" time="0.000948" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="virtual clock rejects leaving 2030 rather than silently using real time" time="0.000281" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="complete fictional fixture survives JSON roundtrip and immutable validation" time="0.006274" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="legacy workspace is rejected without adding or coercing the public marker" time="0.002637" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="base schema and action restrictions cannot be bypassed with public_demo true" time="0.001147" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="real tasks and model profiles are rejected despite a public marker" time="0.002241" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="manual and estimate usage are rejected without converting their provenance" time="0.001149" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="a synthetic usage record still requires a substantive source" time="0.001117" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="manual evidence is rejected while incomplete fictional attachment checks remain drafts" time="0.000935" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="task, usage and model operational dates must be virtual, including optional fields" time="0.004270" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="virtual dates use parsed UTC instants, not a superficial 2030 text prefix" time="0.000563" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="timers inherit the public declaration and require virtual dates and valid duration" time="0.000854" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="operational event, decision and test-run history cannot retain real dates" time="0.001020" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="simulated handoff history also requires a virtual timestamp" time="0.003114" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="public document verification dates remain distinct from fictional operations" time="0.000438" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="free text is left untouched: validation makes no personal-data detection guarantee" time="0.000364" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="validation reads no browser storage and preserves deterministic errors" time="0.000651" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="clock floor uses every operational collection while ignoring deadlines and documents" time="0.002344" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="clock floor rounds up fractions and rejects an unrepresentable final fraction of 2030" time="0.000621" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="optional saved clock is bounded but may lag the operational floor without mutation" time="0.001557" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="public timer chronology rejects the legacy zero-duration clamp for reverse dates" time="0.000549" classname="test" file="tests/public-demo.test.mjs" />
+	<testcase name="empty API state has no fabricated usage or spend" time="0.003730" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="cached input is a subset of input and is never double counted" time="0.001820" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="cache larger than input is rejected" time="0.001063" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="absent tariff only invalidates a nonzero component" time="0.000602" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="entirely cached input does not require the uncached input tariff" time="0.000270" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="zero token usage has zero cost without any token rate" time="0.000245" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="model rate changes do not reprice historical usage snapshots" time="0.000896" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="missing snapshot does not fall back to current model pricing" time="0.000303" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="mixed currency and nonfinite/negative rates are rejected" time="0.000472" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="token counts and calls require safe nonnegative integers" time="0.000857" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="one unknown cost preserves known subtotal but total cost remains unknown" time="0.000290" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="kind filter separates manual, estimates, and synthetic records" time="0.000825" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="grouped model and agent totals agree with the selected records" time="0.000376" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="UI usage with assignment and recording snapshots validates" time="0.000448" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="invalid optional agent or recording snapshot is rejected" time="0.000658" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="historical role snapshots preserve valid Unicode and spaced task names without merging" time="0.001317" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="reassignment cannot rewrite historical agent grouping with an explicit snapshot" time="0.000608" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="budget is nullable, nonnegative, and remaining amount can be negative" time="0.000204" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="explicit task/model references and duplicate identifiers are checked" time="0.000259" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="confirmed metadata needs sources and dates; manual usage needs provenance" time="0.000300" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="strict telemetry shape excludes endpoints, keys, executable data, and broken dates" time="0.000410" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="start/stop design timer is immutable and does not change usage or tasks" time="0.000628" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="only one timer may run and stopping twice does not add duration" time="0.000174" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="timer import rejects multiple active sessions or falsified duration" time="0.000165" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="clock rollback is clamped to zero and never creates negative time" time="0.000135" classname="test" file="tests/telemetry.test.mjs" />
+	<testcase name="stopped and ongoing design sessions sum without counting stopped sessions twice" time="0.000154" classname="test" file="tests/telemetry.test.mjs" />
+	
+	
+	
+	
+	
+	
+	
+	
+</testsuites>

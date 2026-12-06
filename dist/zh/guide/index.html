@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HaLab 实践练习：检查任务范围和权限，质疑证据是否充分，比较修订版本，并解释 PASS 或 FAIL 的含义。">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#080b12">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="如何检查人工智能体之间的任务交接 — HaLab 指南">
+  <meta property="og:description" content="HaLab 实践练习：检查任务范围和权限，质疑证据是否充分，比较修订版本，并解释 PASS 或 FAIL 的含义。">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="如何检查人工智能体之间的任务交接 — HaLab 指南">
+  <meta name="twitter:description" content="HaLab 实践练习：检查任务范围和权限，质疑证据是否充分，比较修订版本，并解释 PASS 或 FAIL 的含义。">
+  <title>如何检查人工智能体之间的任务交接 — HaLab 指南</title>
+  <link rel="icon" href="../../athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="../../public.css">
+
+
+
+
+
+
+<!-- athenos-public-seo:start -->
+  <link rel="alternate" hreflang="ru" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <link rel="alternate" hreflang="en" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/guide/">
+  <link rel="alternate" hreflang="es" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/es/guide/">
+  <link rel="alternate" hreflang="pt" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/de/guide/">
+  <link rel="alternate" hreflang="it" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ko/guide/">
+  <link rel="alternate" hreflang="ar" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <link rel="alternate" hreflang="hi" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <script type="application/ld+json" id="athenos-public-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/#page","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/","name":"逐步检查一次任务交接","description":"HaLab 实践练习：检查任务范围和权限，质疑证据是否充分，比较修订版本，并解释 PASS 或 FAIL 的含义。","inLanguage":"zh-Hans","isPartOf":{"@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab"},"breadcrumb":{"@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"实验室","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"},{"@type":"ListItem","position":2,"name":"第一个场景","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/"}]}]}</script>
+<!-- athenos-public-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#content">跳至正文</a>
+  <header><a class="brand" href="../../?lang=zh"><img src="../../athenos-mark.png" alt="" width="44" height="44"><span>ATHENOS <small>HaLab · 智能体任务交接实验室</small></span></a><nav aria-label="网站栏目"><a href="../../?lang=zh">实验室</a><a href="../about/">关于 HaLab</a></nav></header>
+  <nav class="language-nav" aria-label="选择语言"><a href="../../guide/" lang="ru" hreflang="ru" dir="auto">Русский</a><a href="../../en/guide/" lang="en" hreflang="en" dir="auto">English</a><a href="../../es/guide/" lang="es" hreflang="es" dir="auto">Español</a><a href="../../pt/guide/" lang="pt" hreflang="pt" dir="auto">Português</a><a href="../../fr/guide/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="../../de/guide/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="../../it/guide/" lang="it" hreflang="it" dir="auto">Italiano</a><a href="./" lang="zh-Hans" hreflang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="../../ja/guide/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="../../ko/guide/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="../../ar/guide/" lang="ar" hreflang="ar" dir="auto">العربية</a><a href="../../hi/guide/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a></nav>
+  <main id="content" tabindex="-1">
+    <ol class="breadcrumbs" aria-label="网站栏目"><li><a href="../../">实验室</a></li><li aria-current="page">第一个场景</li></ol>
+    <p class="eyebrow">第一个练习</p>
+    <h1>逐步检查一次任务交接</h1>
+    <p class="lead">本练习帮助你理解，为什么任务状态必须有条件和证据作为依据。所有操作都基于虚构示例。实验室不会联系真实智能体，也不会替你执行任务本身。</p>
+    <a class="button" href="../../?lang=zh">打开实验室</a>
+    <nav class="contents-nav" aria-label="本页内容"><a href="#steps">可重复的审查过程</a><a href="#example">适合团队讨论的例子</a><a href="#verdict">理解 PASS 与 FAIL</a><a href="#result">练习应产生什么价值</a></nav>
+    <section id="steps"><h2>可重复的审查过程</h2><ol class="steps"><li><strong>选择任务卡片</strong>确认来源方、执行者、工作范围和验收标准。运行检查前，先用自己的话说明期待的结果。</li><li><strong>检查交接条件</strong>查看允许与禁止的操作、附件以及输入信息的确认程度。如果交接被阻止，阅读系统给出的具体原因。</li><li><strong>尝试改变条件</strong>选择一个会改变证据或审查条件的场景。工具检查卡片副本并保留原始卡片。比较改变前后的结果。</li><li><strong>比较修订版本</strong>保存基线，编辑虚构卡片，然后打开比较。判断修改之后，哪些已有确认需要重新审核。</li><li><strong>审查完成依据</strong>寻找实质结果、当前版本的证据，以及守卫单独给出的审核结论。仅有状态标签并不足以接受工作。</li><li><strong>导出检查包</strong>下载 JSON 检查包，再将其载入验证工具以重新计算检查结果。结果可以复现，并不等于已确认作者身份或真实性。</li></ol></section><section id="example"><h2>适合团队讨论的例子</h2><p>架构师要求虚构执行者编写规格，随后改变了输出格式要求。现在应以哪个版本为准？已有证据支持的是哪项要求？守卫必须重新查看什么？先根据卡片与历史记录作答，再与模型的判断进行比较。</p></section><section id="verdict"><h2>理解 PASS 与 FAIL</h2><p>PASS 表示所选检查的条件在学习数据中成立；FAIL 表示至少有一个条件不成立。交接与完成使用不同条件：获准继续下一步，不等于最终结果已获验收。</p>
+<p>校验和正确的检查包也可能包含 FAIL。数据包是否完整与任务是否成功，是两个不同的问题。若检查包被拒绝，请阅读原因，不要把其中内容视为已经核实。</p></section><section id="result"><h2>练习应产生什么价值</h2><p>你应能说明任务由谁负责、哪个条件阻碍推进，以及哪些证据足以支持下一步。可将这段说明作为技术规格草稿。本练习不承诺经过测量的成本节省，也不保证真实智能体不会出错。</p></section><aside class="note">仅使用虚构信息。场景日期、预算和价格都是示例。浏览器数据不会与其他访客共享。真实注册、消息发送和工作系统集成都不存在。</aside>
+    <a class="button" href="../../?lang=zh">打开实验室</a>
+    <p><a href="../about/">了解 HaLab 的能力与边界</a></p>
+  </main>
+  <footer>HaLab 是借助人工智能创建的独立 AthenOS 演示项目，并非 OpenAI 产品，也不声称获得 OpenAI 认可。</footer>
+</body>
+</html>

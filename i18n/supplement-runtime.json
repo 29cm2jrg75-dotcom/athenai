@@ -1,0 +1,359 @@
+[
+  {
+    "source": "Учебные значения и условные тарифы. Они не описывают реальный расход или действующие цены провайдеров.",
+    "translations": {
+      "ru": "Учебные значения и условные тарифы. Они не описывают реальный расход или действующие цены провайдеров.",
+      "en": "Example values and illustrative rates. They do not represent actual usage or current provider prices.",
+      "es": "Valores de ejemplo y tarifas ilustrativas. No representan el consumo real ni los precios actuales de los proveedores.",
+      "pt": "Valores de exemplo e tarifas ilustrativas. Não representam o consumo real nem os preços atuais dos provedores.",
+      "fr": "Valeurs d’exemple et tarifs indicatifs. Ils ne représentent ni la consommation réelle ni les prix actuels des fournisseurs.",
+      "de": "Beispielwerte und illustrative Tarife. Sie bilden weder den tatsächlichen Verbrauch noch aktuelle Anbieterpreise ab.",
+      "it": "Valori di esempio e tariffe illustrative. Non rappresentano il consumo reale né i prezzi attuali dei fornitori.",
+      "zh": "示例数值与假设费率，不代表实际用量或服务商的现行价格。",
+      "ja": "学習用の数値と仮の料金です。実際の使用量やプロバイダーの現在の料金を表すものではありません。",
+      "ko": "학습용 수치와 가정한 요금입니다. 실제 사용량이나 제공업체의 현재 가격을 나타내지 않습니다.",
+      "ar": "قيم تعليمية وأسعار افتراضية. لا تمثل الاستخدام الفعلي أو الأسعار الحالية لمزودي الخدمة.",
+      "hi": "उदाहरण के मान और काल्पनिक दरें। ये वास्तविक उपयोग या प्रदाताओं की मौजूदा कीमतें नहीं दर्शाते।"
+    }
+  },
+  {
+    "source": "Синтетика · данные по дате наблюдения · без оценки токенов по длине текста",
+    "translations": {
+      "ru": "Синтетические данные · по дате наблюдения · без оценки токенов по длине текста",
+      "en": "Synthetic data · by observation date · no token estimates based on text length",
+      "es": "Datos sintéticos · por fecha de observación · sin estimar tokens a partir de la longitud del texto",
+      "pt": "Dados sintéticos · por data de observação · sem estimar tokens pelo tamanho do texto",
+      "fr": "Données synthétiques · par date d’observation · aucune estimation des tokens à partir de la longueur du texte",
+      "de": "Synthetische Daten · nach Beobachtungsdatum · keine Token-Schätzung anhand der Textlänge",
+      "it": "Dati sintetici · per data di osservazione · nessuna stima dei token dalla lunghezza del testo",
+      "zh": "合成数据 · 按观测日期显示 · 不根据文本长度估算令牌数",
+      "ja": "合成データ · 観測日ごとに表示 · テキストの長さからトークン数を推定しません",
+      "ko": "합성 데이터 · 관측 날짜별 표시 · 텍스트 길이로 토큰 수를 추정하지 않음",
+      "ar": "بيانات اصطناعية · حسب تاريخ الملاحظة · دون تقدير الرموز من طول النص",
+      "hi": "सिंथेटिक डेटा · अवलोकन की तारीख के अनुसार · पाठ की लंबाई से टोकन का अनुमान नहीं"
+    }
+  },
+  {
+    "source": "Условия текущей модели выполнены; реальные роли не подтверждены.",
+    "translations": {
+      "ru": "Условия текущей модели выполнены; реальные роли не подтверждены.",
+      "en": "The current model’s conditions are met; real-world roles remain unverified.",
+      "es": "Se cumplen las condiciones del modelo actual; los roles reales siguen sin verificarse.",
+      "pt": "As condições do modelo atual foram atendidas; os papéis reais continuam sem verificação.",
+      "fr": "Les conditions du modèle actuel sont remplies ; les rôles réels restent non vérifiés.",
+      "de": "Die Bedingungen des aktuellen Modells sind erfüllt; reale Rollen sind weiterhin unbestätigt.",
+      "it": "Le condizioni del modello attuale sono soddisfatte; i ruoli reali restano non verificati.",
+      "zh": "当前模型的条件已满足；真实角色仍未经验证。",
+      "ja": "現在のモデルの条件は満たされています。実際の役割は確認されていません。",
+      "ko": "현재 모델의 조건은 충족되었습니다. 실제 역할은 검증되지 않았습니다.",
+      "ar": "استوفيت شروط النموذج الحالي؛ أما الأدوار الفعلية فلم يتم التحقق منها.",
+      "hi": "वर्तमान मॉडल की शर्तें पूरी हैं; वास्तविक भूमिकाएँ अभी सत्यापित नहीं हैं।"
+    }
+  },
+  {
+    "source": "Ещё не запускались в этом реестре",
+    "translations": {
+      "ru": "Ещё не запускались в этом реестре",
+      "en": "Not yet run in this registry",
+      "es": "Aún no se han ejecutado en este registro",
+      "pt": "Ainda não foram executados neste registro",
+      "fr": "Pas encore exécutés dans ce registre",
+      "de": "In diesem Register noch nicht ausgeführt",
+      "it": "Non ancora eseguiti in questo registro",
+      "zh": "尚未在此登记表中运行",
+      "ja": "この台帳ではまだ実行されていません",
+      "ko": "이 목록에서는 아직 실행되지 않았습니다",
+      "ar": "لم تُشغّل بعد في هذا السجل",
+      "hi": "इस रजिस्ट्री में अभी तक नहीं चलाए गए"
+    }
+  },
+  {
+    "source": "Передач ещё не моделировали",
+    "translations": {
+      "ru": "Передачи ещё не моделировались",
+      "en": "No handoffs have been simulated yet",
+      "es": "Aún no se han simulado transferencias",
+      "pt": "Nenhuma transferência foi simulada ainda",
+      "fr": "Aucun transfert n’a encore été simulé",
+      "de": "Noch keine Übergaben simuliert",
+      "it": "Nessun trasferimento ancora simulato",
+      "zh": "尚未模拟任何任务交接",
+      "ja": "タスクの引き継ぎはまだシミュレーションされていません",
+      "ko": "아직 작업 전달을 시뮬레이션하지 않았습니다",
+      "ar": "لم تتم محاكاة أي عمليات تسليم بعد",
+      "hi": "अभी तक किसी कार्य हस्तांतरण का अनुकरण नहीं किया गया"
+    }
+  },
+  {
+    "source": "Откройте готовую карточку и выберите «Моделировать handoff». Новая запись покажет маршрут, ревизию, результат и связь с предыдущей попыткой.",
+    "translations": {
+      "ru": "Откройте готовую карточку и выберите «Моделировать передачу». Новая запись покажет маршрут, ревизию, результат и связь с предыдущей попыткой.",
+      "en": "Open a prepared task card and choose “Simulate handoff”. The new record will show the route, revision, outcome, and link to the previous attempt.",
+      "es": "Abra una ficha de tarea preparada y seleccione «Simular transferencia». El nuevo registro mostrará la ruta, la revisión, el resultado y el vínculo con el intento anterior.",
+      "pt": "Abra um cartão de tarefa preparado e selecione “Simular transferência”. O novo registro mostrará a rota, a revisão, o resultado e o vínculo com a tentativa anterior.",
+      "fr": "Ouvrez une fiche de tâche préparée et choisissez « Simuler le transfert ». La nouvelle entrée indiquera le parcours, la révision, le résultat et le lien avec la tentative précédente.",
+      "de": "Öffnen Sie eine vorbereitete Aufgabenkarte und wählen Sie „Übergabe simulieren“. Der neue Eintrag zeigt Route, Revision, Ergebnis und die Verknüpfung zum vorherigen Versuch.",
+      "it": "Apri una scheda attività preparata e scegli «Simula trasferimento». La nuova voce mostrerà il percorso, la revisione, l’esito e il collegamento al tentativo precedente.",
+      "zh": "打开已准备好的任务卡片，选择“模拟交接”。新记录将显示路径、修订版、结果以及与上一次尝试的关联。",
+      "ja": "準備済みのタスクカードを開き、「引き継ぎをシミュレーション」を選択してください。新しい記録に経路、リビジョン、結果、前回の試行との関連が表示されます。",
+      "ko": "준비된 작업 카드를 열고 ‘전달 시뮬레이션’을 선택하세요. 새 기록에 경로, 리비전, 결과 및 이전 시도와의 연결이 표시됩니다.",
+      "ar": "افتح بطاقة مهمة جاهزة واختر «محاكاة التسليم». سيعرض السجل الجديد المسار والمراجعة والنتيجة والارتباط بالمحاولة السابقة.",
+      "hi": "तैयार कार्य कार्ड खोलें और “हस्तांतरण का अनुकरण करें” चुनें। नई प्रविष्टि में मार्ग, संशोधन, परिणाम और पिछले प्रयास से संबंध दिखेगा।"
+    }
+  },
+  {
+    "source": "Открыть реестр задач",
+    "translations": {
+      "ru": "Открыть реестр задач",
+      "en": "Open task registry",
+      "es": "Abrir registro de tareas",
+      "pt": "Abrir registro de tarefas",
+      "fr": "Ouvrir le registre des tâches",
+      "de": "Aufgabenregister öffnen",
+      "it": "Apri registro attività",
+      "zh": "打开任务登记表",
+      "ja": "タスク台帳を開く",
+      "ko": "작업 목록 열기",
+      "ar": "فتح سجل المهام",
+      "hi": "कार्य रजिस्ट्री खोलें"
+    }
+  },
+  {
+    "source": "Сценарии готовы к проверке",
+    "translations": {
+      "ru": "Сценарии готовы к проверке",
+      "en": "Scenarios ready to test",
+      "es": "Escenarios listos para probar",
+      "pt": "Cenários prontos para testar",
+      "fr": "Scénarios prêts à être testés",
+      "de": "Szenarien sind testbereit",
+      "it": "Scenari pronti per i test",
+      "zh": "场景已准备就绪，可开始测试",
+      "ja": "シナリオのテスト準備ができています",
+      "ko": "시나리오를 테스트할 준비가 되었습니다",
+      "ar": "السيناريوهات جاهزة للاختبار",
+      "hi": "परिदृश्य परीक्षण के लिए तैयार हैं"
+    }
+  },
+  {
+    "source": "Результаты появятся после запуска. PASS не заменяет проверку реальным Стражем.",
+    "translations": {
+      "ru": "Результаты появятся после запуска. Успешный тест (PASS) не заменяет проверку реальным Стражем.",
+      "en": "Results will appear after the tests run. A passing test (PASS) does not replace review by a real Guardian.",
+      "es": "Los resultados aparecerán tras ejecutar las pruebas. Una prueba superada (PASS) no sustituye la revisión de un Guardián real.",
+      "pt": "Os resultados aparecerão após a execução dos testes. Um teste aprovado (PASS) não substitui a revisão por um Guardião real.",
+      "fr": "Les résultats apparaîtront après l’exécution des tests. Un test réussi (PASS) ne remplace pas la vérification par un Gardien réel.",
+      "de": "Die Ergebnisse erscheinen nach dem Testlauf. Ein bestandener Test (PASS) ersetzt keine Prüfung durch einen realen Wächter.",
+      "it": "I risultati appariranno dopo l’esecuzione dei test. Un test superato (PASS) non sostituisce la verifica da parte di un Guardiano reale.",
+      "zh": "测试运行后将显示结果。测试通过（PASS）不能替代真实守护者的审核。",
+      "ja": "テスト実行後に結果が表示されます。テスト合格（PASS）は、実際のガーディアンによる確認の代わりにはなりません。",
+      "ko": "테스트 실행 후 결과가 표시됩니다. 테스트 통과(PASS)는 실제 가디언의 검토를 대신하지 않습니다.",
+      "ar": "ستظهر النتائج بعد تشغيل الاختبارات. نجاح الاختبار (PASS) لا يغني عن مراجعة حارس فعلي.",
+      "hi": "परीक्षण चलाने के बाद परिणाम दिखेंगे। सफल परीक्षण (PASS) वास्तविक संरक्षक की समीक्षा का विकल्प नहीं है।"
+    }
+  },
+  {
+    "source": "Что проверяется",
+    "translations": {
+      "ru": "Что проверяется",
+      "en": "What is checked",
+      "es": "Qué se comprueba",
+      "pt": "O que é verificado",
+      "fr": "Ce qui est vérifié",
+      "de": "Was geprüft wird",
+      "it": "Cosa viene verificato",
+      "zh": "检查内容",
+      "ja": "確認する内容",
+      "ko": "검사 항목",
+      "ar": "ما الذي يُفحص",
+      "hi": "क्या जाँचा जाता है"
+    }
+  },
+  {
+    "source": "Корректный контракт",
+    "translations": {
+      "ru": "Корректный контракт",
+      "en": "Valid contract",
+      "es": "Contrato válido",
+      "pt": "Contrato válido",
+      "fr": "Contrat valide",
+      "de": "Gültiger Vertrag",
+      "it": "Contratto valido",
+      "zh": "有效的任务契约",
+      "ja": "有効なタスク契約",
+      "ko": "유효한 작업 계약",
+      "ar": "عقد صالح",
+      "hi": "मान्य अनुबंध"
+    }
+  },
+  {
+    "source": "Полная карточка, первая передача и синтетическая приёмка.",
+    "translations": {
+      "ru": "Полная карточка, первая передача и синтетическая приёмка.",
+      "en": "A complete task card, the initial handoff, and synthetic acceptance.",
+      "es": "Una ficha de tarea completa, la primera transferencia y la aceptación sintética.",
+      "pt": "Um cartão de tarefa completo, a primeira transferência e a aceitação sintética.",
+      "fr": "Une fiche de tâche complète, le premier transfert et l’acceptation synthétique.",
+      "de": "Eine vollständige Aufgabenkarte, die erste Übergabe und die synthetische Abnahme.",
+      "it": "Una scheda attività completa, il primo trasferimento e l’accettazione sintetica.",
+      "zh": "完整的任务卡片、首次交接和模拟验收。",
+      "ja": "完全なタスクカード、最初の引き継ぎ、模擬的な受け入れ確認。",
+      "ko": "완전한 작업 카드, 최초 전달 및 합성 시나리오의 인수 확인.",
+      "ar": "بطاقة مهمة مكتملة، والتسليم الأول، والقبول في المحاكاة.",
+      "hi": "पूरा कार्य कार्ड, पहला हस्तांतरण और सिंथेटिक स्वीकृति।"
+    }
+  },
+  {
+    "source": "Границы разрешений",
+    "translations": {
+      "ru": "Границы разрешений",
+      "en": "Permission boundaries",
+      "es": "Límites de los permisos",
+      "pt": "Limites das permissões",
+      "fr": "Limites des autorisations",
+      "de": "Berechtigungsgrenzen",
+      "it": "Limiti delle autorizzazioni",
+      "zh": "权限边界",
+      "ja": "権限の境界",
+      "ko": "권한 경계",
+      "ar": "حدود الصلاحيات",
+      "hi": "अनुमतियों की सीमाएँ"
+    }
+  },
+  {
+    "source": "Запреты на внешние действия и неизвестные операции.",
+    "translations": {
+      "ru": "Запрет внешних действий и неизвестных операций.",
+      "en": "External actions and unknown operations are blocked.",
+      "es": "Se bloquean las acciones externas y las operaciones desconocidas.",
+      "pt": "Ações externas e operações desconhecidas são bloqueadas.",
+      "fr": "Les actions externes et les opérations inconnues sont bloquées.",
+      "de": "Externe Aktionen und unbekannte Vorgänge werden blockiert.",
+      "it": "Le azioni esterne e le operazioni sconosciute sono bloccate.",
+      "zh": "阻止外部操作和未知操作。",
+      "ja": "外部へのアクションと不明な操作をブロックします。",
+      "ko": "외부 동작과 알 수 없는 작업을 차단합니다.",
+      "ar": "حظر الإجراءات الخارجية والعمليات غير المعروفة.",
+      "hi": "बाहरी कार्रवाइयाँ और अज्ञात संचालन अवरुद्ध हैं।"
+    }
+  },
+  {
+    "source": "Повторы и конфликты",
+    "translations": {
+      "ru": "Повторы и конфликты",
+      "en": "Retries and conflicts",
+      "es": "Reintentos y conflictos",
+      "pt": "Novas tentativas e conflitos",
+      "fr": "Nouvelles tentatives et conflits",
+      "de": "Wiederholungen und Konflikte",
+      "it": "Nuovi tentativi e conflitti",
+      "zh": "重试与冲突",
+      "ja": "再試行と競合",
+      "ko": "재시도와 충돌",
+      "ar": "إعادة المحاولة والتعارضات",
+      "hi": "पुनः प्रयास और टकराव"
+    }
+  },
+  {
+    "source": "Одна ревизия, одинаковый повтор, изменение scope и управляемый retry.",
+    "translations": {
+      "ru": "Одна ревизия, точный повтор, изменение границ задачи и управляемая повторная попытка.",
+      "en": "One revision, an exact repeat, scope changes, and a controlled retry.",
+      "es": "Una revisión, una repetición idéntica, cambios de alcance y un reintento controlado.",
+      "pt": "Uma revisão, uma repetição idêntica, alterações de escopo e uma nova tentativa controlada.",
+      "fr": "Une révision, une répétition identique, des changements de périmètre et une nouvelle tentative contrôlée.",
+      "de": "Eine Revision, eine identische Wiederholung, Änderungen des Aufgabenbereichs und ein kontrollierter neuer Versuch.",
+      "it": "Una revisione, una ripetizione identica, modifiche dell’ambito e un nuovo tentativo controllato.",
+      "zh": "同一修订版、完全相同的重复、任务范围变更和受控重试。",
+      "ja": "同じリビジョン、完全に同じ繰り返し、タスク範囲の変更、制御された再試行。",
+      "ko": "동일한 리비전, 정확히 같은 반복, 작업 범위 변경 및 통제된 재시도.",
+      "ar": "مراجعة واحدة، وتكرار مطابق، وتغييرات في نطاق المهمة، وإعادة محاولة مضبوطة.",
+      "hi": "एक ही संशोधन, हूबहू दोहराव, कार्य के दायरे में बदलाव और नियंत्रित पुनः प्रयास।"
+    }
+  },
+  {
+    "source": "Доказательства и независимость",
+    "translations": {
+      "ru": "Доказательства и независимость",
+      "en": "Evidence and independence",
+      "es": "Pruebas e independencia",
+      "pt": "Evidências e independência",
+      "fr": "Preuves et indépendance",
+      "de": "Nachweise und Unabhängigkeit",
+      "it": "Prove e indipendenza",
+      "zh": "证据与独立性",
+      "ja": "証拠と独立性",
+      "ko": "증거와 독립성",
+      "ar": "الأدلة والاستقلالية",
+      "hi": "साक्ष्य और स्वतंत्रता"
+    }
+  },
+  {
+    "source": "Актуальность evidence, ревизия проверки и отдельная роль guardian.",
+    "translations": {
+      "ru": "Актуальность доказательств, ревизия проверки и отдельная роль Стража (guardian).",
+      "en": "Current evidence, the reviewed revision, and a separate Guardian role.",
+      "es": "Pruebas vigentes, la revisión comprobada y un rol separado de Guardián.",
+      "pt": "Evidências atuais, a revisão verificada e um papel separado de Guardião.",
+      "fr": "Des preuves à jour, la révision vérifiée et un rôle distinct de Gardien.",
+      "de": "Aktuelle Nachweise, die geprüfte Revision und eine gesonderte Wächterrolle.",
+      "it": "Prove aggiornate, la revisione verificata e un ruolo separato di Guardiano.",
+      "zh": "证据的时效性、已审核的修订版和单独的守护者角色。",
+      "ja": "証拠が最新であること、確認対象のリビジョン、ガーディアン役が別であること。",
+      "ko": "최신 증거, 검토한 리비전 및 별도의 가디언 역할.",
+      "ar": "أدلة محدثة، والمراجعة التي تم فحصها، ودور منفصل للحارس.",
+      "hi": "वर्तमान साक्ष्य, जाँचा गया संशोधन और संरक्षक की अलग भूमिका।"
+    }
+  },
+  {
+    "source": "Неподтверждённые метаданные и некорректный digest.",
+    "translations": {
+      "ru": "Неподтверждённые метаданные и некорректная контрольная сумма.",
+      "en": "Unverified metadata and an invalid checksum.",
+      "es": "Metadatos no verificados y una suma de comprobación incorrecta.",
+      "pt": "Metadados não verificados e uma soma de verificação inválida.",
+      "fr": "Des métadonnées non vérifiées et une somme de contrôle incorrecte.",
+      "de": "Unbestätigte Metadaten und eine ungültige Prüfsumme.",
+      "it": "Metadati non verificati e una somma di controllo non valida.",
+      "zh": "未经验证的元数据和无效的校验和。",
+      "ja": "未確認のメタデータと無効なチェックサム。",
+      "ko": "검증되지 않은 메타데이터와 잘못된 체크섬.",
+      "ar": "بيانات وصفية غير متحقق منها ومجموع تحقق غير صالح.",
+      "hi": "असत्यापित मेटाडेटा और अमान्य चेकसम।"
+    }
+  },
+  {
+    "source": "Состояния",
+    "translations": {
+      "ru": "Состояния",
+      "en": "States",
+      "es": "Estados",
+      "pt": "Estados",
+      "fr": "États",
+      "de": "Zustände",
+      "it": "Stati",
+      "zh": "状态",
+      "ja": "状態",
+      "ko": "상태",
+      "ar": "الحالات",
+      "hi": "अवस्थाएँ"
+    }
+  },
+  {
+    "source": "Запрет обхода review и условия снятия блокировки.",
+    "translations": {
+      "ru": "Запрет пропуска этапа проверки и условия снятия блокировки.",
+      "en": "Preventing review bypass and checking the conditions for unblocking.",
+      "es": "Impedir que se omita la revisión y comprobar las condiciones de desbloqueo.",
+      "pt": "Impedir que a revisão seja ignorada e verificar as condições para desbloquear.",
+      "fr": "Interdiction de contourner la vérification et conditions de déblocage.",
+      "de": "Verhindern einer Umgehung der Prüfung und Prüfen der Bedingungen zur Freigabe.",
+      "it": "Impedire che la verifica venga aggirata e controllare le condizioni di sblocco.",
+      "zh": "禁止跳过审核，并检查解除阻止的条件。",
+      "ja": "確認段階の回避を禁止し、ブロック解除の条件を確認します。",
+      "ko": "검토 단계 우회를 막고 차단 해제 조건을 확인합니다.",
+      "ar": "منع تجاوز المراجعة والتحقق من شروط رفع الحظر.",
+      "hi": "समीक्षा को दरकिनार करने से रोकना और अवरोध हटाने की शर्तों की जाँच करना।"
+    }
+  }
+]

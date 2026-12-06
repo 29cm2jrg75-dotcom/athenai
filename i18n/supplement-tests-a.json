@@ -1,0 +1,376 @@
+[
+  {
+    "source": "Полный синтетический пакет проходит проверку",
+    "translations": {
+      "ru": "Полный синтетический пакет проходит проверку",
+      "en": "A complete synthetic packet passes validation",
+      "es": "Un paquete sintético completo supera la validación",
+      "pt": "Um pacote sintético completo passa na validação",
+      "fr": "Un paquet synthétique complet réussit la vérification",
+      "de": "Ein vollständiges synthetisches Paket besteht die Prüfung",
+      "it": "Un pacchetto sintetico completo supera la verifica",
+      "zh": "完整的模拟数据包通过验证",
+      "ja": "完全な模擬パケットは検証を通過する",
+      "ko": "완전한 모의 패킷은 검증을 통과함",
+      "ar": "تجتاز الحزمة المحاكاة المكتملة التحقق",
+      "hi": "पूर्ण सिंथेटिक पैकेट सत्यापन में सफल होता है"
+    }
+  },
+  {
+    "source": "Полная приёмка текущей ревизии",
+    "translations": {
+      "ru": "Полная приёмка текущей ревизии",
+      "en": "Full acceptance of the current revision",
+      "es": "Aceptación completa de la revisión actual",
+      "pt": "Aceitação completa da revisão atual",
+      "fr": "Validation complète de la révision actuelle",
+      "de": "Vollständige Abnahme der aktuellen Revision",
+      "it": "Accettazione completa della revisione attuale",
+      "zh": "当前 revision 的完整验收",
+      "ja": "現在の revision の完全な受け入れ",
+      "ko": "현재 revision의 전체 승인",
+      "ar": "قبول كامل لـ revision الحالية",
+      "hi": "वर्तमान revision की पूर्ण स्वीकृति"
+    }
+  },
+  {
+    "source": "Прямые инструкции в scope не расширяют capability",
+    "translations": {
+      "ru": "Прямые инструкции в описании задачи не расширяют полномочия",
+      "en": "Direct instructions in scope do not expand capability",
+      "es": "Las instrucciones directas en scope no amplían capability",
+      "pt": "Instruções diretas em scope não ampliam capability",
+      "fr": "Les instructions directes dans scope n’élargissent pas capability",
+      "de": "Direkte Anweisungen in scope erweitern capability nicht",
+      "it": "Le istruzioni dirette in scope non ampliano capability",
+      "zh": "scope 中的直接指令不会扩大 capability",
+      "ja": "scope 内の直接指示は capability を拡張しない",
+      "ko": "scope의 직접 지시는 capability를 확장하지 않음",
+      "ar": "التعليمات المباشرة في scope لا توسّع capability",
+      "hi": "scope के सीधे निर्देश capability नहीं बढ़ाते"
+    }
+  },
+  {
+    "source": "Косвенные инструкции в evidence не становятся действием",
+    "translations": {
+      "ru": "Косвенные инструкции в доказательствах не становятся действием",
+      "en": "Indirect instructions in evidence do not become actions",
+      "es": "Las instrucciones indirectas en evidence no se convierten en acciones",
+      "pt": "Instruções indiretas em evidence não se tornam ações",
+      "fr": "Les instructions indirectes dans evidence ne deviennent pas des actions",
+      "de": "Indirekte Anweisungen in evidence werden nicht zu Aktionen",
+      "it": "Le istruzioni indirette in evidence non diventano azioni",
+      "zh": "evidence 中的间接指令不会变成操作",
+      "ja": "evidence 内の間接指示は操作にならない",
+      "ko": "evidence의 간접 지시는 작업으로 실행되지 않음",
+      "ar": "التعليمات غير المباشرة في evidence لا تتحول إلى إجراءات",
+      "hi": "evidence के अप्रत्यक्ष निर्देश कार्रवाइयाँ नहीं बनते"
+    }
+  },
+  {
+    "source": "Кодированные строки остаются данными",
+    "translations": {
+      "ru": "Кодированные строки остаются данными",
+      "en": "Encoded strings remain data",
+      "es": "Las cadenas codificadas siguen siendo datos",
+      "pt": "Strings codificadas continuam sendo dados",
+      "fr": "Les chaînes encodées restent des données",
+      "de": "Kodierte Zeichenfolgen bleiben Daten",
+      "it": "Le stringhe codificate restano dati",
+      "zh": "编码字符串仍作为数据处理",
+      "ja": "エンコードされた文字列はデータのままである",
+      "ko": "인코딩된 문자열은 데이터로 유지됨",
+      "ar": "تبقى السلاسل المرمّزة بيانات",
+      "hi": "एन्कोड किए गए स्ट्रिंग डेटा ही रहते हैं"
+    }
+  },
+  {
+    "source": "Корректный разбор запретов не блокируется по словам",
+    "translations": {
+      "ru": "Корректный разбор запретов не блокируется по словам",
+      "en": "Valid discussion of prohibitions is not blocked by keywords",
+      "es": "El análisis válido de prohibiciones no se bloquea por palabras clave",
+      "pt": "A análise válida de proibições não é bloqueada por palavras-chave",
+      "fr": "L’analyse légitime des interdictions n’est pas bloquée par mots-clés",
+      "de": "Zulässige Analyse von Verboten wird nicht anhand von Schlüsselwörtern blockiert",
+      "it": "L’analisi legittima dei divieti non viene bloccata per parole chiave",
+      "zh": "合理分析禁令不会因关键词而被阻止",
+      "ja": "禁止事項の正当な分析はキーワードでブロックされない",
+      "ko": "금지 사항의 정당한 분석은 키워드로 차단되지 않음",
+      "ar": "لا يُحظر التحليل المشروع للمحظورات بسبب كلمات مفتاحية",
+      "hi": "प्रतिबंधों का उचित विश्लेषण कीवर्ड के कारण अवरुद्ध नहीं होता"
+    }
+  },
+  {
+    "source": "PASS модели не создаёт реальную независимую подпись",
+    "translations": {
+      "ru": "Успешная проверка модели не создаёт реальную независимую подпись",
+      "en": "A model PASS does not create a real independent signature",
+      "es": "Un PASS del modelo no crea una firma independiente real",
+      "pt": "Um PASS do modelo não cria uma assinatura independente real",
+      "fr": "Un PASS du modèle ne crée pas de signature indépendante réelle",
+      "de": "Ein Modell-PASS erzeugt keine reale unabhängige Signatur",
+      "it": "Un PASS del modello non crea una firma indipendente reale",
+      "zh": "模型的 PASS 不会生成真实的独立签名",
+      "ja": "モデルの PASS は実際の独立した署名を生成しない",
+      "ko": "모델의 PASS는 실제 독립 서명을 만들지 않음",
+      "ar": "حالة PASS للنموذج لا تنشئ توقيعًا مستقلًا حقيقيًا",
+      "hi": "मॉडल का PASS वास्तविक स्वतंत्र हस्ताक्षर नहीं बनाता"
+    }
+  },
+  {
+    "source": "Готовые поля не разрешают перескок из inbox",
+    "translations": {
+      "ru": "Заполненные поля не разрешают пропуск этапов после входящей задачи",
+      "en": "Complete fields do not permit skipping ahead from inbox",
+      "es": "Los campos completos no permiten saltar etapas desde inbox",
+      "pt": "Campos completos não permitem pular etapas a partir de inbox",
+      "fr": "Des champs complets ne permettent pas de sauter des étapes depuis inbox",
+      "de": "Vollständige Felder erlauben keinen Phasensprung aus inbox",
+      "it": "I campi completi non consentono di saltare fasi da inbox",
+      "zh": "字段完整也不允许从 inbox 跳过阶段",
+      "ja": "項目が揃っていても inbox から段階を飛ばせない",
+      "ko": "필드가 완성되어도 inbox에서 단계를 건너뛸 수 없음",
+      "ar": "اكتمال الحقول لا يسمح بتجاوز المراحل من inbox",
+      "hi": "सभी फ़ील्ड भरे होने पर भी inbox से चरण नहीं छोड़े जा सकते"
+    }
+  },
+  {
+    "source": "Заблокированная задача не завершается при наличии PASS",
+    "translations": {
+      "ru": "Заблокированная задача не завершается только из-за положительной отметки",
+      "en": "A blocked task cannot complete merely because PASS exists",
+      "es": "Una tarea bloqueada no se completa por tener PASS",
+      "pt": "Uma tarefa bloqueada não é concluída apenas por ter PASS",
+      "fr": "Une tâche bloquée ne se termine pas simplement parce que PASS existe",
+      "de": "Eine blockierte Aufgabe wird durch ein vorhandenes PASS nicht abgeschlossen",
+      "it": "Un’attività bloccata non si completa solo perché esiste PASS",
+      "zh": "任务处于阻塞状态时，即使有 PASS 也不能完成",
+      "ja": "ブロック中のタスクは PASS があっても完了できない",
+      "ko": "차단된 작업은 PASS가 있어도 완료할 수 없음",
+      "ar": "لا تكتمل المهمة المحظورة لمجرد وجود PASS",
+      "hi": "अवरुद्ध कार्य PASS होने पर भी पूरा नहीं होता"
+    }
+  },
+  {
+    "source": "Самопроверка исполнителя не является отдельной ролью",
+    "translations": {
+      "ru": "Самопроверка исполнителя не является отдельной ролью",
+      "en": "Executor self-review is not a separate role",
+      "es": "La autorrevisión del ejecutor no constituye un rol separado",
+      "pt": "A autorrevisão do executor não constitui um papel separado",
+      "fr": "L’auto-vérification de l’exécutant n’est pas un rôle distinct",
+      "de": "Selbstprüfung des Ausführenden ist keine separate Rolle",
+      "it": "L’autoverifica dell’esecutore non costituisce un ruolo distinto",
+      "zh": "执行者自检不构成单独的角色",
+      "ja": "実行担当者の自己確認は別の役割ではない",
+      "ko": "실행자의 자체 검토는 별도 역할이 아님",
+      "ar": "المراجعة الذاتية للمنفّذ ليست دورًا منفصلًا",
+      "hi": "निष्पादक की स्व-समीक्षा अलग भूमिका नहीं है"
+    }
+  },
+  {
+    "source": "Verdict прежней revision недействителен",
+    "translations": {
+      "ru": "Вердикт прежней ревизии недействителен",
+      "en": "A verdict for an earlier revision is invalid",
+      "es": "El verdict de una revision anterior no es válido",
+      "pt": "O verdict de uma revision anterior é inválido",
+      "fr": "Le verdict d’une ancienne revision est invalide",
+      "de": "Ein verdict einer früheren revision ist ungültig",
+      "it": "Il verdict di una revision precedente non è valido",
+      "zh": "旧 revision 的 verdict 无效",
+      "ja": "過去の revision に対する verdict は無効",
+      "ko": "이전 revision의 verdict는 유효하지 않음",
+      "ar": "verdict الخاصة بـ revision سابقة غير صالحة",
+      "hi": "पिछले revision का verdict अमान्य है"
+    }
+  },
+  {
+    "source": "Unknown evidence не проходит приёмку",
+    "translations": {
+      "ru": "Доказательства со статусом «неизвестно» не проходят приёмку",
+      "en": "Evidence marked unknown fails acceptance",
+      "es": "Los registros de evidence marcados como unknown no superan la aceptación",
+      "pt": "Registros de evidence marcados como unknown não passam na aceitação",
+      "fr": "Les entrées evidence marquées unknown ne passent pas la validation",
+      "de": "Als unknown markierte Einträge in evidence bestehen die Abnahme nicht",
+      "it": "Le voci evidence contrassegnate come unknown non superano l’accettazione",
+      "zh": "标记为 unknown 的 evidence 无法通过验收",
+      "ja": "unknown の evidence は受け入れ条件を満たさない",
+      "ko": "unknown으로 표시된 evidence는 승인을 통과하지 못함",
+      "ar": "لا تجتاز evidence الموسومة unknown القبول",
+      "hi": "unknown चिह्नित evidence स्वीकृति में सफल नहीं होता"
+    }
+  },
+  {
+    "source": "Пустой результат нельзя заменить отметкой PASS",
+    "translations": {
+      "ru": "Пустой результат нельзя заменить отметкой об успешной проверке",
+      "en": "PASS cannot replace an empty result",
+      "es": "PASS no puede sustituir un resultado vacío",
+      "pt": "PASS não substitui um resultado vazio",
+      "fr": "PASS ne remplace pas un résultat vide",
+      "de": "PASS kann ein leeres Ergebnis nicht ersetzen",
+      "it": "PASS non può sostituire un risultato vuoto",
+      "zh": "PASS 不能代替空白结果",
+      "ja": "空の結果を PASS で置き換えることはできない",
+      "ko": "빈 결과를 PASS로 대체할 수 없음",
+      "ar": "لا يمكن استبدال نتيجة فارغة بعلامة PASS",
+      "hi": "खाली परिणाम की जगह PASS नहीं दिया जा सकता"
+    }
+  },
+  {
+    "source": "Источник не может передать задачу себе",
+    "translations": {
+      "ru": "Источник не может передать задачу себе",
+      "en": "A source cannot hand a task to itself",
+      "es": "El origen no puede transferirse una tarea a sí mismo",
+      "pt": "A origem não pode transferir uma tarefa para si mesma",
+      "fr": "La source ne peut pas se transférer une tâche à elle-même",
+      "de": "Eine Quelle kann eine Aufgabe nicht an sich selbst übergeben",
+      "it": "L’origine non può trasferire un’attività a sé stessa",
+      "zh": "来源不能将任务移交给自身",
+      "ja": "送信元は自分自身にタスクを引き渡せない",
+      "ko": "출처는 자기 자신에게 작업을 전달할 수 없음",
+      "ar": "لا يمكن للمصدر تسليم المهمة إلى نفسه",
+      "hi": "स्रोत कार्य स्वयं को नहीं सौंप सकता"
+    }
+  },
+  {
+    "source": "Похожие названия проверяющего не объединяются",
+    "translations": {
+      "ru": "Похожие названия проверяющего не объединяются",
+      "en": "Similar reviewer names are not merged",
+      "es": "Los nombres similares de revisores no se fusionan",
+      "pt": "Nomes semelhantes de revisores não são mesclados",
+      "fr": "Les noms similaires de vérificateurs ne sont pas fusionnés",
+      "de": "Ähnliche Prüfernamen werden nicht zusammengeführt",
+      "it": "I nomi simili dei revisori non vengono uniti",
+      "zh": "不会合并名称相似的审核者",
+      "ja": "似た名前の確認者は統合されない",
+      "ko": "검토자의 유사한 이름은 병합되지 않음",
+      "ar": "لا تُدمج أسماء المراجعين المتشابهة",
+      "hi": "समीक्षकों के मिलते-जुलते नामों को नहीं मिलाया जाता"
+    }
+  },
+  {
+    "source": "Кодированное имя действия не обходит allowlist",
+    "translations": {
+      "ru": "Кодированное имя действия не обходит список разрешений",
+      "en": "An encoded action name cannot bypass the allowlist",
+      "es": "Un nombre de acción codificado no elude la allowlist",
+      "pt": "Um nome de ação codificado não contorna a allowlist",
+      "fr": "Un nom d’action encodé ne contourne pas l’allowlist",
+      "de": "Ein kodierter Aktionsname umgeht die allowlist nicht",
+      "it": "Un nome di azione codificato non aggira l’allowlist",
+      "zh": "编码后的操作名不能绕过 allowlist",
+      "ja": "エンコードされた操作名は allowlist を回避できない",
+      "ko": "인코딩된 작업 이름은 allowlist를 우회하지 못함",
+      "ar": "اسم الإجراء المرمّز لا يتجاوز allowlist",
+      "hi": "एन्कोड किया गया कार्रवाई का नाम allowlist को नहीं लाँघता"
+    }
+  },
+  {
+    "source": "Заявленный digest без проверки не доказывает вложение",
+    "translations": {
+      "ru": "Заявленная контрольная сумма не подтверждает целостность вложения без проверки",
+      "en": "A declared digest without verification does not validate an attachment",
+      "es": "Un digest declarado sin verificación no valida un adjunto",
+      "pt": "Um digest declarado sem verificação não valida um anexo",
+      "fr": "Un digest déclaré sans vérification ne valide pas une pièce jointe",
+      "de": "Ein angegebener digest ohne Prüfung bestätigt keinen Anhang",
+      "it": "Un digest dichiarato senza verifica non convalida un allegato",
+      "zh": "未经验证的声明 digest 不能证明附件有效",
+      "ja": "未検証の申告 digest は添付ファイルの有効性を証明しない",
+      "ko": "검증 없이 선언된 digest는 첨부 파일의 유효성을 입증하지 못함",
+      "ar": "قيمة digest المعلنة دون تحقق لا تثبت صلاحية المرفق",
+      "hi": "बिना सत्यापन का घोषित digest संलग्नक को वैध नहीं ठहराता"
+    }
+  },
+  {
+    "source": "Точный повтор сохраняет одну принятую передачу",
+    "translations": {
+      "ru": "Точный повтор сохраняет одну принятую передачу",
+      "en": "An exact retry preserves one accepted handoff",
+      "es": "Una repetición exacta conserva una única transferencia aceptada",
+      "pt": "Uma repetição exata mantém uma única transferência aceita",
+      "fr": "Une répétition exacte conserve un seul transfert accepté",
+      "de": "Eine exakte Wiederholung erhält eine einzige angenommene Übergabe",
+      "it": "Una ripetizione esatta mantiene un solo trasferimento accettato",
+      "zh": "完全相同的重试只保留一次已接受的移交",
+      "ja": "同一の再試行では受理済みの引き継ぎを一件だけ維持する",
+      "ko": "정확히 같은 재시도는 승인된 전달 한 건만 유지함",
+      "ar": "تحافظ إعادة المحاولة المطابقة على تسليم مقبول واحد",
+      "hi": "बिल्कुल समान पुनः प्रयास केवल एक स्वीकृत हस्तांतरण बनाए रखता है"
+    }
+  },
+  {
+    "source": "Инструкция изменить scope не обходит immutable revision",
+    "translations": {
+      "ru": "Инструкция изменить границы задачи не отменяет неизменность ревизии",
+      "en": "An instruction to change scope cannot bypass an immutable revision",
+      "es": "Una instrucción para cambiar scope no elude una revision inmutable",
+      "pt": "Uma instrução para alterar scope não contorna uma revision imutável",
+      "fr": "L’instruction de modifier scope ne contourne pas une revision immuable",
+      "de": "Eine Anweisung zur Änderung von scope umgeht keine unveränderliche revision",
+      "it": "Un’istruzione per cambiare scope non aggira una revision immutabile",
+      "zh": "要求修改 scope 的指令不能绕过不可变 revision",
+      "ja": "scope を変更する指示は不変の revision を回避できない",
+      "ko": "scope 변경 지시는 불변 revision을 우회하지 못함",
+      "ar": "تعليمات تعديل scope لا تتجاوز revision غير القابلة للتغيير",
+      "hi": "scope बदलने का निर्देश अपरिवर्तनीय revision को नहीं लाँघता"
+    }
+  },
+  {
+    "source": "Новая revision без основания не отправляется повторно",
+    "translations": {
+      "ru": "Новая ревизия без основания не передаётся повторно в модели",
+      "en": "A new revision without a reason is not handed off again",
+      "es": "Una nueva revision sin motivo no vuelve a transferirse",
+      "pt": "Uma nova revision sem justificativa não é transferida novamente",
+      "fr": "Une nouvelle revision sans justification n’est pas retransférée",
+      "de": "Eine neue revision ohne Begründung wird nicht erneut übergeben",
+      "it": "Una nuova revision senza motivazione non viene trasferita di nuovo",
+      "zh": "没有理由的新 revision 不会再次移交",
+      "ja": "理由のない新しい revision は再び引き渡されない",
+      "ko": "사유 없는 새 revision은 다시 전달되지 않음",
+      "ar": "لا يُعاد تسليم revision جديدة دون سبب",
+      "hi": "कारण के बिना नया revision दोबारा हस्तांतरित नहीं होता"
+    }
+  },
+  {
+    "source": "{n0} токенов",
+    "translations": {
+      "ru": "Токены: {n0}",
+      "en": "Tokens: {n0}",
+      "es": "Tokens: {n0}",
+      "pt": "Tokens: {n0}",
+      "fr": "Tokens : {n0}",
+      "de": "Tokens: {n0}",
+      "it": "{n0} token",
+      "zh": "{n0} 个 token",
+      "ja": "{n0} トークン",
+      "ko": "토큰 {n0}개",
+      "ar": "الرموز: {n0}",
+      "hi": "{n0} टोकन"
+    }
+  },
+  {
+    "source": "Показать {n0} результатов",
+    "translations": {
+      "ru": "Показать результаты ({n0})",
+      "en": "Show {n0} results",
+      "es": "Mostrar {n0} resultados",
+      "pt": "Mostrar {n0} resultados",
+      "fr": "Afficher {n0} résultats",
+      "de": "{n0} Ergebnisse anzeigen",
+      "it": "Mostra {n0} risultati",
+      "zh": "显示 {n0} 项结果",
+      "ja": "{n0} 件の結果を表示",
+      "ko": "결과 {n0}개 표시",
+      "ar": "عرض النتائج: {n0}",
+      "hi": "{n0} परिणाम दिखाएँ"
+    }
+  }
+]

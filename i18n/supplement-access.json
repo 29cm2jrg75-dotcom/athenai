@@ -1,0 +1,1243 @@
+[
+  {
+    "source": "Персональный доступ",
+    "translations": {
+      "ru": "Персональный доступ",
+      "en": "Personal access",
+      "es": "Acceso personal",
+      "pt": "Acesso pessoal",
+      "fr": "Accès personnel",
+      "de": "Persönlicher Zugang",
+      "it": "Accesso personale",
+      "zh": "个人访问",
+      "ja": "個人アクセス",
+      "ko": "개인 접근",
+      "ar": "الوصول الشخصي",
+      "hi": "व्यक्तिगत पहुँच"
+    }
+  },
+  {
+    "source": "Учебная регистрация и вход по почте. Все адреса и роли вымышлены.",
+    "translations": {
+      "ru": "Учебная регистрация и вход по почте. Все адреса и роли вымышлены.",
+      "en": "Practice email registration and sign-in. Every address and role is fictional.",
+      "es": "Registro e inicio de sesión por correo de práctica. Todas las direcciones y roles son ficticios.",
+      "pt": "Cadastro e entrada por e-mail de prática. Todos os endereços e papéis são fictícios.",
+      "fr": "Inscription et connexion par e-mail d’essai. Toutes les adresses et tous les rôles sont fictifs.",
+      "de": "E-Mail-Registrierung und Anmeldung zum Üben. Alle Adressen und Rollen sind fiktiv.",
+      "it": "Registrazione e accesso tramite e-mail di prova. Tutti gli indirizzi e i ruoli sono fittizi.",
+      "zh": "演示电子邮件注册与登录。所有地址和角色均为虚构。",
+      "ja": "練習用メール登録とログイン。アドレスとロールはすべて架空です。",
+      "ko": "연습용 이메일 가입과 로그인입니다. 모든 주소와 역할은 가상입니다.",
+      "ar": "تسجيل ودخول تجريبيان بالبريد الإلكتروني. جميع العناوين والأدوار وهمية.",
+      "hi": "अभ्यास के लिए ईमेल पंजीकरण और साइन-इन। सभी पते और भूमिकाएँ काल्पनिक हैं।"
+    }
+  },
+  {
+    "source": "СИМУЛЯЦИЯ ДОСТУПА",
+    "translations": {
+      "ru": "СИМУЛЯЦИЯ ДОСТУПА",
+      "en": "ACCESS SIMULATION",
+      "es": "SIMULACIÓN DE ACCESO",
+      "pt": "SIMULAÇÃO DE ACESSO",
+      "fr": "SIMULATION D’ACCÈS",
+      "de": "ZUGANGSSIMULATION",
+      "it": "SIMULAZIONE DI ACCESSO",
+      "zh": "访问模拟",
+      "ja": "アクセスシミュレーション",
+      "ko": "접근 시뮬레이션",
+      "ar": "محاكاة الوصول",
+      "hi": "पहुँच का अनुकरण"
+    }
+  },
+  {
+    "source": "Это локальный сценарий интерфейса. Он не подтверждает личность и не защищает данные на сервере.",
+    "translations": {
+      "ru": "Это локальный сценарий интерфейса. Он не подтверждает личность и не защищает данные на сервере.",
+      "en": "This is a local interface scenario. It does not verify identity or protect server data.",
+      "es": "Este es un escenario local de interfaz. No verifica la identidad ni protege datos del servidor.",
+      "pt": "Este é um cenário local de interface. Não verifica identidade nem protege dados no servidor.",
+      "fr": "Ce scénario d’interface est local. Il ne vérifie pas l’identité et ne protège pas de données sur un serveur.",
+      "de": "Dies ist ein lokales Oberflächenszenario. Es bestätigt keine Identität und schützt keine Serverdaten.",
+      "it": "Questo è uno scenario locale dell’interfaccia. Non verifica l’identità e non protegge dati sul server.",
+      "zh": "这是本地界面场景，不验证真实身份，也不保护服务器数据。",
+      "ja": "ローカルな画面シナリオです。本人確認やサーバーデータの保護は行いません。",
+      "ko": "로컬 인터페이스 시나리오입니다. 신원을 확인하거나 서버 데이터를 보호하지 않습니다.",
+      "ar": "هذا سيناريو محلي للواجهة. لا يتحقق من الهوية ولا يحمي بيانات الخادم.",
+      "hi": "यह स्थानीय इंटरफ़ेस परिदृश्य है। यह पहचान सत्यापित नहीं करता और सर्वर डेटा की सुरक्षा नहीं करता।"
+    }
+  },
+  {
+    "source": "Гостевой режим",
+    "translations": {
+      "ru": "Гостевой режим",
+      "en": "Guest mode",
+      "es": "Modo invitado",
+      "pt": "Modo visitante",
+      "fr": "Mode invité",
+      "de": "Gastmodus",
+      "it": "Modalità ospite",
+      "zh": "访客模式",
+      "ja": "ゲストモード",
+      "ko": "게스트 모드",
+      "ar": "وضع الزائر",
+      "hi": "अतिथि मोड"
+    }
+  },
+  {
+    "source": "Демо-сессия активна",
+    "translations": {
+      "ru": "Демо-сессия активна",
+      "en": "Demo session active",
+      "es": "Sesión de demo activa",
+      "pt": "Sessão de demonstração ativa",
+      "fr": "Session de démonstration active",
+      "de": "Demo-Sitzung aktiv",
+      "it": "Sessione demo attiva",
+      "zh": "演示会话已激活",
+      "ja": "デモセッションが有効",
+      "ko": "데모 세션 활성",
+      "ar": "الجلسة التجريبية نشطة",
+      "hi": "डेमो सत्र सक्रिय है"
+    }
+  },
+  {
+    "source": "Демо-сессия завершена",
+    "translations": {
+      "ru": "Демо-сессия завершена",
+      "en": "Demo session ended",
+      "es": "Sesión de demo finalizada",
+      "pt": "Sessão de demonstração encerrada",
+      "fr": "Session de démonstration terminée",
+      "de": "Demo-Sitzung beendet",
+      "it": "Sessione demo terminata",
+      "zh": "演示会话已结束",
+      "ja": "デモセッションが終了",
+      "ko": "데모 세션 종료",
+      "ar": "انتهت الجلسة التجريبية",
+      "hi": "डेमो सत्र समाप्त हुआ"
+    }
+  },
+  {
+    "source": "Регистрация",
+    "translations": {
+      "ru": "Регистрация",
+      "en": "Register",
+      "es": "Registro",
+      "pt": "Cadastro",
+      "fr": "Inscription",
+      "de": "Registrieren",
+      "it": "Registrazione",
+      "zh": "注册",
+      "ja": "登録",
+      "ko": "가입",
+      "ar": "التسجيل",
+      "hi": "पंजीकरण"
+    }
+  },
+  {
+    "source": "Вход",
+    "translations": {
+      "ru": "Вход",
+      "en": "Sign in",
+      "es": "Iniciar sesión",
+      "pt": "Entrar",
+      "fr": "Connexion",
+      "de": "Anmelden",
+      "it": "Accedi",
+      "zh": "登录",
+      "ja": "ログイン",
+      "ko": "로그인",
+      "ar": "تسجيل الدخول",
+      "hi": "साइन इन"
+    }
+  },
+  {
+    "source": "Учебный email",
+    "translations": {
+      "ru": "Учебный адрес почты",
+      "en": "Practice email",
+      "es": "Correo de práctica",
+      "pt": "E-mail de prática",
+      "fr": "E-mail d’essai",
+      "de": "Übungs-E-Mail",
+      "it": "E-mail di prova",
+      "zh": "演示邮箱",
+      "ja": "練習用メール",
+      "ko": "연습용 이메일",
+      "ar": "بريد تجريبي",
+      "hi": "अभ्यास ईमेल"
+    }
+  },
+  {
+    "source": "Только вымышленные адреса @example.test. Настоящую почту вводить не нужно.",
+    "translations": {
+      "ru": "Только вымышленные адреса @example.test. Настоящую почту вводить не нужно.",
+      "en": "Fictional @example.test addresses only. Do not enter a real email address.",
+      "es": "Solo direcciones ficticias @example.test. No introduzcas un correo real.",
+      "pt": "Somente endereços fictícios @example.test. Não informe um e-mail real.",
+      "fr": "Uniquement des adresses fictives @example.test. Ne saisissez pas de véritable adresse e-mail.",
+      "de": "Nur fiktive Adressen unter @example.test. Keine echte E-Mail-Adresse eingeben.",
+      "it": "Solo indirizzi fittizi @example.test. Non inserire un indirizzo e-mail reale.",
+      "zh": "仅使用虚构的 @example.test 地址，请勿输入真实邮箱。",
+      "ja": "架空の @example.test アドレスのみ使用してください。実際のメールは入力しないでください。",
+      "ko": "가상의 @example.test 주소만 사용하세요. 실제 이메일은 입력하지 마세요.",
+      "ar": "عناوين وهمية تنتهي بـ @example.test فقط. لا تدخل بريدك الحقيقي.",
+      "hi": "केवल काल्पनिक @example.test पते। अपना असली ईमेल न डालें।"
+    }
+  },
+  {
+    "source": "Роль в сценарии",
+    "translations": {
+      "ru": "Роль в сценарии",
+      "en": "Scenario role",
+      "es": "Rol del escenario",
+      "pt": "Papel no cenário",
+      "fr": "Rôle dans le scénario",
+      "de": "Rolle im Szenario",
+      "it": "Ruolo nello scenario",
+      "zh": "场景角色",
+      "ja": "シナリオのロール",
+      "ko": "시나리오 역할",
+      "ar": "الدور في السيناريو",
+      "hi": "परिदृश्य की भूमिका"
+    }
+  },
+  {
+    "source": "Наблюдатель",
+    "translations": {
+      "ru": "Наблюдатель",
+      "en": "Viewer",
+      "es": "Observador",
+      "pt": "Observador",
+      "fr": "Observateur",
+      "de": "Beobachter",
+      "it": "Osservatore",
+      "zh": "观察者",
+      "ja": "閲覧者",
+      "ko": "관찰자",
+      "ar": "مراقب",
+      "hi": "दर्शक"
+    }
+  },
+  {
+    "source": "Проектировщик",
+    "translations": {
+      "ru": "Проектировщик",
+      "en": "Designer",
+      "es": "Diseñador",
+      "pt": "Projetista",
+      "fr": "Concepteur",
+      "de": "Planer",
+      "it": "Progettista",
+      "zh": "设计者",
+      "ja": "設計者",
+      "ko": "설계자",
+      "ar": "مصمم",
+      "hi": "डिज़ाइनर"
+    }
+  },
+  {
+    "source": "Подтверждаю, что адрес вымышленный и понимаю учебный режим.",
+    "translations": {
+      "ru": "Подтверждаю, что адрес вымышленный, и понимаю учебный режим.",
+      "en": "I confirm that the address is fictional and understand the practice mode.",
+      "es": "Confirmo que la dirección es ficticia y comprendo el modo de práctica.",
+      "pt": "Confirmo que o endereço é fictício e entendo o modo de prática.",
+      "fr": "Je confirme que l’adresse est fictive et comprends le mode d’essai.",
+      "de": "Ich bestätige, dass die Adresse fiktiv ist, und verstehe den Übungsmodus.",
+      "it": "Confermo che l’indirizzo è fittizio e comprendo la modalità di prova.",
+      "zh": "我确认该地址为虚构地址，并理解演示模式。",
+      "ja": "架空のアドレスであることと、練習モードであることを確認します。",
+      "ko": "주소가 가상이며 연습 모드임을 이해하고 확인합니다.",
+      "ar": "أؤكد أن العنوان وهمي وأنني أفهم الوضع التجريبي.",
+      "hi": "मैं पुष्टि करता हूँ कि पता काल्पनिक है और अभ्यास मोड को समझता हूँ।"
+    }
+  },
+  {
+    "source": "Создать демо-код",
+    "translations": {
+      "ru": "Создать демо-код",
+      "en": "Create demo code",
+      "es": "Crear código de demo",
+      "pt": "Criar código de demonstração",
+      "fr": "Créer un code de démonstration",
+      "de": "Demo-Code erstellen",
+      "it": "Crea codice demo",
+      "zh": "生成演示验证码",
+      "ja": "デモコードを生成",
+      "ko": "데모 코드 생성",
+      "ar": "إنشاء رمز تجريبي",
+      "hi": "डेमो कोड बनाएँ"
+    }
+  },
+  {
+    "source": "Локальный демоящик",
+    "translations": {
+      "ru": "Учебный почтовый ящик",
+      "en": "Local demo inbox",
+      "es": "Bandeja de demo local",
+      "pt": "Caixa de demonstração local",
+      "fr": "Boîte de démonstration locale",
+      "de": "Lokales Demo-Postfach",
+      "it": "Casella demo locale",
+      "zh": "本地演示收件箱",
+      "ja": "ローカルデモ受信箱",
+      "ko": "로컬 데모 수신함",
+      "ar": "صندوق تجريبي محلي",
+      "hi": "स्थानीय डेमो इनबॉक्स"
+    }
+  },
+  {
+    "source": "Письмо не отправлялось. Код создан только для этого примера и виден здесь.",
+    "translations": {
+      "ru": "Письмо не отправлялось. Код создан только для этого примера и виден здесь.",
+      "en": "No email was sent. This code exists only for this example and is shown here.",
+      "es": "No se envió ningún correo. El código existe solo para este ejemplo y aparece aquí.",
+      "pt": "Nenhum e-mail foi enviado. O código existe apenas para este exemplo e aparece aqui.",
+      "fr": "Aucun e-mail n’a été envoyé. Ce code existe uniquement pour cet exemple et apparaît ici.",
+      "de": "Es wurde keine E-Mail versendet. Der Code existiert nur für dieses Beispiel und wird hier angezeigt.",
+      "it": "Non è stata inviata alcuna e-mail. Il codice esiste solo per questo esempio ed è visibile qui.",
+      "zh": "没有发送邮件。验证码仅用于此示例，并显示在这里。",
+      "ja": "メールは送信されていません。このコードはこの例のためだけに生成され、ここに表示されます。",
+      "ko": "이메일을 보내지 않았습니다. 코드는 이 예시용으로만 생성되어 여기에 표시됩니다.",
+      "ar": "لم تُرسل رسالة بريد. أُنشئ الرمز لهذا المثال فقط ويظهر هنا.",
+      "hi": "कोई ईमेल नहीं भेजा गया। यह कोड केवल इस उदाहरण के लिए बना है और यहाँ दिखता है।"
+    }
+  },
+  {
+    "source": "Код из демоящика",
+    "translations": {
+      "ru": "Код из учебного ящика",
+      "en": "Code from demo inbox",
+      "es": "Código de la bandeja de demo",
+      "pt": "Código da caixa de demonstração",
+      "fr": "Code de la boîte de démonstration",
+      "de": "Code aus dem Demo-Postfach",
+      "it": "Codice dalla casella demo",
+      "zh": "演示收件箱验证码",
+      "ja": "デモ受信箱のコード",
+      "ko": "데모 수신함의 코드",
+      "ar": "رمز الصندوق التجريبي",
+      "hi": "डेमो इनबॉक्स का कोड"
+    }
+  },
+  {
+    "source": "Проверить демо-код",
+    "translations": {
+      "ru": "Проверить демо-код",
+      "en": "Check demo code",
+      "es": "Comprobar código de demo",
+      "pt": "Verificar código de demonstração",
+      "fr": "Vérifier le code de démonstration",
+      "de": "Demo-Code prüfen",
+      "it": "Verifica codice demo",
+      "zh": "检查演示验证码",
+      "ja": "デモコードを確認",
+      "ko": "데모 코드 확인",
+      "ar": "فحص الرمز التجريبي",
+      "hi": "डेमो कोड जाँचें"
+    }
+  },
+  {
+    "source": "Новый демо-код",
+    "translations": {
+      "ru": "Новый демо-код",
+      "en": "New demo code",
+      "es": "Nuevo código de demo",
+      "pt": "Novo código de demonstração",
+      "fr": "Nouveau code de démonstration",
+      "de": "Neuer Demo-Code",
+      "it": "Nuovo codice demo",
+      "zh": "新的演示验证码",
+      "ja": "新しいデモコード",
+      "ko": "새 데모 코드",
+      "ar": "رمز تجريبي جديد",
+      "hi": "नया डेमो कोड"
+    }
+  },
+  {
+    "source": "Отмена",
+    "translations": {
+      "ru": "Отмена",
+      "en": "Cancel",
+      "es": "Cancelar",
+      "pt": "Cancelar",
+      "fr": "Annuler",
+      "de": "Abbrechen",
+      "it": "Annulla",
+      "zh": "取消",
+      "ja": "キャンセル",
+      "ko": "취소",
+      "ar": "إلغاء",
+      "hi": "रद्द करें"
+    }
+  },
+  {
+    "source": "Подставить демо-код",
+    "translations": {
+      "ru": "Подставить демо-код",
+      "en": "Fill demo code",
+      "es": "Rellenar código de demo",
+      "pt": "Preencher código de demonstração",
+      "fr": "Insérer le code de démonstration",
+      "de": "Demo-Code einsetzen",
+      "it": "Inserisci codice demo",
+      "zh": "填入演示验证码",
+      "ja": "デモコードを入力",
+      "ko": "데모 코드 채우기",
+      "ar": "إدراج الرمز التجريبي",
+      "hi": "डेमो कोड भरें"
+    }
+  },
+  {
+    "source": "Действителен до",
+    "translations": {
+      "ru": "Действителен до",
+      "en": "Valid until",
+      "es": "Válido hasta",
+      "pt": "Válido até",
+      "fr": "Valable jusqu’au",
+      "de": "Gültig bis",
+      "it": "Valido fino a",
+      "zh": "有效期至",
+      "ja": "有効期限",
+      "ko": "유효 기한",
+      "ar": "صالح حتى",
+      "hi": "मान्य होने की अंतिम समय-सीमा"
+    }
+  },
+  {
+    "source": "Виртуальное время · UTC",
+    "translations": {
+      "ru": "Виртуальное время · UTC",
+      "en": "Virtual time · UTC",
+      "es": "Tiempo virtual · UTC",
+      "pt": "Tempo virtual · UTC",
+      "fr": "Heure virtuelle · UTC",
+      "de": "Virtuelle Zeit · UTC",
+      "it": "Ora virtuale · UTC",
+      "zh": "虚拟时间 · UTC",
+      "ja": "仮想時刻 · UTC",
+      "ko": "가상 시간 · UTC",
+      "ar": "الوقت الافتراضي · UTC",
+      "hi": "आभासी समय · UTC"
+    }
+  },
+  {
+    "source": "Личный кабинет",
+    "translations": {
+      "ru": "Личный кабинет",
+      "en": "Personal dashboard",
+      "es": "Panel personal",
+      "pt": "Painel pessoal",
+      "fr": "Espace personnel",
+      "de": "Persönlicher Bereich",
+      "it": "Area personale",
+      "zh": "个人面板",
+      "ja": "個人ダッシュボード",
+      "ko": "개인 대시보드",
+      "ar": "اللوحة الشخصية",
+      "hi": "व्यक्तिगत डैशबोर्ड"
+    }
+  },
+  {
+    "source": "Демо-профиль",
+    "translations": {
+      "ru": "Демо-профиль",
+      "en": "Demo profile",
+      "es": "Perfil de demo",
+      "pt": "Perfil de demonstração",
+      "fr": "Profil de démonstration",
+      "de": "Demo-Profil",
+      "it": "Profilo demo",
+      "zh": "演示档案",
+      "ja": "デモプロフィール",
+      "ko": "데모 프로필",
+      "ar": "ملف شخصي تجريبي",
+      "hi": "डेमो प्रोफ़ाइल"
+    }
+  },
+  {
+    "source": "Сессия до",
+    "translations": {
+      "ru": "Сеанс действует до",
+      "en": "Session until",
+      "es": "Sesión hasta",
+      "pt": "Sessão até",
+      "fr": "Session jusqu’au",
+      "de": "Sitzung bis",
+      "it": "Sessione fino a",
+      "zh": "会话截止",
+      "ja": "セッション期限",
+      "ko": "세션 기한",
+      "ar": "الجلسة حتى",
+      "hi": "सत्र की अंतिम समय-सीमा"
+    }
+  },
+  {
+    "source": "Выйти из демо",
+    "translations": {
+      "ru": "Выйти из демо",
+      "en": "Sign out of demo",
+      "es": "Salir de la demo",
+      "pt": "Sair da demonstração",
+      "fr": "Quitter la démonstration",
+      "de": "Demo-Sitzung beenden",
+      "it": "Esci dalla demo",
+      "zh": "退出演示",
+      "ja": "デモからログアウト",
+      "ko": "데모 로그아웃",
+      "ar": "الخروج من العرض التجريبي",
+      "hi": "डेमो से साइन आउट"
+    }
+  },
+  {
+    "source": "Показывать пояснения профиля",
+    "translations": {
+      "ru": "Показывать пояснения профиля",
+      "en": "Show profile explanations",
+      "es": "Mostrar explicaciones del perfil",
+      "pt": "Mostrar explicações do perfil",
+      "fr": "Afficher les explications du profil",
+      "de": "Profilerklärungen anzeigen",
+      "it": "Mostra spiegazioni del profilo",
+      "zh": "显示档案说明",
+      "ja": "プロフィールの説明を表示",
+      "ko": "프로필 설명 표시",
+      "ar": "إظهار توضيحات الملف الشخصي",
+      "hi": "प्रोफ़ाइल के विवरण दिखाएँ"
+    }
+  },
+  {
+    "source": "Компактная карточка профиля",
+    "translations": {
+      "ru": "Компактная карточка профиля",
+      "en": "Compact profile card",
+      "es": "Tarjeta de perfil compacta",
+      "pt": "Cartão de perfil compacto",
+      "fr": "Fiche de profil compacte",
+      "de": "Kompakte Profilkarte",
+      "it": "Scheda profilo compatta",
+      "zh": "紧凑档案卡片",
+      "ja": "コンパクトなプロフィールカード",
+      "ko": "간결한 프로필 카드",
+      "ar": "بطاقة مختصرة للملف الشخصي",
+      "hi": "संक्षिप्त प्रोफ़ाइल कार्ड"
+    }
+  },
+  {
+    "source": "Настройки примера",
+    "translations": {
+      "ru": "Настройки примера",
+      "en": "Example preferences",
+      "es": "Preferencias del ejemplo",
+      "pt": "Preferências do exemplo",
+      "fr": "Préférences de l’exemple",
+      "de": "Beispieleinstellungen",
+      "it": "Preferenze dell’esempio",
+      "zh": "示例设置",
+      "ja": "サンプル設定",
+      "ko": "예시 설정",
+      "ar": "إعدادات المثال",
+      "hi": "उदाहरण की सेटिंग"
+    }
+  },
+  {
+    "source": "Сохранить настройки",
+    "translations": {
+      "ru": "Сохранить настройки",
+      "en": "Save preferences",
+      "es": "Guardar preferencias",
+      "pt": "Salvar preferências",
+      "fr": "Enregistrer les préférences",
+      "de": "Einstellungen speichern",
+      "it": "Salva preferenze",
+      "zh": "保存设置",
+      "ja": "設定を保存",
+      "ko": "설정 저장",
+      "ar": "حفظ الإعدادات",
+      "hi": "सेटिंग सहेजें"
+    }
+  },
+  {
+    "source": "Удалить локальный профиль",
+    "translations": {
+      "ru": "Удалить локальный профиль",
+      "en": "Delete local profile",
+      "es": "Eliminar perfil local",
+      "pt": "Excluir perfil local",
+      "fr": "Supprimer le profil local",
+      "de": "Lokales Profil löschen",
+      "it": "Elimina profilo locale",
+      "zh": "删除本地档案",
+      "ja": "ローカルプロフィールを削除",
+      "ko": "로컬 프로필 삭제",
+      "ar": "حذف الملف الشخصي المحلي",
+      "hi": "स्थानीय प्रोफ़ाइल हटाएँ"
+    }
+  },
+  {
+    "source": "Удалить учебный профиль из этого браузера?",
+    "translations": {
+      "ru": "Удалить учебный профиль из этого браузера?",
+      "en": "Delete the practice profile from this browser?",
+      "es": "¿Eliminar el perfil de práctica de este navegador?",
+      "pt": "Excluir o perfil de prática deste navegador?",
+      "fr": "Supprimer le profil d’essai de ce navigateur ?",
+      "de": "Übungsprofil aus diesem Browser löschen?",
+      "it": "Eliminare il profilo di prova da questo browser?",
+      "zh": "从此浏览器删除演示档案？",
+      "ja": "このブラウザーから練習用プロフィールを削除しますか？",
+      "ko": "이 브라우저에서 연습용 프로필을 삭제할까요?",
+      "ar": "هل تريد حذف الملف الشخصي التجريبي من هذا المتصفح؟",
+      "hi": "इस ब्राउज़र से अभ्यास प्रोफ़ाइल हटाएँ?"
+    }
+  },
+  {
+    "source": "Будут удалены только профиль и демо-сессия. Реестр задач и файлы сохранятся.",
+    "translations": {
+      "ru": "Будут удалены только профиль и демо-сессия. Реестр задач и файлы сохранятся.",
+      "en": "Only the profile and demo session will be removed. The task registry and files will remain.",
+      "es": "Solo se eliminarán el perfil y la sesión de demo. El registro de tareas y los archivos permanecerán.",
+      "pt": "Somente o perfil e a sessão de demonstração serão excluídos. O registro de tarefas e os arquivos permanecerão.",
+      "fr": "Seuls le profil et la session de démonstration seront supprimés. Le registre des tâches et les fichiers seront conservés.",
+      "de": "Nur Profil und Demo-Sitzung werden entfernt. Aufgabenregister und Dateien bleiben erhalten.",
+      "it": "Verranno rimossi solo il profilo e la sessione demo. Il registro attività e i file resteranno.",
+      "zh": "只删除档案和演示会话，任务登记表及文件将保留。",
+      "ja": "プロフィールとデモセッションのみ削除します。タスク台帳とファイルは残ります。",
+      "ko": "프로필과 데모 세션만 삭제합니다. 작업 목록과 파일은 유지됩니다.",
+      "ar": "سيُحذف الملف الشخصي والجلسة التجريبية فقط. سيبقى سجل المهام والملفات.",
+      "hi": "केवल प्रोफ़ाइल और डेमो सत्र हटेंगे। कार्य रजिस्टर और फ़ाइलें बनी रहेंगी।"
+    }
+  },
+  {
+    "source": "Да, удалить профиль",
+    "translations": {
+      "ru": "Да, удалить профиль",
+      "en": "Yes, delete profile",
+      "es": "Sí, eliminar perfil",
+      "pt": "Sim, excluir perfil",
+      "fr": "Oui, supprimer le profil",
+      "de": "Ja, Profil löschen",
+      "it": "Sì, elimina profilo",
+      "zh": "确认删除档案",
+      "ja": "はい、プロフィールを削除",
+      "ko": "예, 프로필 삭제",
+      "ar": "نعم، احذف الملف الشخصي",
+      "hi": "हाँ, प्रोफ़ाइल हटाएँ"
+    }
+  },
+  {
+    "source": "Профиль сохранён в этом браузере",
+    "translations": {
+      "ru": "Профиль сохранён в этом браузере",
+      "en": "Profile saved in this browser",
+      "es": "Perfil guardado en este navegador",
+      "pt": "Perfil salvo neste navegador",
+      "fr": "Profil enregistré dans ce navigateur",
+      "de": "Profil in diesem Browser gespeichert",
+      "it": "Profilo salvato in questo browser",
+      "zh": "档案已保存在此浏览器",
+      "ja": "このブラウザーにプロフィールを保存済み",
+      "ko": "이 브라우저에 프로필 저장됨",
+      "ar": "الملف الشخصي محفوظ في هذا المتصفح",
+      "hi": "प्रोफ़ाइल इस ब्राउज़र में सहेजी गई है"
+    }
+  },
+  {
+    "source": "Запись не подтверждена. Проверьте доступ к хранилищу и перезагрузите страницу.",
+    "translations": {
+      "ru": "Запись не подтверждена. Проверьте доступ к хранилищу и перезагрузите страницу.",
+      "en": "Writing was not confirmed. Check storage access and reload the page.",
+      "es": "La escritura no se confirmó. Comprueba el acceso al almacenamiento y recarga la página.",
+      "pt": "A gravação não foi confirmada. Verifique o acesso ao armazenamento e recarregue a página.",
+      "fr": "L’écriture n’est pas confirmée. Vérifiez l’accès au stockage et rechargez la page.",
+      "de": "Speichern nicht bestätigt. Speicherzugriff prüfen und Seite neu laden.",
+      "it": "Scrittura non confermata. Verifica l’accesso all’archivio e ricarica la pagina.",
+      "zh": "写入未确认。请检查存储权限并重新加载页面。",
+      "ja": "書き込みを確認できません。ストレージ権限を確認し、ページを再読み込みしてください。",
+      "ko": "저장이 확인되지 않았습니다. 저장소 접근을 확인하고 페이지를 새로고침하세요.",
+      "ar": "لم تُؤكد الكتابة. تحقق من صلاحية التخزين وأعد تحميل الصفحة.",
+      "hi": "लिखना पुष्ट नहीं हुआ। स्टोरेज की पहुँच जाँचें और पृष्ठ फिर लोड करें।"
+    }
+  },
+  {
+    "source": "Данные профиля изменились в другой вкладке. Перезагрузите страницу.",
+    "translations": {
+      "ru": "Данные профиля изменились в другой вкладке. Перезагрузите страницу.",
+      "en": "Profile data changed in another tab. Reload the page.",
+      "es": "Los datos del perfil cambiaron en otra pestaña. Recarga la página.",
+      "pt": "Os dados do perfil mudaram em outra aba. Recarregue a página.",
+      "fr": "Les données du profil ont changé dans un autre onglet. Rechargez la page.",
+      "de": "Die Profildaten wurden in einem anderen Tab geändert. Seite neu laden.",
+      "it": "I dati del profilo sono cambiati in un’altra scheda. Ricarica la pagina.",
+      "zh": "档案数据已在其他标签页更改。请重新加载页面。",
+      "ja": "別のタブでプロフィールが変更されました。ページを再読み込みしてください。",
+      "ko": "다른 탭에서 프로필이 변경되었습니다. 페이지를 새로고침하세요.",
+      "ar": "تغيرت بيانات الملف الشخصي في علامة تبويب أخرى. أعد تحميل الصفحة.",
+      "hi": "दूसरे टैब में प्रोफ़ाइल डेटा बदला है। पृष्ठ फिर लोड करें।"
+    }
+  },
+  {
+    "source": "Настоящая регистрация на своём хостинге",
+    "translations": {
+      "ru": "Настоящая регистрация на своём хостинге",
+      "en": "Real registration on your own hosting",
+      "es": "Registro real en tu propio alojamiento",
+      "pt": "Cadastro real na sua hospedagem",
+      "fr": "Une véritable inscription sur votre hébergement",
+      "de": "Echte Registrierung auf eigenem Hosting",
+      "it": "Registrazione reale sul proprio hosting",
+      "zh": "在自己的主机上启用真实注册",
+      "ja": "自分のホスティングでの実際の登録",
+      "ko": "자체 호스팅에서 실제 가입",
+      "ar": "تسجيل حقيقي على استضافتك",
+      "hi": "अपनी होस्टिंग पर वास्तविक पंजीकरण"
+    }
+  },
+  {
+    "source": "Для реальных пользователей нужны серверная авторизация, почтовый провайдер и проверка прав на каждый файл. План переноса доступен в исходниках.",
+    "translations": {
+      "ru": "Для реальных пользователей нужны серверная авторизация, почтовый провайдер и проверка прав на каждый файл. План переноса доступен в исходниках.",
+      "en": "Real users require server authorization, an email provider and permission checks for every file. The source includes a migration plan.",
+      "es": "Los usuarios reales requieren autorización del servidor, proveedor de correo y comprobación de permisos por archivo. El código incluye un plan de migración.",
+      "pt": "Usuários reais exigem autorização no servidor, provedor de e-mail e verificação de permissões de cada arquivo. O código inclui um plano de migração.",
+      "fr": "Des utilisateurs réels nécessitent une autorisation serveur, un fournisseur d’e-mail et un contrôle des droits sur chaque fichier. Le code source contient un plan de migration.",
+      "de": "Echte Nutzer benötigen serverseitige Autorisierung, einen E-Mail-Anbieter und Rechteprüfungen für jede Datei. Der Quellcode enthält einen Umzugsplan.",
+      "it": "Gli utenti reali richiedono autorizzazione server, un provider e-mail e verifica dei permessi per ogni file. Il codice sorgente include un piano di migrazione.",
+      "zh": "真实用户需要服务器授权、邮件服务商和每个文件的权限检查。源码中包含迁移计划。",
+      "ja": "実際のユーザーにはサーバー認可、メールプロバイダー、各ファイルの権限確認が必要です。ソースに移行計画があります。",
+      "ko": "실제 사용자에는 서버 권한 검사, 이메일 제공업체 및 각 파일의 권한 검증이 필요합니다. 소스에 이전 계획이 포함되어 있습니다.",
+      "ar": "يحتاج المستخدمون الحقيقيون إلى تفويض على الخادم ومزود بريد وفحص صلاحيات كل ملف. تتضمن الشيفرة خطة نقل.",
+      "hi": "वास्तविक उपयोगकर्ताओं के लिए सर्वर प्राधिकरण, ईमेल प्रदाता और हर फ़ाइल की अनुमति जाँच आवश्यक है। स्रोत में स्थानांतरण योजना है।"
+    }
+  },
+  {
+    "source": "Скачать исходники",
+    "translations": {
+      "ru": "Скачать исходники",
+      "en": "Download source",
+      "es": "Descargar código fuente",
+      "pt": "Baixar código-fonte",
+      "fr": "Télécharger le code source",
+      "de": "Quellcode herunterladen",
+      "it": "Scarica sorgenti",
+      "zh": "下载源码",
+      "ja": "ソースをダウンロード",
+      "ko": "소스 다운로드",
+      "ar": "تنزيل الشيفرة المصدرية",
+      "hi": "स्रोत कोड डाउनलोड करें"
+    }
+  },
+  {
+    "source": "Журнал учебного доступа",
+    "translations": {
+      "ru": "Журнал учебного доступа",
+      "en": "Practice access log",
+      "es": "Registro de acceso de práctica",
+      "pt": "Registro de acesso de prática",
+      "fr": "Journal d’accès d’essai",
+      "de": "Übungs-Zugangsprotokoll",
+      "it": "Registro accessi di prova",
+      "zh": "演示访问日志",
+      "ja": "練習用アクセスログ",
+      "ko": "연습용 접근 기록",
+      "ar": "سجل الوصول التجريبي",
+      "hi": "अभ्यास पहुँच लॉग"
+    }
+  },
+  {
+    "source": "Действий в этой вкладке пока нет.",
+    "translations": {
+      "ru": "Действий в этой вкладке пока нет.",
+      "en": "No actions in this tab yet.",
+      "es": "Todavía no hay acciones en esta pestaña.",
+      "pt": "Ainda não há ações nesta aba.",
+      "fr": "Aucune action dans cet onglet pour le moment.",
+      "de": "Noch keine Aktionen in diesem Tab.",
+      "it": "Nessuna azione in questa scheda per ora.",
+      "zh": "此标签页尚无操作。",
+      "ja": "このタブでの操作はまだありません。",
+      "ko": "이 탭에는 아직 작업이 없습니다.",
+      "ar": "لا توجد إجراءات في علامة التبويب هذه بعد.",
+      "hi": "इस टैब में अभी कोई कार्रवाई नहीं हुई।"
+    }
+  },
+  {
+    "source": "Роли описывают сценарий и не предоставляют настоящих прав доступа.",
+    "translations": {
+      "ru": "Роли описывают сценарий и не предоставляют настоящих прав доступа.",
+      "en": "Roles describe the scenario and grant no real access rights.",
+      "es": "Los roles describen el escenario y no conceden permisos reales.",
+      "pt": "Os papéis descrevem o cenário e não concedem permissões reais.",
+      "fr": "Les rôles décrivent le scénario et n’accordent aucun véritable droit d’accès.",
+      "de": "Rollen beschreiben das Szenario und gewähren keine echten Zugriffsrechte.",
+      "it": "I ruoli descrivono lo scenario e non concedono veri diritti di accesso.",
+      "zh": "角色仅描述场景，不授予真实访问权限。",
+      "ja": "ロールはシナリオの説明であり、実際のアクセス権を付与しません。",
+      "ko": "역할은 시나리오를 설명하며 실제 접근 권한을 부여하지 않습니다.",
+      "ar": "الأدوار تصف السيناريو ولا تمنح صلاحيات وصول حقيقية.",
+      "hi": "भूमिकाएँ परिदृश्य का वर्णन करती हैं और वास्तविक पहुँच अधिकार नहीं देतीं।"
+    }
+  },
+  {
+    "source": "В браузере хранится только вымышленный профиль. Код, сессия и журнал исчезают при перезагрузке.",
+    "translations": {
+      "ru": "В браузере хранится только вымышленный профиль. Код, сессия и журнал исчезают при перезагрузке.",
+      "en": "Only the fictional profile is stored in this browser. The code, session and log disappear on reload.",
+      "es": "El navegador solo almacena el perfil ficticio. El código, la sesión y el registro desaparecen al recargar.",
+      "pt": "O navegador armazena apenas o perfil fictício. Código, sessão e registro desaparecem ao recarregar.",
+      "fr": "Seul le profil fictif est enregistré dans ce navigateur. Le code, la session et le journal disparaissent au rechargement.",
+      "de": "Im Browser wird nur das fiktive Profil gespeichert. Code, Sitzung und Protokoll verschwinden beim Neuladen.",
+      "it": "Il browser conserva solo il profilo fittizio. Codice, sessione e registro scompaiono al ricaricamento.",
+      "zh": "浏览器仅保存虚构档案，验证码、会话和日志会在重新加载后消失。",
+      "ja": "ブラウザーには架空のプロフィールだけを保存します。コード、セッション、ログは再読み込みで消えます。",
+      "ko": "브라우저에는 가상 프로필만 저장됩니다. 코드, 세션, 기록은 새로고침하면 사라집니다.",
+      "ar": "يحفظ المتصفح الملف الشخصي الوهمي فقط. يختفي الرمز والجلسة والسجل عند إعادة التحميل.",
+      "hi": "ब्राउज़र में केवल काल्पनिक प्रोफ़ाइल रहती है। फिर लोड करने पर कोड, सत्र और लॉग मिट जाते हैं।"
+    }
+  },
+  {
+    "source": "Выберите учебный адрес",
+    "translations": {
+      "ru": "Выберите учебный адрес",
+      "en": "Choose a practice address",
+      "es": "Elige una dirección de práctica",
+      "pt": "Escolha um endereço de prática",
+      "fr": "Choisir une adresse d’essai",
+      "de": "Übungsadresse auswählen",
+      "it": "Scegli un indirizzo di prova",
+      "zh": "选择演示地址",
+      "ja": "練習用アドレスを選択",
+      "ko": "연습용 주소 선택",
+      "ar": "اختر عنوانًا تجريبيًا",
+      "hi": "अभ्यास का पता चुनें"
+    }
+  },
+  {
+    "source": "Проверьте локальный код",
+    "translations": {
+      "ru": "Проверьте локальный код",
+      "en": "Check the local code",
+      "es": "Comprueba el código local",
+      "pt": "Verifique o código local",
+      "fr": "Vérifier le code local",
+      "de": "Lokalen Code prüfen",
+      "it": "Verifica il codice locale",
+      "zh": "检查本地验证码",
+      "ja": "ローカルコードを確認",
+      "ko": "로컬 코드 확인",
+      "ar": "افحص الرمز المحلي",
+      "hi": "स्थानीय कोड जाँचें"
+    }
+  },
+  {
+    "source": "Откройте демо-кабинет",
+    "translations": {
+      "ru": "Откройте демо-кабинет",
+      "en": "Open the demo dashboard",
+      "es": "Abre el panel de demo",
+      "pt": "Abra o painel de demonstração",
+      "fr": "Ouvrir l’espace de démonstration",
+      "de": "Demo-Bereich öffnen",
+      "it": "Apri l’area demo",
+      "zh": "打开演示面板",
+      "ja": "デモダッシュボードを開く",
+      "ko": "데모 대시보드 열기",
+      "ar": "افتح اللوحة التجريبية",
+      "hi": "डेमो डैशबोर्ड खोलें"
+    }
+  },
+  {
+    "source": "Демо-код готов в локальном демоящике.",
+    "translations": {
+      "ru": "Учебный код готов в локальном ящике.",
+      "en": "Demo code is ready in the local demo inbox.",
+      "es": "El código está listo en la bandeja de demo local.",
+      "pt": "O código está pronto na caixa de demonstração local.",
+      "fr": "Le code est prêt dans la boîte de démonstration locale.",
+      "de": "Demo-Code im lokalen Demo-Postfach bereit.",
+      "it": "Il codice demo è pronto nella casella demo locale.",
+      "zh": "演示验证码已在本地演示收件箱中生成。",
+      "ja": "ローカルデモ受信箱にデモコードを生成しました。",
+      "ko": "로컬 데모 수신함에 데모 코드가 준비되었습니다.",
+      "ar": "الرمز التجريبي جاهز في الصندوق التجريبي المحلي.",
+      "hi": "स्थानीय डेमो इनबॉक्स में डेमो कोड तैयार है।"
+    }
+  },
+  {
+    "source": "Демо-профиль проверен локально. Сохранение подтверждено повторным чтением.",
+    "translations": {
+      "ru": "Демо-профиль проверен локально. Сохранение подтверждено повторным чтением.",
+      "en": "Demo profile checked locally. Saving was confirmed by reading it back.",
+      "es": "Perfil de demo comprobado localmente. El guardado se confirmó mediante una nueva lectura.",
+      "pt": "Perfil de demonstração verificado localmente. O salvamento foi confirmado pela releitura.",
+      "fr": "Profil de démonstration vérifié localement. L’enregistrement est confirmé par relecture.",
+      "de": "Demo-Profil lokal geprüft. Speicherung durch erneutes Lesen bestätigt.",
+      "it": "Profilo demo verificato localmente. Salvataggio confermato dalla rilettura.",
+      "zh": "演示档案已在本地检查，并通过重新读取确认保存。",
+      "ja": "デモプロフィールをローカルで確認しました。再読み取りにより保存を確認しました。",
+      "ko": "데모 프로필을 로컬에서 확인했습니다. 다시 읽어 저장을 확인했습니다.",
+      "ar": "فُحص الملف الشخصي التجريبي محليًا. تأكد الحفظ بإعادة القراءة.",
+      "hi": "डेमो प्रोफ़ाइल स्थानीय रूप से जाँची गई। दोबारा पढ़कर सहेजना पुष्ट किया गया।"
+    }
+  },
+  {
+    "source": "Демо-сессия завершена. Профиль остался в этом браузере.",
+    "translations": {
+      "ru": "Демо-сессия завершена. Профиль остался в этом браузере.",
+      "en": "Demo session ended. The profile remains in this browser.",
+      "es": "Sesión de demo finalizada. El perfil permanece en este navegador.",
+      "pt": "Sessão de demonstração encerrada. O perfil permanece neste navegador.",
+      "fr": "Session de démonstration terminée. Le profil reste dans ce navigateur.",
+      "de": "Demo-Sitzung beendet. Das Profil bleibt in diesem Browser.",
+      "it": "Sessione demo terminata. Il profilo rimane in questo browser.",
+      "zh": "演示会话已结束，档案仍保留在此浏览器中。",
+      "ja": "デモセッションが終了しました。プロフィールはこのブラウザーに残ります。",
+      "ko": "데모 세션이 종료되었습니다. 프로필은 이 브라우저에 남아 있습니다.",
+      "ar": "انتهت الجلسة التجريبية. بقي الملف الشخصي في هذا المتصفح.",
+      "hi": "डेमो सत्र समाप्त हुआ। प्रोफ़ाइल इस ब्राउज़र में बनी है।"
+    }
+  },
+  {
+    "source": "Настройки сохранены и перечитаны.",
+    "translations": {
+      "ru": "Настройки сохранены и перечитаны.",
+      "en": "Preferences saved and read back.",
+      "es": "Preferencias guardadas y leídas de nuevo.",
+      "pt": "Preferências salvas e relidas.",
+      "fr": "Préférences enregistrées et relues.",
+      "de": "Einstellungen gespeichert und erneut gelesen.",
+      "it": "Preferenze salvate e rilette.",
+      "zh": "设置已保存并重新读取。",
+      "ja": "設定を保存し、読み直して確認しました。",
+      "ko": "설정을 저장하고 다시 읽어 확인했습니다.",
+      "ar": "حُفظت الإعدادات وأُعيدت قراءتها.",
+      "hi": "सेटिंग सहेजी गई और फिर पढ़ी गई।"
+    }
+  },
+  {
+    "source": "Локальный профиль удалён; отсутствие записи проверено.",
+    "translations": {
+      "ru": "Локальный профиль удалён; отсутствие записи проверено.",
+      "en": "Local profile deleted; absence of the record verified.",
+      "es": "Perfil local eliminado; se verificó la ausencia del registro.",
+      "pt": "Perfil local excluído; ausência do registro verificada.",
+      "fr": "Profil local supprimé ; absence de l’enregistrement vérifiée.",
+      "de": "Lokales Profil gelöscht; fehlender Eintrag geprüft.",
+      "it": "Profilo locale eliminato; assenza del record verificata.",
+      "zh": "本地档案已删除，并已确认记录不存在。",
+      "ja": "ローカルプロフィールを削除し、記録がないことを確認しました。",
+      "ko": "로컬 프로필을 삭제하고 기록이 없음을 확인했습니다.",
+      "ar": "حُذف الملف الشخصي المحلي وتأكد غياب السجل.",
+      "hi": "स्थानीय प्रोफ़ाइल हटा दी गई; रिकॉर्ड का अभाव जाँचा गया।"
+    }
+  },
+  {
+    "source": "Состояние примера некорректно. Начните заново или сбросьте локальный профиль.",
+    "translations": {
+      "ru": "Состояние примера некорректно. Начните заново или сбросьте локальный профиль.",
+      "en": "The example state is invalid. Start again or reset the local profile.",
+      "es": "El estado del ejemplo es incorrecto. Empieza de nuevo o restablece el perfil local.",
+      "pt": "O estado do exemplo é inválido. Recomece ou redefina o perfil local.",
+      "fr": "L’état de l’exemple est invalide. Recommencez ou réinitialisez le profil local.",
+      "de": "Der Beispielzustand ist ungültig. Neu beginnen oder lokales Profil zurücksetzen.",
+      "it": "Lo stato dell’esempio non è valido. Ricomincia o reimposta il profilo locale.",
+      "zh": "示例状态无效。请重新开始或重置本地档案。",
+      "ja": "サンプルの状態が無効です。やり直すか、ローカルプロフィールをリセットしてください。",
+      "ko": "예시 상태가 올바르지 않습니다. 다시 시작하거나 로컬 프로필을 초기화하세요.",
+      "ar": "حالة المثال غير صالحة. ابدأ مجددًا أو أعد تعيين الملف الشخصي المحلي.",
+      "hi": "उदाहरण की स्थिति अमान्य है। फिर शुरू करें या स्थानीय प्रोफ़ाइल रीसेट करें।"
+    }
+  },
+  {
+    "source": "Используйте учебный адрес вида demo@example.test: латинские буквы, цифры, точка, дефис или подчёркивание.",
+    "translations": {
+      "ru": "Используйте учебный адрес вида demo@example.test: латинские буквы, цифры, точка, дефис или подчёркивание.",
+      "en": "Use a practice address such as demo@example.test: Latin letters, digits, dot, hyphen or underscore.",
+      "es": "Usa una dirección como demo@example.test: letras latinas, cifras, punto, guion o guion bajo.",
+      "pt": "Use um endereço como demo@example.test: letras latinas, números, ponto, hífen ou sublinhado.",
+      "fr": "Utilisez une adresse telle que demo@example.test : lettres latines, chiffres, point, tiret ou trait de soulignement.",
+      "de": "Eine Übungsadresse wie demo@example.test verwenden: lateinische Buchstaben, Ziffern, Punkt, Bindestrich oder Unterstrich.",
+      "it": "Usa un indirizzo come demo@example.test: lettere latine, cifre, punto, trattino o trattino basso.",
+      "zh": "请使用 demo@example.test 形式的演示地址：拉丁字母、数字、点、连字符或下划线。",
+      "ja": "demo@example.test のような練習用アドレスを使用してください。英字、数字、ピリオド、ハイフン、アンダースコアが使えます。",
+      "ko": "demo@example.test 형식의 연습용 주소를 사용하세요. 영문자, 숫자, 마침표, 하이픈, 밑줄을 사용할 수 있습니다.",
+      "ar": "استخدم عنوانًا مثل demo@example.test: أحرف لاتينية أو أرقام أو نقطة أو شرطة أو شرطة سفلية.",
+      "hi": "demo@example.test जैसा अभ्यास पता इस्तेमाल करें: लैटिन अक्षर, अंक, बिंदु, हाइफ़न या अंडरस्कोर।"
+    }
+  },
+  {
+    "source": "Подтвердите использование вымышленного адреса.",
+    "translations": {
+      "ru": "Подтвердите использование вымышленного адреса.",
+      "en": "Confirm use of a fictional address.",
+      "es": "Confirma el uso de una dirección ficticia.",
+      "pt": "Confirme o uso de um endereço fictício.",
+      "fr": "Confirmez l’utilisation d’une adresse fictive.",
+      "de": "Nutzung einer fiktiven Adresse bestätigen.",
+      "it": "Conferma l’uso di un indirizzo fittizio.",
+      "zh": "请确认使用虚构地址。",
+      "ja": "架空のアドレスを使うことを確認してください。",
+      "ko": "가상 주소 사용을 확인하세요.",
+      "ar": "أكد استخدام عنوان وهمي.",
+      "hi": "काल्पनिक पते के उपयोग की पुष्टि करें।"
+    }
+  },
+  {
+    "source": "Сначала завершите текущую демо-сессию.",
+    "translations": {
+      "ru": "Сначала завершите текущую демо-сессию.",
+      "en": "End the current demo session first.",
+      "es": "Finaliza primero la sesión de demo actual.",
+      "pt": "Encerre primeiro a sessão de demonstração atual.",
+      "fr": "Terminez d’abord la session de démonstration actuelle.",
+      "de": "Zuerst die aktuelle Demo-Sitzung beenden.",
+      "it": "Termina prima la sessione demo attuale.",
+      "zh": "请先结束当前演示会话。",
+      "ja": "まず現在のデモセッションを終了してください。",
+      "ko": "먼저 현재 데모 세션을 종료하세요.",
+      "ar": "أنه الجلسة التجريبية الحالية أولًا.",
+      "hi": "पहले वर्तमान डेमो सत्र समाप्त करें।"
+    }
+  },
+  {
+    "source": "Учебный профиль уже есть. Перейдите ко входу или удалите его для нового примера.",
+    "translations": {
+      "ru": "Учебный профиль уже есть. Перейдите ко входу или удалите его для нового примера.",
+      "en": "A practice profile already exists. Sign in or delete it to start a new example.",
+      "es": "Ya existe un perfil de práctica. Inicia sesión o elimínalo para crear otro ejemplo.",
+      "pt": "Já existe um perfil de prática. Entre ou exclua-o para começar outro exemplo.",
+      "fr": "Un profil d’essai existe déjà. Connectez-vous ou supprimez-le pour créer un autre exemple.",
+      "de": "Ein Übungsprofil besteht bereits. Anmelden oder für ein neues Beispiel löschen.",
+      "it": "Esiste già un profilo di prova. Accedi o eliminalo per iniziare un nuovo esempio.",
+      "zh": "演示档案已存在。请登录或删除它以开始新的示例。",
+      "ja": "練習用プロフィールがすでにあります。ログインするか、削除して新しい例を開始してください。",
+      "ko": "연습용 프로필이 이미 있습니다. 로그인하거나 삭제한 뒤 새 예시를 시작하세요.",
+      "ar": "يوجد ملف شخصي تجريبي بالفعل. سجل الدخول أو احذفه لبدء مثال جديد.",
+      "hi": "अभ्यास प्रोफ़ाइल पहले से है। साइन इन करें या नए उदाहरण के लिए उसे हटाएँ।"
+    }
+  },
+  {
+    "source": "Для этого адреса нет локального профиля. Начните с регистрации.",
+    "translations": {
+      "ru": "Для этого адреса нет локального профиля. Начните с регистрации.",
+      "en": "No local profile exists for this address. Start by registering.",
+      "es": "No hay perfil local para esta dirección. Empieza con el registro.",
+      "pt": "Não há perfil local para este endereço. Comece pelo cadastro.",
+      "fr": "Aucun profil local ne correspond à cette adresse. Commencez par l’inscription.",
+      "de": "Für diese Adresse besteht kein lokales Profil. Zuerst registrieren.",
+      "it": "Nessun profilo locale per questo indirizzo. Inizia dalla registrazione.",
+      "zh": "此地址没有本地档案，请先注册。",
+      "ja": "このアドレスのローカルプロフィールはありません。登録から始めてください。",
+      "ko": "이 주소의 로컬 프로필이 없습니다. 가입부터 시작하세요.",
+      "ar": "لا يوجد ملف شخصي محلي لهذا العنوان. ابدأ بالتسجيل.",
+      "hi": "इस पते के लिए स्थानीय प्रोफ़ाइल नहीं है। पंजीकरण से शुरू करें।"
+    }
+  },
+  {
+    "source": "Новый код можно создать через 30 секунд виртуального времени после предыдущего.",
+    "translations": {
+      "ru": "Новый код можно создать через 30 секунд виртуального времени после создания предыдущего.",
+      "en": "A new code can be created 30 seconds of virtual time after the previous one.",
+      "es": "Puedes crear un nuevo código 30 segundos de tiempo virtual después del anterior.",
+      "pt": "Um novo código pode ser criado 30 segundos de tempo virtual após o anterior.",
+      "fr": "Un nouveau code peut être créé 30 secondes de temps virtuel après le précédent.",
+      "de": "Ein neuer Code kann 30 Sekunden virtueller Zeit nach dem vorherigen erstellt werden.",
+      "it": "Un nuovo codice può essere creato 30 secondi di tempo virtuale dopo il precedente.",
+      "zh": "上一个验证码生成后，需经过30秒虚拟时间才能生成新验证码。",
+      "ja": "新しいコードは前のコードから仮想時間で30秒後に生成できます。",
+      "ko": "이전 코드 생성 후 가상 시간으로 30초가 지나면 새 코드를 만들 수 있습니다.",
+      "ar": "يمكن إنشاء رمز جديد بعد 30 ثانية من الوقت الافتراضي منذ الرمز السابق.",
+      "hi": "पिछले कोड के बाद आभासी समय के 30 सेकंड बीतने पर नया कोड बनाया जा सकता है।"
+    }
+  },
+  {
+    "source": "Код или сессия истекли в учебном времени. Запросите новый демо-код.",
+    "translations": {
+      "ru": "Код или сессия истекли в учебном времени. Запросите новый демо-код.",
+      "en": "The code or session expired in practice time. Request a new demo code.",
+      "es": "El código o la sesión caducaron en el tiempo de práctica. Solicita un nuevo código de demo.",
+      "pt": "O código ou a sessão expiraram no tempo de prática. Solicite outro código de demonstração.",
+      "fr": "Le code ou la session a expiré dans le temps d’essai. Demandez un nouveau code de démonstration.",
+      "de": "Code oder Sitzung sind in der Übungszeit abgelaufen. Einen neuen Demo-Code anfordern.",
+      "it": "Il codice o la sessione sono scaduti nel tempo di prova. Richiedi un nuovo codice demo.",
+      "zh": "验证码或会话已在演示时间中过期，请获取新的演示验证码。",
+      "ja": "練習時間でコードまたはセッションが期限切れです。新しいデモコードを取得してください。",
+      "ko": "코드 또는 세션이 연습 시간 기준으로 만료되었습니다. 새 데모 코드를 요청하세요.",
+      "ar": "انتهت صلاحية الرمز أو الجلسة في الوقت التجريبي. اطلب رمزًا تجريبيًا جديدًا.",
+      "hi": "अभ्यास समय में कोड या सत्र की अवधि समाप्त हुई। नया डेमो कोड माँगें।"
+    }
+  },
+  {
+    "source": "Три попытки использованы. Создайте новый демо-код после паузы.",
+    "translations": {
+      "ru": "Три попытки использованы. Создайте новый демо-код после паузы.",
+      "en": "Three attempts used. Create a new demo code after the pause.",
+      "es": "Se agotaron tres intentos. Crea otro código de demo después de la pausa.",
+      "pt": "Três tentativas usadas. Crie outro código de demonstração após a pausa.",
+      "fr": "Trois tentatives utilisées. Créez un nouveau code de démonstration après la pause.",
+      "de": "Drei Versuche verbraucht. Nach der Pause einen neuen Demo-Code erstellen.",
+      "it": "Tre tentativi utilizzati. Crea un nuovo codice demo dopo la pausa.",
+      "zh": "已使用三次尝试。请稍后生成新的演示验证码。",
+      "ja": "試行を三回使用しました。待機後に新しいデモコードを生成してください。",
+      "ko": "세 번의 시도를 사용했습니다. 잠시 후 새 데모 코드를 만드세요.",
+      "ar": "استُخدمت ثلاث محاولات. أنشئ رمزًا تجريبيًا جديدًا بعد الانتظار.",
+      "hi": "तीन प्रयास इस्तेमाल हो चुके हैं। विराम के बाद नया डेमो कोड बनाएँ।"
+    }
+  },
+  {
+    "source": "Код не совпадает. Проверьте цифры в локальном демоящике.",
+    "translations": {
+      "ru": "Код не совпадает. Проверьте цифры в учебном ящике.",
+      "en": "The code does not match. Check the digits in the local demo inbox.",
+      "es": "El código no coincide. Comprueba las cifras en la bandeja de demo local.",
+      "pt": "O código não corresponde. Verifique os números na caixa de demonstração local.",
+      "fr": "Le code ne correspond pas. Vérifiez les chiffres dans la boîte de démonstration locale.",
+      "de": "Der Code stimmt nicht. Die Ziffern im lokalen Demo-Postfach prüfen.",
+      "it": "Il codice non corrisponde. Controlla le cifre nella casella demo locale.",
+      "zh": "验证码不匹配。请检查本地演示收件箱中的数字。",
+      "ja": "コードが一致しません。ローカルデモ受信箱の数字を確認してください。",
+      "ko": "코드가 일치하지 않습니다. 로컬 데모 수신함의 숫자를 확인하세요.",
+      "ar": "الرمز غير مطابق. راجع الأرقام في الصندوق التجريبي المحلي.",
+      "hi": "कोड मेल नहीं खाता। स्थानीय डेमो इनबॉक्स के अंक जाँचें।"
+    }
+  },
+  {
+    "source": "Создан учебный код",
+    "translations": {
+      "ru": "Создан учебный код",
+      "en": "Practice code created",
+      "es": "Código de práctica creado",
+      "pt": "Código de prática criado",
+      "fr": "Code d’essai créé",
+      "de": "Übungscode erstellt",
+      "it": "Codice di prova creato",
+      "zh": "演示验证码已生成",
+      "ja": "練習用コードを生成",
+      "ko": "연습용 코드 생성됨",
+      "ar": "أُنشئ رمز تجريبي",
+      "hi": "अभ्यास कोड बनाया गया"
+    }
+  },
+  {
+    "source": "Создан вымышленный профиль",
+    "translations": {
+      "ru": "Создан вымышленный профиль",
+      "en": "Fictional profile created",
+      "es": "Perfil ficticio creado",
+      "pt": "Perfil fictício criado",
+      "fr": "Profil fictif créé",
+      "de": "Fiktives Profil erstellt",
+      "it": "Profilo fittizio creato",
+      "zh": "虚构档案已创建",
+      "ja": "架空のプロフィールを作成",
+      "ko": "가상 프로필 생성됨",
+      "ar": "أُنشئ ملف شخصي وهمي",
+      "hi": "काल्पनिक प्रोफ़ाइल बनाई गई"
+    }
+  },
+  {
+    "source": "Открыта демо-сессия",
+    "translations": {
+      "ru": "Открыта демо-сессия",
+      "en": "Demo session opened",
+      "es": "Sesión de demo abierta",
+      "pt": "Sessão de demonstração aberta",
+      "fr": "Session de démonstration ouverte",
+      "de": "Demo-Sitzung geöffnet",
+      "it": "Sessione demo aperta",
+      "zh": "演示会话已开启",
+      "ja": "デモセッションを開始",
+      "ko": "데모 세션 시작됨",
+      "ar": "فُتحت جلسة تجريبية",
+      "hi": "डेमो सत्र खोला गया"
+    }
+  },
+  {
+    "source": "Закрыта демо-сессия",
+    "translations": {
+      "ru": "Закрыта демо-сессия",
+      "en": "Demo session closed",
+      "es": "Sesión de demo cerrada",
+      "pt": "Sessão de demonstração fechada",
+      "fr": "Session de démonstration fermée",
+      "de": "Demo-Sitzung geschlossen",
+      "it": "Sessione demo chiusa",
+      "zh": "演示会话已关闭",
+      "ja": "デモセッションを終了",
+      "ko": "데모 세션 종료됨",
+      "ar": "أُغلقت جلسة تجريبية",
+      "hi": "डेमो सत्र बंद किया गया"
+    }
+  },
+  {
+    "source": "Отклонён неверный код",
+    "translations": {
+      "ru": "Отклонён неверный код",
+      "en": "Incorrect code rejected",
+      "es": "Código incorrecto rechazado",
+      "pt": "Código incorreto rejeitado",
+      "fr": "Code incorrect refusé",
+      "de": "Falscher Code abgelehnt",
+      "it": "Codice errato rifiutato",
+      "zh": "错误验证码已被拒绝",
+      "ja": "誤ったコードを拒否",
+      "ko": "잘못된 코드 거부됨",
+      "ar": "رُفض رمز خاطئ",
+      "hi": "गलत कोड अस्वीकार हुआ"
+    }
+  },
+  {
+    "source": "Исчерпан лимит попыток",
+    "translations": {
+      "ru": "Исчерпан лимит попыток",
+      "en": "Attempt limit reached",
+      "es": "Límite de intentos alcanzado",
+      "pt": "Limite de tentativas atingido",
+      "fr": "Limite de tentatives atteinte",
+      "de": "Versuchslimit erreicht",
+      "it": "Limite di tentativi raggiunto",
+      "zh": "已达到尝试次数上限",
+      "ja": "試行回数の上限に到達",
+      "ko": "시도 횟수 제한 도달",
+      "ar": "استُنفدت المحاولات المسموح بها",
+      "hi": "अनुमत प्रयास समाप्त हो गए"
+    }
+  },
+  {
+    "source": "Изменены настройки примера",
+    "translations": {
+      "ru": "Изменены настройки примера",
+      "en": "Example preferences changed",
+      "es": "Preferencias del ejemplo cambiadas",
+      "pt": "Preferências do exemplo alteradas",
+      "fr": "Préférences de l’exemple modifiées",
+      "de": "Beispieleinstellungen geändert",
+      "it": "Preferenze dell’esempio modificate",
+      "zh": "示例设置已更改",
+      "ja": "サンプル設定を変更",
+      "ko": "예시 설정 변경됨",
+      "ar": "تغيرت إعدادات المثال",
+      "hi": "उदाहरण की सेटिंग बदली गई"
+    }
+  },
+  {
+    "source": "Учебный код отменён",
+    "translations": {
+      "ru": "Учебный код отменён",
+      "en": "Practice code cancelled",
+      "es": "Código de práctica cancelado",
+      "pt": "Código de prática cancelado",
+      "fr": "Code d’essai annulé",
+      "de": "Übungscode abgebrochen",
+      "it": "Codice di prova annullato",
+      "zh": "演示验证码已取消",
+      "ja": "練習用コードをキャンセル",
+      "ko": "연습용 코드 취소됨",
+      "ar": "أُلغي الرمز التجريبي",
+      "hi": "अभ्यास कोड रद्द किया गया"
+    }
+  }
+]

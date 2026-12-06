@@ -1,0 +1,264 @@
+{
+  "scope": "390×844 iframe; four working pages; all observed after navigation settled",
+  "checks": [
+    {
+      "buttons": [
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Модель"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Запись расхода"
+        }
+      ],
+      "metrics": [
+        {
+          "overflow": false,
+          "text": "73 300 000"
+        },
+        {
+          "overflow": false,
+          "text": "61 500 000\n/ 41 000 000"
+        },
+        {
+          "overflow": false,
+          "text": "11 800 000\n/ 93"
+        },
+        {
+          "overflow": false,
+          "text": "417,70 $"
+        }
+      ],
+      "page": "Модели, токены и расходы",
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "buttons": [
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 46,
+          "overflow": false,
+          "text": "Скачать Markdown"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 46,
+          "overflow": false,
+          "text": "Экспорт JSON"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 46,
+          "overflow": false,
+          "text": "Импорт JSON"
+        }
+      ],
+      "metrics": [],
+      "page": "Техническая спецификация",
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "buttons": [
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Запустить тесты"
+        }
+      ],
+      "metrics": [],
+      "page": "Лаборатория тестов",
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "buttons": [
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 46,
+          "overflow": false,
+          "text": "Исходный код"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 46,
+          "overflow": false,
+          "text": "Инструкция по переносу"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Руководство по серверу"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Персональный доступ"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Файлы"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "О демо и данных"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Копировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Копировать описание"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Поделиться через устройство"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 94.96875,
+          "overflow": false,
+          "text": "VK\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "YouTube\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "Instagram\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 130.96875,
+          "overflow": false,
+          "text": "X\nОткрыть форму"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "LinkedIn\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 130.96875,
+          "overflow": false,
+          "text": "Telegram\nОткрыть форму"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 130.96875,
+          "overflow": false,
+          "text": "WhatsApp\nОткрыть форму"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "Facebook\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "Reddit\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 118.375,
+          "overflow": false,
+          "text": "Threads\nОткрыть форму"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 130.96875,
+          "overflow": false,
+          "text": "Bluesky\nОткрыть форму"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "Pinterest\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 82.375,
+          "overflow": false,
+          "text": "TikTok\nКопировать ссылку"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Было полезно"
+        },
+        {
+          "align": "center",
+          "fontSize": "14px",
+          "height": 44,
+          "overflow": false,
+          "text": "Поставить звезду на GitHub"
+        }
+      ],
+      "metrics": [],
+      "page": "Код и свой хостинг",
+      "scrollWidth": 375,
+      "width": 375
+    }
+  ]
+}

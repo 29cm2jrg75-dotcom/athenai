@@ -1,0 +1,32 @@
+[
+  {
+    "language": "ru",
+    "scroll": 337,
+    "width": 337,
+    "document": {
+      "dir": "ltr",
+      "scroll": 375,
+      "width": 375
+    }
+  },
+  {
+    "language": "en",
+    "scroll": 337,
+    "width": 337,
+    "document": {
+      "dir": "ltr",
+      "scroll": 375,
+      "width": 375
+    }
+  },
+  {
+    "language": "ar",
+    "scroll": 337,
+    "width": 337,
+    "document": {
+      "dir": "rtl",
+      "scroll": 375,
+      "width": 375
+    }
+  }
+]

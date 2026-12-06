@@ -1,0 +1,142 @@
+{
+  "schema": "athenos.publication-browser-checks.v1",
+  "date": "2026-12-05",
+  "scope": "Local Chromium preview; narrow pages tested in 390×844 iframes, not on physical mobile devices. No public visibility, indexing or external Guardian decision verified.",
+  "source_checks": [
+    {
+      "footerLinks": [
+        {
+          "text": "О HaLab · на русском",
+          "url": "./about/"
+        },
+        {
+          "text": "Руководство · на русском",
+          "url": "./guide/"
+        }
+      ],
+      "lang": "ru",
+      "overflow": false,
+      "page": "overview",
+      "title": "HaLab — лаборатория передачи задач между ИИ-агентами · AthenOS"
+    },
+    {
+      "page": "overview",
+      "action": "copy-configured-url",
+      "clipboardMatches": false
+    },
+    {
+      "mainText": 3272,
+      "overflow": false,
+      "page": "about",
+      "title": "Для чего нужен HaLab — лаборатория передачи задач ИИ-агентам"
+    },
+    {
+      "overflow": false,
+      "page": "guide",
+      "steps": 6,
+      "title": "Как проверить передачу задачи между ИИ-агентами — руководство HaLab"
+    },
+    {
+      "dir": "ltr",
+      "footer": [
+        "About HaLab · Russian",
+        "Guide · Russian"
+      ],
+      "lang": "en",
+      "overflow": false,
+      "page": "localized-footer",
+      "title": "AthenOS · HaLab · HANDOFF LAB"
+    },
+    {
+      "dir": "rtl",
+      "footer": [
+        "عن HaLab · بالروسية",
+        "الدليل · بالروسية"
+      ],
+      "lang": "ar",
+      "overflow": false,
+      "page": "localized-footer",
+      "title": "AthenOS · HaLab · مختبر تسليم المهام"
+    },
+    {
+      "dir": "ltr",
+      "footer": [
+        "О HaLab · на русском",
+        "Руководство · на русском"
+      ],
+      "lang": "ru",
+      "overflow": false,
+      "page": "localized-footer",
+      "title": "HaLab — лаборатория передачи задач между ИИ-агентами · AthenOS"
+    },
+    {
+      "page": "overview",
+      "action": "clipboard-verification-limit",
+      "status": "unknown",
+      "reason": "Browser API reported copied; Browser Use virtual clipboard is empty and cannot verify that browser clipboard."
+    },
+    {
+      "page": "about",
+      "layout": "390px iframe",
+      "overflow": false,
+      "scrollWidth": 375,
+      "title": "Для чего нужен HaLab — лаборатория передачи задач ИИ-агентам",
+      "width": 375
+    },
+    {
+      "page": "guide",
+      "layout": "390px iframe",
+      "overflow": false,
+      "scrollWidth": 375,
+      "title": "Как проверить передачу задачи между ИИ-агентами — руководство HaLab",
+      "width": 375
+    }
+  ],
+  "portable_initial": {
+    "navigation_buttons": 14,
+    "main_heading": "Каждая передача.Каждое решение.",
+    "brand_loaded": true,
+    "document_links_are_local_blobs": true
+  },
+  "portable_checks": [
+    {
+      "csp": "default-src 'none'; script-src 'none'; style-src 'sha256-OPHfjPc2kByMdtL3ZOQ7PJw5qFOnyI1JOUgZxLWrXbs='; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'",
+      "images": [
+        {
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "page": "offline-guide",
+      "sections": [
+        "about",
+        "guide"
+      ],
+      "title": "AthenOS · HaLab — автономная справка"
+    },
+    {
+      "page": "offline-guide",
+      "action": "download-source",
+      "status": "unknown",
+      "reason": "Browser tool refused download event from Blob document: Blob downloads require the current web origin; no completed path was returned."
+    },
+    {
+      "page": "portable-main",
+      "action": "download-source",
+      "bytes": 2653286,
+      "sha256": "8bb4f25991f52e32a08374a1ccf104f3aac4e821597f608bf2b65f8007f2714d",
+      "expectedSha256": "8bb4f25991f52e32a08374a1ccf104f3aac4e821597f608bf2b65f8007f2714d",
+      "match": true
+    },
+    {
+      "page": "offline-guide",
+      "action": "source-link-target",
+      "sameAsVerifiedMainDownload": true
+    }
+  ],
+  "artifact_basis": {
+    "portable_sha256": "872bb241ca64a5b9af11274c3269c5110be2e55acd2a855361de620ffd31d3a5",
+    "source_zip_sha256": "8bb4f25991f52e32a08374a1ccf104f3aac4e821597f608bf2b65f8007f2714d",
+    "note": "The application runtime and download checks preceded packaging this report and a multilingual description clarification. Final package hashes and download checks are recorded in a separate release receipt, not recursively embedded in the ZIP it verifies."
+  }
+}

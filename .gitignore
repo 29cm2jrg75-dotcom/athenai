@@ -1,0 +1,10 @@
+dist/qa/
+*.tar.gz
+node_modules/
+.DS_Store
+.athenos-data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*

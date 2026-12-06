@@ -1,0 +1,34 @@
+{
+  "scope": "Local tests of the retry-order correction. This is measured QA, separate from synthetic work data; not an external Guardian decision or a production result.",
+  "date": "2026-12-06",
+  "timezone": "Europe/Samara",
+  "candidate": "retry-order-fix-20261206",
+  "command": "node --test --test-reporter=tap tests/*.test.mjs",
+  "result": "PASS",
+  "summary": {
+    "tests": 390,
+    "pass": 390,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "change": "The handoff dialog selects the accepted attempt with the largest revision, independent of imported array order. Core authorization and validation are unchanged.",
+  "regression_tests": {
+    "file": "tests/handoff-ui.test.mjs",
+    "count": 3,
+    "checks": [
+      "Normal and reordered valid import pick r2 for r3; skipped predecessor still blocked; history unchanged.",
+      "Other tasks, duplicate attempts and blocked attempts are ignored.",
+      "First handoff and an exact replay do not open a retry dialog."
+    ],
+    "method": "The actual startHandoff handler is read from app.mjs and executed with a controlled dialog adapter.",
+    "negative_control": "All three tests failed against the previous handler before the correction.",
+    "browser_integration": "not repeated for this narrow correction"
+  },
+  "runtime_app_sha256": "61856a025555c1bdabfec27632799ad275fb5ed4b6e48a30b195a1a9b915f051",
+  "core_sha256": "b242d09aeac1a0ca32d38d598f9e201fefe19d64a3063cac39492095cf7b6796",
+  "guardian_l3": "pending separate follow-up review",
+  "published_candidate": "not published at report creation",
+  "source_cleanup": "Four unused legacy ru values in i18n/source.json now match the neutral UTC labels already used by the active Russian catalog. No runtime localization changed."
+}

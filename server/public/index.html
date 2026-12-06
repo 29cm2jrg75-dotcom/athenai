@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="AthenOS · локальный серверный прототип на синтетических данных.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>AthenOS · Серверный кабинет</title>
+  <link rel="icon" href="/athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="/portal/portal.css">
+  <script type="module" src="/portal/portal.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#portal-main">К содержимому</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AthenOS"><img class="portal-brand-asset" src="/athenos-mark.png" alt="" width="48" height="48"><span>AthenOS<small>Серверный кабинет</small></span></a>
+    <div class="top-actions">
+      <label class="visually-hidden" for="language-select">Язык интерфейса</label>
+      <select id="language-select" aria-label="Язык интерфейса"></select>
+      <button id="motion-toggle" class="icon-button" type="button" aria-label="Остановить анимацию" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+      <a class="button secondary back-link" href="/">Лаборатория задач</a>
+    </div>
+  </header>
+  <main id="portal-main" tabindex="-1">
+    <div id="portal-root" aria-live="off"></div>
+  </main>
+  <footer class="footer"><span>AthenOS · <span>Серверный кабинет</span></span><div><a href="/AthenOS_Source.zip" download="AthenOS_Source.zip">Исходный код</a><a href="/SELF_HOSTING.md" download="SELF_HOSTING.md">Инструкция по переносу</a><a href="/GLOSSARY.md" download="GLOSSARY.md">Словарь терминов · русский</a><a href="/">Лаборатория задач</a></div></footer>
+  <div id="portal-toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title"></dialog>
+</body>
+</html>

@@ -1,0 +1,240 @@
+[
+  {
+    "source": "ЛОКАЛЬНАЯ ЗАПИСЬ",
+    "translations": {
+      "ru": "ЛОКАЛЬНАЯ ЗАПИСЬ",
+      "en": "LOCAL RECORD",
+      "es": "REGISTRO LOCAL",
+      "pt": "REGISTRO LOCAL",
+      "fr": "ENTRÉE LOCALE",
+      "de": "LOKALER EINTRAG",
+      "it": "REGISTRAZIONE LOCALE",
+      "zh": "本地记录",
+      "ja": "ローカル記録",
+      "ko": "로컬 기록",
+      "ar": "سجل محلي",
+      "hi": "स्थानीय रिकॉर्ड"
+    }
+  },
+  {
+    "source": "СИНТЕТИЧЕСКИЙ ПРИМЕР",
+    "translations": {
+      "ru": "УЧЕБНЫЙ ПРИМЕР",
+      "en": "SYNTHETIC EXAMPLE",
+      "es": "EJEMPLO SINTÉTICO",
+      "pt": "EXEMPLO SINTÉTICO",
+      "fr": "EXEMPLE SYNTHÉTIQUE",
+      "de": "SYNTHETISCHES BEISPIEL",
+      "it": "ESEMPIO SINTETICO",
+      "zh": "模拟示例",
+      "ja": "模擬例",
+      "ko": "모의 예시",
+      "ar": "مثال محاكى",
+      "hi": "सिंथेटिक उदाहरण"
+    }
+  },
+  {
+    "source": "Дата записи",
+    "translations": {
+      "ru": "Дата записи",
+      "en": "Record date",
+      "es": "Fecha del registro",
+      "pt": "Data do registro",
+      "fr": "Date de l’entrée",
+      "de": "Eintragsdatum",
+      "it": "Data della registrazione",
+      "zh": "记录日期",
+      "ja": "記録日",
+      "ko": "기록 날짜",
+      "ar": "تاريخ السجل",
+      "hi": "रिकॉर्ड की तारीख"
+    }
+  },
+  {
+    "source": "{n0} расхождений. Только синтетическая модель.",
+    "translations": {
+      "ru": "{n0} расхождений. Только учебная модель.",
+      "en": "Mismatches: {n0}. Synthetic model only.",
+      "es": "Discrepancias: {n0}. Solo modelo sintético.",
+      "pt": "Divergências: {n0}. Apenas modelo sintético.",
+      "fr": "Écarts : {n0}. Modèle synthétique uniquement.",
+      "de": "Abweichungen: {n0}. Nur synthetisches Modell.",
+      "it": "Discrepanze: {n0}. Solo modello sintetico.",
+      "zh": "{n0} 项不一致。仅限模拟模型。",
+      "ja": "不一致 {n0} 件。模擬モデルのみ。",
+      "ko": "불일치 {n0}건. 모의 모델만 해당합니다.",
+      "ar": "حالات عدم التطابق: {n0}. نموذج محاكى فقط.",
+      "hi": "{n0} असंगतियाँ। केवल सिंथेटिक मॉडल।"
+    }
+  },
+  {
+    "source": "чистые встроенные fixtures",
+    "translations": {
+      "ru": "изолированные встроенные тестовые данные",
+      "en": "isolated built-in test fixtures",
+      "es": "datos de prueba integrados y aislados",
+      "pt": "dados de teste integrados e isolados",
+      "fr": "jeux de test intégrés isolés",
+      "de": "isolierte integrierte Testdatensätze",
+      "it": "dati di test integrati isolati",
+      "zh": "隔离的内置测试数据",
+      "ja": "分離された組み込みテストデータ",
+      "ko": "격리된 내장 테스트 데이터",
+      "ar": "بيانات اختبار مدمجة ومعزولة",
+      "hi": "अलग रखे गए अंतर्निहित परीक्षण डेटा"
+    }
+  },
+  {
+    "source": "Все модели, задачи и даты",
+    "translations": {
+      "ru": "Все модели, задачи и даты",
+      "en": "All models, tasks and dates",
+      "es": "Todos los modelos, tareas y fechas",
+      "pt": "Todos os modelos, tarefas e datas",
+      "fr": "Tous les modèles, tâches et dates",
+      "de": "Alle Modelle, Aufgaben und Datumsangaben",
+      "it": "Tutti i modelli, tutte le attività e tutte le date",
+      "zh": "所有模型、任务和日期",
+      "ja": "すべてのモデル、タスク、日付",
+      "ko": "모든 모델, 작업 및 날짜",
+      "ar": "جميع النماذج والمهام والتواريخ",
+      "hi": "सभी मॉडल, कार्य और तारीखें"
+    }
+  },
+  {
+    "source": "Фильтры отчёта не меняют этот остаток.",
+    "translations": {
+      "ru": "Фильтры отчёта не меняют этот остаток.",
+      "en": "Report filters do not change this remaining amount.",
+      "es": "Los filtros del informe no modifican este importe restante.",
+      "pt": "Os filtros do relatório não alteram este valor restante.",
+      "fr": "Les filtres du rapport ne changent pas ce montant restant.",
+      "de": "Berichtsfilter ändern diesen Restbetrag nicht.",
+      "it": "I filtri del rapporto non modificano questo importo residuo.",
+      "zh": "报告筛选条件不会改变此剩余金额。",
+      "ja": "レポートのフィルターはこの残額に影響しません。",
+      "ko": "보고서 필터는 이 잔여 금액을 변경하지 않습니다.",
+      "ar": "لا تغيّر عوامل تصفية التقرير هذا المبلغ المتبقي.",
+      "hi": "रिपोर्ट के फ़िल्टर इस शेष राशि को नहीं बदलते।"
+    }
+  },
+  {
+    "source": "Введено:",
+    "translations": {
+      "ru": "Введено:",
+      "en": "Recorded:",
+      "es": "Registrado:",
+      "pt": "Registrado:",
+      "fr": "Enregistré :",
+      "de": "Erfasst:",
+      "it": "Registrato:",
+      "zh": "录入时间：",
+      "ja": "記録日時：",
+      "ko": "입력 시각:",
+      "ar": "وقت التسجيل:",
+      "hi": "दर्ज किया गया:"
+    }
+  },
+  {
+    "source": "{n0} вызовов",
+    "translations": {
+      "ru": "Вызовы: {n0}",
+      "en": "Calls: {n0}",
+      "es": "Llamadas: {n0}",
+      "pt": "Chamadas: {n0}",
+      "fr": "Appels : {n0}",
+      "de": "Aufrufe: {n0}",
+      "it": "Chiamate: {n0}",
+      "zh": "{n0} 次调用",
+      "ja": "呼び出し {n0} 回",
+      "ko": "호출 {n0}회",
+      "ar": "الاستدعاءات: {n0}",
+      "hi": "{n0} कॉल"
+    }
+  },
+  {
+    "source": "Основание:",
+    "translations": {
+      "ru": "Основание:",
+      "en": "Basis:",
+      "es": "Fundamento:",
+      "pt": "Fundamento:",
+      "fr": "Fondement :",
+      "de": "Grundlage:",
+      "it": "Fondamento:",
+      "zh": "依据：",
+      "ja": "根拠：",
+      "ko": "근거:",
+      "ar": "الأساس:",
+      "hi": "आधार:"
+    }
+  },
+  {
+    "source": "есть расхождения",
+    "translations": {
+      "ru": "есть расхождения",
+      "en": "mismatches found",
+      "es": "hay discrepancias",
+      "pt": "há divergências",
+      "fr": "écarts constatés",
+      "de": "Abweichungen vorhanden",
+      "it": "sono presenti discrepanze",
+      "zh": "存在不一致",
+      "ja": "不一致あり",
+      "ko": "불일치 있음",
+      "ar": "توجد حالات عدم تطابق",
+      "hi": "असंगतियाँ मिलीं"
+    }
+  },
+  {
+    "source": "ожидания совпали",
+    "translations": {
+      "ru": "ожидания совпали",
+      "en": "expectations matched",
+      "es": "coincide con lo esperado",
+      "pt": "corresponde ao esperado",
+      "fr": "conforme aux attentes",
+      "de": "Erwartungen erfüllt",
+      "it": "corrisponde alle attese",
+      "zh": "符合预期",
+      "ja": "期待どおり",
+      "ko": "예상과 일치",
+      "ar": "النتائج مطابقة للتوقعات",
+      "hi": "अपेक्षाओं से मेल खाता है"
+    }
+  },
+  {
+    "source": "исполнитель unknown",
+    "translations": {
+      "ru": "исполнитель неизвестен",
+      "en": "executor unknown",
+      "es": "ejecutor desconocido",
+      "pt": "executor desconhecido",
+      "fr": "exécutant inconnu",
+      "de": "Ausführender unbekannt",
+      "it": "esecutore sconosciuto",
+      "zh": "执行者未知",
+      "ja": "実行担当者不明",
+      "ko": "실행 담당자 알 수 없음",
+      "ar": "المنفّذ غير معروف",
+      "hi": "निष्पादक अज्ञात"
+    }
+  },
+  {
+    "source": "Открыть",
+    "translations": {
+      "ru": "Открыть",
+      "en": "Open",
+      "es": "Abrir",
+      "pt": "Abrir",
+      "fr": "Ouvrir",
+      "de": "Öffnen",
+      "it": "Apri",
+      "zh": "打开",
+      "ja": "開く",
+      "ko": "열기",
+      "ar": "فتح",
+      "hi": "खोलें"
+    }
+  }
+]

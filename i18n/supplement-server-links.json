@@ -1,0 +1,138 @@
+[
+  {
+    "source": "Серверный модуль для своего хостинга",
+    "translations": {
+      "ru": "Серверный модуль для своего хостинга",
+      "en": "Server module for your own hosting",
+      "es": "Módulo de servidor para tu alojamiento",
+      "pt": "Módulo de servidor para sua hospedagem",
+      "fr": "Module serveur pour votre hébergement",
+      "de": "Servermodul für eigenes Hosting",
+      "it": "Modulo server per il tuo hosting",
+      "zh": "用于自有托管的服务器模块",
+      "ja": "独自ホスティング用サーバーモジュール",
+      "ko": "자체 호스팅용 서버 모듈",
+      "ar": "وحدة خادم للاستضافة الخاصة",
+      "hi": "अपनी होस्टिंग के लिए सर्वर मॉड्यूल"
+    }
+  },
+  {
+    "source": "Локальный прототип",
+    "translations": {
+      "ru": "Локальный прототип",
+      "en": "Local prototype",
+      "es": "Prototipo local",
+      "pt": "Protótipo local",
+      "fr": "Prototype local",
+      "de": "Lokaler Prototyp",
+      "it": "Prototipo locale",
+      "zh": "本地原型",
+      "ja": "ローカルプロトタイプ",
+      "ko": "로컬 프로토타입",
+      "ar": "نموذج أولي محلي",
+      "hi": "स्थानीय प्रोटोटाइप"
+    }
+  },
+  {
+    "source": "Сессии, личные файлы и журнал событий проверяются на локальном сервере.",
+    "translations": {
+      "ru": "Сессии, личные файлы и журнал событий проверяются на локальном сервере.",
+      "en": "Sessions, personal files and the event log are tested on a local server.",
+      "es": "Las sesiones, los archivos personales y el registro de eventos se prueban en un servidor local.",
+      "pt": "Sessões, arquivos pessoais e o registro de eventos são testados em um servidor local.",
+      "fr": "Les sessions, les fichiers personnels et le journal des événements sont testés sur un serveur local.",
+      "de": "Sitzungen, persönliche Dateien und das Ereignisprotokoll werden auf einem lokalen Server geprüft.",
+      "it": "Sessioni, file personali e registro eventi vengono verificati su un server locale.",
+      "zh": "会话、个人文件和事件日志在本地服务器上测试。",
+      "ja": "セッション、個人ファイル、イベントログをローカルサーバーで検証します。",
+      "ko": "세션, 개인 파일, 이벤트 로그를 로컬 서버에서 테스트합니다.",
+      "ar": "تُختبر الجلسات والملفات الشخصية وسجل الأحداث على خادم محلي.",
+      "hi": "सत्र, निजी फ़ाइलें और घटना लॉग स्थानीय सर्वर पर जाँचे जाते हैं।"
+    }
+  },
+  {
+    "source": "Учебный ящик не подтверждает владение почтой. Реальная доставка и production отключены.",
+    "translations": {
+      "ru": "Учебный ящик не подтверждает владение почтой. Реальная доставка писем и производственная среда отключены.",
+      "en": "The training inbox does not verify email ownership. Real delivery and production are disabled.",
+      "es": "El buzón de práctica no verifica la titularidad de la dirección de correo electrónico. El envío real y la producción están desactivados.",
+      "pt": "A caixa de treino não verifica a titularidade do endereço de e-mail. O envio real e a produção estão desativados.",
+      "fr": "La boîte de test ne vérifie pas la propriété de l’adresse email. L’envoi réel et la production sont désactivés.",
+      "de": "Das Übungspostfach bestätigt nicht die Inhaberschaft der E-Mail-Adresse. Echter Versand und Produktivbetrieb sind deaktiviert.",
+      "it": "La casella di prova non verifica la titolarità dell’indirizzo e-mail. L’invio reale e la produzione sono disabilitati.",
+      "zh": "练习收件箱不验证邮箱所有权。实际邮件发送和生产模式已禁用。",
+      "ja": "練習用受信箱はメールアドレスの所有権を確認しません。実際の送信と本番モードは無効です。",
+      "ko": "연습용 받은편지함은 이메일 소유권을 확인하지 않습니다. 실제 발송과 운영 모드는 비활성화되어 있습니다.",
+      "ar": "صندوق التدريب لا يتحقق من ملكية البريد الإلكتروني. الإرسال الفعلي ووضع الإنتاج معطلان.",
+      "hi": "अभ्यास इनबॉक्स ईमेल के स्वामित्व की पुष्टि नहीं करता। वास्तविक भेजना और प्रोडक्शन बंद हैं।"
+    }
+  },
+  {
+    "source": "После распаковки исходников:",
+    "translations": {
+      "ru": "После распаковки исходников:",
+      "en": "After extracting the source:",
+      "es": "Después de extraer el código:",
+      "pt": "Após extrair o código:",
+      "fr": "Après extraction du code source :",
+      "de": "Nach dem Entpacken des Quellcodes:",
+      "it": "Dopo aver estratto il codice:",
+      "zh": "解压源代码后：",
+      "ja": "ソースコードを展開した後：",
+      "ko": "소스 코드 압축을 푼 후:",
+      "ar": "بعد فك ضغط الشفرة المصدرية:",
+      "hi": "स्रोत कोड निकालने के बाद:"
+    }
+  },
+  {
+    "source": "Открыть локальный кабинет",
+    "translations": {
+      "ru": "Открыть локальный кабинет",
+      "en": "Open local portal",
+      "es": "Abrir portal local",
+      "pt": "Abrir portal local",
+      "fr": "Ouvrir l’espace local",
+      "de": "Lokales Portal öffnen",
+      "it": "Apri il portale locale",
+      "zh": "打开本地门户",
+      "ja": "ローカルポータルを開く",
+      "ko": "로컬 포털 열기",
+      "ar": "فتح البوابة المحلية",
+      "hi": "स्थानीय पोर्टल खोलें"
+    }
+  },
+  {
+    "source": "Руководство по серверу",
+    "translations": {
+      "ru": "Руководство по серверу",
+      "en": "Server guide",
+      "es": "Guía del servidor",
+      "pt": "Guia do servidor",
+      "fr": "Guide du serveur",
+      "de": "Serverhandbuch",
+      "it": "Guida del server",
+      "zh": "服务器指南",
+      "ja": "サーバーガイド",
+      "ko": "서버 가이드",
+      "ar": "دليل الخادم",
+      "hi": "सर्वर गाइड"
+    }
+  },
+  {
+    "source": "Серверный модуль входит в исходники и запускается отдельно от статического демо.",
+    "translations": {
+      "ru": "Серверный модуль входит в исходники и запускается отдельно от статического демо.",
+      "en": "The server module is included in the source and runs separately from the static demo.",
+      "es": "El módulo de servidor se incluye en el código y se ejecuta por separado de la demo estática.",
+      "pt": "O módulo de servidor está incluído no código e é executado separadamente da demonstração estática.",
+      "fr": "Le module serveur est inclus dans le code source et fonctionne séparément de la démo statique.",
+      "de": "Das Servermodul ist im Quellcode enthalten und läuft getrennt von der statischen Demo.",
+      "it": "Il modulo server è incluso nel codice e viene eseguito separatamente dalla demo statica.",
+      "zh": "源代码包含服务器模块，该模块与静态演示分开运行。",
+      "ja": "サーバーモジュールはソースコードに含まれ、静的デモとは別に実行されます。",
+      "ko": "서버 모듈은 소스 코드에 포함되며 정적 데모와 별도로 실행됩니다.",
+      "ar": "وحدة الخادم مضمنة في الشفرة وتعمل بشكل منفصل عن العرض الثابت.",
+      "hi": "सर्वर मॉड्यूल स्रोत कोड में शामिल है और स्थिर डेमो से अलग चलता है।"
+    }
+  }
+]

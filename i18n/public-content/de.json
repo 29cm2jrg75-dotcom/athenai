@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "subtitle": "HaLab · Labor für Aufgabenübergaben",
+    "skip": "Zum Inhalt springen",
+    "nav": "Bereiche der Website",
+    "lab": "Labor",
+    "about": "Über HaLab",
+    "guide": "Erstes Szenario",
+    "language": "Sprache wählen",
+    "contents": "Auf dieser Seite",
+    "openLab": "Labor öffnen",
+    "download": "Quellcode herunterladen",
+    "devGuide": "Entwicklungsanleitung",
+    "license": "MIT-Lizenz",
+    "downloadsLanguageNote": "Das Archiv enthält Code und Tests. Die Entwicklungsanleitung ist auf Russisch.",
+    "footer": "HaLab ist ein unabhängiges Demonstrationsprojekt von AthenOS, das mit KI-Unterstützung erstellt wurde. Es ist kein OpenAI-Produkt und beansprucht keine Unterstützung durch OpenAI.",
+    "offlineTitle": "AthenOS · HaLab — Offline-Anleitung",
+    "offlineReturnTitle": "Zum Labor zurückkehren",
+    "offlineReturnHint": "Diese Anleitung wurde in einem eigenen Tab geöffnet. Kehren Sie zum ursprünglichen Labor-Tab zurück. Änderungen im Labor werden in diesem Browser gespeichert."
+  },
+  "about": {
+    "title": "Wozu HaLab dient — ein Labor für KI-Agenten-Übergaben",
+    "description": "Untersuchen Sie Aufgabenübergaben zwischen KI-Agenten: Rollen, Berechtigungen, Nachweise, Revisionen und Abnahmekriterien an bearbeitbaren Beispielen.",
+    "eyebrow": "Ein interaktives Lernlabor",
+    "heading": "Aufgabenübergaben zwischen Agenten verstehen",
+    "intro": "HaLab hilft zu klären, wer eine Aufgabe übergibt, was der Ausführende tun darf und welche Nachweise zur Abnahme nötig sind. Bearbeiten Sie fiktive Aufgabenkarten und beobachten Sie die Prüfungen. Ziel ist eine überprüfbare Spezifikation für eine spätere Automatisierung.",
+    "roleHeading": "Drei Verantwortlichkeiten bei der Übergabe",
+    "roles": [
+      [
+        "Quelle",
+        "Definiert die Aufgabe",
+        "Umfang, erlaubte Aktionen und Abnahmekriterien."
+      ],
+      [
+        "Ausführender",
+        "Erstellt das Ergebnis",
+        "Ergebnis und Nachweise zur aktuellen Revision."
+      ],
+      [
+        "Wächter",
+        "Prüft die Grundlagen",
+        "Eine getrennte Prüfrolle im Lernmodell."
+      ]
+    ],
+    "problemsHeading": "Welche Probleme sich untersuchen lassen",
+    "problems": [
+      [
+        "Unvollständiger Auftrag",
+        "Legen Sie Ergebnis, Anhänge und Grenzen fest, bevor Sie die Übergabe modellieren."
+      ],
+      [
+        "Geänderte Anforderungen",
+        "Vergleichen Sie die Karte mit einem Referenzstand. Nachweise einer früheren Revision bestätigen eine neue nicht automatisch."
+      ],
+      [
+        "Verfrühter Abschluss",
+        "Prüfen Sie, ob Ergebnis, aktuelle Nachweise und eine getrennte Bewertung tatsächlich vorliegen."
+      ],
+      [
+        "Wiederholungen und Sperren",
+        "Untersuchen Sie den simulierten Verlauf und die Bedingung, die den nächsten Schritt verhindert."
+      ]
+    ],
+    "audienceHeading": "Für wen das Labor hilfreich ist",
+    "audience": "Entwickler können den Vertrag zwischen Agenten diskutieren. Lehrende können Übungen zur Aufgabenstellung und Abnahme entwickeln. Teams können eine Automatisierungsidee in klare Anforderungen überführen, ohne ihre Arbeitssysteme anzubinden.",
+    "toolsHeading": "Was das Labor enthält",
+    "tools": "Aufgabenregister und Board, Berechtigungen, Abnahmekriterien, Entscheidungs- und Sperrprotokolle, Was-wäre-wenn-Szenarien, Referenzvergleiche und reproduzierbare JSON-Prüfpakete. Oberfläche und öffentliche Anleitungen sind in zwölf Sprachen verfügbar.",
+    "knowledgeHeading": "Fakten und Annahmen bleiben getrennt",
+    "knowledge": "Verwenden Sie confirmed für überprüfte Fakten, unknown für offene Fragen und tentative für vorläufige Annahmen. Halten Sie Quelle und Prüfgrenzen fest. Dass kein Fehler gefunden wurde, beweist nicht die Sicherheit des gesamten Systems.",
+    "boundaryHeading": "Grenzen der Demonstration",
+    "boundary": "Enthaltene Aufgaben, Daten, Tokenzahlen, Kosten und Fortschritte sind synthetisch. HaLab führt keine echten Agenten aus und ruft weder kostenpflichtige APIs noch CRM oder entfernte Relays auf. PASS bezieht sich auf Regeln des Lernmodells und bestätigt weder echte Ausführung noch Systemsicherheit.",
+    "storageHeading": "Wo Änderungen gespeichert werden",
+    "storage": "Änderungen bleiben im Browser und lassen sich als JSON exportieren. Verwenden Sie nur fiktive Angaben: keine personenbezogenen Daten, API-Schlüssel oder Arbeitsgeheimnisse. Das Demo-Anmeldeformular erstellt kein echtes Konto und schützt Daten nicht durch ein Passwort.",
+    "analytics": "Die Anwendung fügt kein Analyse-Skript von Drittanbietern und keinen öffentlichen Besucherzähler hinzu. Die Hosting-Plattform kann Besuche nach eigenen Regeln messen. Diese Messungen sind von den fiktiven Agentenkennzahlen getrennt.",
+    "reuseHeading": "Für ein eigenes Projekt anpassen",
+    "reuse": "Laden Sie den Quellcode herunter und bearbeiten Sie ihn. Enthalten sind Oberfläche, Tests, Anleitungen und ein separater Serverprototyp. Dieser läuft nicht auf dieser Seite und muss vor echter Registrierung, E-Mail-Versand oder Produktivbetrieb gesondert geprüft werden.",
+    "compatibility": "Die Kompatibilität mit Hermes Core und AthenOS Preview bleibt gesondert zu prüfen. Anforderungen an Apple Silicon, macOS 15+, HTTPS relay, Geräteregistrierung und SQLite aus den Ausgangsmaterialien benötigen unabhängige Kompatibilitäts- und Sicherheitsprüfungen.",
+    "guideLink": "Das erste Übergabeszenario durchgehen"
+  },
+  "guide": {
+    "title": "Eine KI-Agenten-Übergabe prüfen — HaLab-Anleitung",
+    "description": "Eine praktische HaLab-Übung: Umfang und Berechtigungen prüfen, Nachweise hinterfragen, Revisionen vergleichen und PASS oder FAIL erklären.",
+    "eyebrow": "Die erste Übung",
+    "heading": "Eine Übergabe Schritt für Schritt prüfen",
+    "intro": "In dieser Übung untersuchen Sie, warum der Aufgabenstatus von Bedingungen und Nachweisen abhängen muss. Alles erfolgt anhand fiktiver Beispiele. Das Labor kontaktiert keine echten Agenten und führt die Aufgabe nicht selbst aus.",
+    "stepsHeading": "Eine reproduzierbare Prüfung",
+    "steps": [
+      [
+        "Eine Aufgabenkarte auswählen",
+        "Bestimmen Sie Quelle, Ausführenden, Umfang und Abnahmekriterien. Beschreiben Sie das erwartete Ergebnis vor der Prüfung mit eigenen Worten."
+      ],
+      [
+        "Die Übergabe untersuchen",
+        "Prüfen Sie erlaubte und gesperrte Aktionen, Anhänge und den Bestätigungsgrad der Eingaben. Wird die Übergabe gesperrt, lesen Sie den angegebenen Grund."
+      ],
+      [
+        "Was wäre wenn ausprobieren",
+        "Wählen Sie ein Szenario, das Nachweise oder Prüfbedingungen ändert. Das Werkzeug prüft eine Kopie und erhält das Original. Vergleichen Sie die Ergebnisse davor und danach."
+      ],
+      [
+        "Revisionen vergleichen",
+        "Speichern Sie einen Referenzstand, ändern Sie eine fiktive Karte und öffnen Sie den Vergleich. Entscheiden Sie, welche bisherigen Bestätigungen erneut geprüft werden müssen."
+      ],
+      [
+        "Den Abschluss prüfen",
+        "Suchen Sie ein inhaltliches Ergebnis, Nachweise zur aktuellen Revision und eine getrennte Wächter-Bewertung. Ein Statusetikett allein reicht für die Abnahme nicht aus."
+      ],
+      [
+        "Ein Prüfpaket exportieren",
+        "Laden Sie das JSON-Paket herunter und im Prüfwerkzeug wieder hoch, um die Berechnungen zu wiederholen. Ein reproduzierbares Ergebnis identifiziert oder authentifiziert seinen Urheber nicht."
+      ]
+    ],
+    "exampleHeading": "Ein Beispiel für die Teamdiskussion",
+    "example": "Ein Architekt beauftragt einen fiktiven Ausführenden mit einer Spezifikation und ändert danach das geforderte Ausgabeformat. Welche Revision gilt jetzt? Welche Anforderung stützen vorhandene Nachweise? Was muss der Wächter erneut prüfen? Antworten Sie anhand von Karte und Verlauf und vergleichen Sie Ihre Begründung mit dem Modell.",
+    "verdictHeading": "Was PASS und FAIL bedeuten",
+    "verdict": "PASS bedeutet, dass die Bedingungen der gewählten Prüfung in den Lerndaten erfüllt sind. FAIL bedeutet, dass mindestens eine nicht erfüllt ist. Übergabe und Abschluss haben unterschiedliche Bedingungen: Die Erlaubnis zum Fortfahren ist keine Abnahme des Endergebnisses.",
+    "integrity": "Ein Paket mit korrekter Prüfsumme kann FAIL enthalten. Paketintegrität und Aufgabenerfolg beantworten verschiedene Fragen. Lesen Sie bei einer Ablehnung den Grund und betrachten Sie den Inhalt nicht als geprüft.",
+    "resultHeading": "Das nützliche Ergebnis",
+    "result": "Sie sollten erklären können, wer verantwortlich ist, welche Bedingung den Fortschritt blockiert und welche Nachweise den nächsten Schritt begründen. Nutzen Sie dies als Spezifikationsentwurf. Die Übung verspricht weder gemessene Einsparungen noch fehlerfreie echte Agenten.",
+    "limits": "Nutzen Sie ausschließlich fiktive Angaben. Szenariodaten, Budgets und Preise sind Beispiele. Browserdaten werden nicht mit anderen Besuchern geteilt. Echte Registrierung, Nachrichtenversand und Arbeitsintegrationen fehlen.",
+    "aboutLink": "Möglichkeiten und Grenzen von HaLab kennenlernen"
+  }
+}

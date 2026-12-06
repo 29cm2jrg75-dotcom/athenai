@@ -1,0 +1,12 @@
+{
+  "timer": {
+    "timer_id": "TMR-d31db7c6-37d1-4722-b5ce-9840afa3cf8f",
+    "task_id": "HND-001",
+    "started_at": "2030-01-15T13:00:00Z",
+    "stopped_at": "2030-01-15T13:00:26.000Z",
+    "elapsed_ms": 26000
+  },
+  "exported_at": "2030-01-15T13:00:26.000Z",
+  "clock": 3626,
+  "chronology": true
+}

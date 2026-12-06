@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Un esercizio HaLab: esamina ambito e permessi, metti alla prova le evidenze, confronta revisioni e spiega il risultato PASS o FAIL.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#080b12">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AthenOS · HaLab">
+  <meta property="og:title" content="Come verificare un passaggio tra agenti IA — guida HaLab">
+  <meta property="og:description" content="Un esercizio HaLab: esamina ambito e permessi, metti alla prova le evidenze, confronta revisioni e spiega il risultato PASS o FAIL.">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Come verificare un passaggio tra agenti IA — guida HaLab">
+  <meta name="twitter:description" content="Un esercizio HaLab: esamina ambito e permessi, metti alla prova le evidenze, confronta revisioni e spiega il risultato PASS o FAIL.">
+  <title>Come verificare un passaggio tra agenti IA — guida HaLab</title>
+  <link rel="icon" href="../../athenos-mark.png" type="image/png">
+  <link rel="stylesheet" href="../../public.css">
+
+
+
+
+
+
+<!-- athenos-public-seo:start -->
+  <link rel="alternate" hreflang="ru" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <link rel="alternate" hreflang="en" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/guide/">
+  <link rel="alternate" hreflang="es" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/es/guide/">
+  <link rel="alternate" hreflang="pt" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/de/guide/">
+  <link rel="alternate" hreflang="it" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ko/guide/">
+  <link rel="alternate" hreflang="ar" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/ar/guide/">
+  <link rel="alternate" hreflang="hi" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/hi/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/guide/">
+  <script type="application/ld+json" id="athenos-public-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/#page","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/","name":"Verifica un passaggio passo dopo passo","description":"Un esercizio HaLab: esamina ambito e permessi, metti alla prova le evidenze, confronta revisioni e spiega il risultato PASS o FAIL.","inLanguage":"it","isPartOf":{"@type":"WebSite","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/#website","url":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/","name":"AthenOS · HaLab"},"breadcrumb":{"@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Laboratorio","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/"},{"@type":"ListItem","position":2,"name":"Primo scenario","item":"https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/"}]}]}</script>
+<!-- athenos-public-seo:end -->
+  <meta name="athenos-public-url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <meta name="athenos-github-url" content="https://github.com/29cm2jrg75-dotcom/athenai">
+  <link rel="canonical" href="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <meta property="og:url" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/it/guide/">
+  <meta property="og:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+  <meta name="twitter:image" content="https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/athenos-mark.png">
+</head>
+<body>
+  <a class="skip-link" href="#content">Vai al contenuto</a>
+  <header><a class="brand" href="../../?lang=it"><img src="../../athenos-mark.png" alt="" width="44" height="44"><span>ATHENOS <small>HaLab · laboratorio di passaggio delle attività</small></span></a><nav aria-label="Sezioni del sito"><a href="../../?lang=it">Laboratorio</a><a href="../about/">Informazioni su HaLab</a></nav></header>
+  <nav class="language-nav" aria-label="Scegli una lingua"><a href="../../guide/" lang="ru" hreflang="ru" dir="auto">Русский</a><a href="../../en/guide/" lang="en" hreflang="en" dir="auto">English</a><a href="../../es/guide/" lang="es" hreflang="es" dir="auto">Español</a><a href="../../pt/guide/" lang="pt" hreflang="pt" dir="auto">Português</a><a href="../../fr/guide/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="../../de/guide/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="./" lang="it" hreflang="it" dir="auto" aria-current="page">Italiano</a><a href="../../zh/guide/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="../../ja/guide/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="../../ko/guide/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="../../ar/guide/" lang="ar" hreflang="ar" dir="auto">العربية</a><a href="../../hi/guide/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a></nav>
+  <main id="content" tabindex="-1">
+    <ol class="breadcrumbs" aria-label="Sezioni del sito"><li><a href="../../">Laboratorio</a></li><li aria-current="page">Primo scenario</li></ol>
+    <p class="eyebrow">Il tuo primo esercizio</p>
+    <h1>Verifica un passaggio passo dopo passo</h1>
+    <p class="lead">Questo esercizio mostra perché lo stato di un’attività deve basarsi su condizioni e prove. Tutto avviene su esempi fittizi. Il laboratorio non contatta agenti reali e non svolge direttamente l’attività.</p>
+    <a class="button" href="../../?lang=it">Apri il laboratorio</a>
+    <nav class="contents-nav" aria-label="In questa pagina"><a href="#steps">Una verifica riproducibile</a><a href="#example">Un esempio da discutere in team</a><a href="#verdict">Il significato di PASS e FAIL</a><a href="#result">Il risultato utile</a></nav>
+    <section id="steps"><h2>Una verifica riproducibile</h2><ol class="steps"><li><strong>Scegli una scheda</strong>Identifica origine, esecutore, ambito e criteri di accettazione. Descrivi il risultato atteso con parole tue prima di eseguire il controllo.</li><li><strong>Esamina il passaggio</strong>Guarda azioni consentite e bloccate, allegati e livello di conferma delle informazioni in ingresso. Se il passaggio viene bloccato, leggi la motivazione.</li><li><strong>Prova «E se»</strong>Scegli uno scenario che modifichi prove o condizioni di revisione. Lo strumento verifica una copia e conserva la scheda originale. Confronta i risultati prima e dopo.</li><li><strong>Confronta le revisioni</strong>Salva un riferimento, modifica una scheda fittizia e apri il confronto. Decidi quali conferme precedenti richiedano una nuova verifica.</li><li><strong>Esamina la conclusione</strong>Cerca un risultato sostanziale, prove della revisione corrente e una verifica separata del Guardiano. Un’etichetta di stato non basta ad accettare il lavoro.</li><li><strong>Esporta un pacchetto di verifica</strong>Scarica il pacchetto JSON e caricalo nello strumento di verifica per ripetere i calcoli. Un risultato riproducibile non identifica né autentica il suo autore.</li></ol></section><section id="example"><h2>Un esempio da discutere in team</h2><p>Un architetto chiede una specifica a un esecutore fittizio, poi cambia il formato richiesto. Quale revisione vale adesso? Quale requisito è sostenuto dalle prove esistenti? Cosa deve riesaminare il Guardiano? Rispondi usando scheda e cronologia, poi confronta il ragionamento con il modello.</p></section><section id="verdict"><h2>Il significato di PASS e FAIL</h2><p>PASS indica che le condizioni del controllo selezionato sono soddisfatte nei dati didattici. FAIL indica che almeno una non lo è. Passaggio e conclusione hanno condizioni diverse: poter proseguire non significa accettare il risultato finale.</p>
+<p>Un pacchetto con checksum corretto può contenere FAIL. Integrità del pacchetto e successo dell’attività rispondono a domande diverse. Se un pacchetto è rifiutato, leggi il motivo e non considerare verificato il suo contenuto.</p></section><section id="result"><h2>Il risultato utile</h2><p>Dovresti poter spiegare chi risponde dell’attività, quale condizione blocca l’avanzamento e quali prove giustificherebbero il passo successivo. Usa la spiegazione come bozza di specifica. L’esercizio non promette risparmi misurati né agenti reali privi di errori.</p></section><aside class="note">Usa soltanto informazioni fittizie. Date, budget e prezzi dello scenario sono esempi. I dati del browser non vengono condivisi con altri visitatori. Non sono presenti registrazione reale, invio di messaggi o integrazioni operative.</aside>
+    <a class="button" href="../../?lang=it">Apri il laboratorio</a>
+    <p><a href="../about/">Scopri possibilità e limiti di HaLab</a></p>
+  </main>
+  <footer>HaLab è un progetto dimostrativo indipendente di AthenOS, creato con l’aiuto dell’IA. Non è un prodotto OpenAI e non dichiara di essere approvato da OpenAI.</footer>
+</body>
+</html>
