@@ -1763,13 +1763,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 15441,
-      "sha256": "0d50594363b418ab1b382504d9d830baf5e4739de5b1ccf401c100ec224ceea5"
+      "bytes": 15547,
+      "sha256": "1c33e90f9a0eff6f3c312e6edd804b48da3c69162418b3c6d4b8d4ed18699b5e"
     },
     {
       "path": "README.md",
-      "bytes": 50334,
-      "sha256": "2f777ced73a37c4dacb10e2d0a64922974cab6a85cb9a0ebc08982b99c1dd347"
+      "bytes": 50464,
+      "sha256": "9a0e80f0f054e55ea29a210cf22550e0c2141e748fbfe62480a63033742a0abe"
     },
     {
       "path": "scripts/audit-published-site.mjs",
