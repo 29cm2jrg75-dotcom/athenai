@@ -14,7 +14,7 @@
 
 Скопируйте шаблон Markdown и укажите цель, точную версию исходных материалов, границы действий, ожидаемый результат и критерии приёмки. Для каждого критерия назовите свидетельство, по которому другой исполнитель сможет его проверить. [Шаблон Markdown](docs/TASK_HANDOFF_TEMPLATE.ru.md)
 
-В веб-версии доступны пять учебных шаблонов. В упражнении можно проверить, как меняется приёмка, если результат изменился после проверки. [Пять шаблонов](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates/) · [Пример ревью в Markdown](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates-data/code-review.ru.md) · [Упражнение](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/) · [Практикум для команды](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/workshop/) · [Практикум в Markdown](docs/HANDOFF_WORKSHOP.ru.md)
+В веб-версии доступны пять учебных шаблонов. В упражнении можно проверить, как меняется приёмка, если результат изменился после проверки. [Пять шаблонов](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates/) · [Пример ревью в Markdown](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates-data/code-review.ru.md) · [Упражнение](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/) · [Практикум для команды](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/workshop/) · [Практикум в Markdown](docs/HANDOFF_WORKSHOP.ru.md) · [Безопасная передача отчёта](docs/SAFE_REPORT_HANDOFF.md)
 
 ## Сценарии и воспроизводимые результаты v3.2
 
