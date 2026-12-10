@@ -10,6 +10,12 @@
 
 Это самостоятельный демонстрационный проект, созданный с помощью ИИ. Он не является продуктом OpenAI; одобрение со стороны OpenAI не заявляется.
 
+## Шаблон передачи задачи между ИИ-агентами
+
+Скопируйте шаблон Markdown и укажите цель, точную версию исходных материалов, границы действий, ожидаемый результат и критерии приёмки. Для каждого критерия назовите свидетельство, по которому другой исполнитель сможет его проверить. [Шаблон Markdown](docs/TASK_HANDOFF_TEMPLATE.ru.md)
+
+В веб-версии доступны пять учебных шаблонов. В упражнении можно проверить, как меняется приёмка, если результат изменился после проверки. [Пять шаблонов](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates/) · [Пример ревью в Markdown](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates-data/code-review.ru.md) · [Упражнение](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/changed-version/)
+
 ## Сценарии и воспроизводимые результаты v3.2
 
 [Открыть пять сценариев](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/scenarios/) · [12-секундное видео](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/demos/) · [Материалы для распространения](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/spread/)

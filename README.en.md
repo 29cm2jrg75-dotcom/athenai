@@ -8,6 +8,12 @@ HaLab makes a handoff explicit: who originated a task, who is expected to execut
 
 This is an independent AthenOS demonstration built with AI assistance. It is not an OpenAI product and does not claim OpenAI endorsement.
 
+## AI agent task handoff template
+
+Copy the Markdown template and record the goal, the exact version of the inputs, the action boundaries, the expected output and the acceptance criteria. For each criterion, name the evidence another reviewer can use to check it. [Markdown template](docs/TASK_HANDOFF_TEMPLATE.md)
+
+The hosted lab includes five learning templates. The revision exercise lets you practice resetting acceptance when the reviewed output changes. [Five examples](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/templates/) · [Code review brief in Markdown](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/templates-data/code-review.en.md) · [Revision exercise](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/changed-version/)
+
 ## Discovery and reproducible results v3.2
 
 [Five RU/EN scenarios](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/scenarios/) · [12-second video](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/demos/) · [Sharing materials](https://athenos-handoff-lab-20261205.companionableantelope2.chatgpt.site/en/spread/)

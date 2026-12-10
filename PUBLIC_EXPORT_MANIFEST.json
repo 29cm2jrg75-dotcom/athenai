@@ -1407,6 +1407,16 @@
       "sha256": "1f036a4a348cf5d7104154f5d5960e2c9d1f94ad64149b0ca6d5231827b3ebd5"
     },
     {
+      "path": "docs/TASK_HANDOFF_TEMPLATE.md",
+      "bytes": 1516,
+      "sha256": "d23efa48826add8c582b905516607b2b32795052f64443f708f33b209572b462"
+    },
+    {
+      "path": "docs/TASK_HANDOFF_TEMPLATE.ru.md",
+      "bytes": 2566,
+      "sha256": "bce7fefb8dd8e4a02892c764038dd825ebad81ba8b09cf5b05c7a5cae5d1ac1f"
+    },
+    {
       "path": "docs/THIRD_PARTY_NOTICES.md",
       "bytes": 5381,
       "sha256": "9d62a30a3d61e4eada0342ad7ebea67c140871c02997a6881d530b8884eac3cd"
@@ -1753,13 +1763,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 14607,
-      "sha256": "9b1039186e114b8c106d3088ed10cc836952f4025afa7138494e23c378a3bc0f"
+      "bytes": 15441,
+      "sha256": "0d50594363b418ab1b382504d9d830baf5e4739de5b1ccf401c100ec224ceea5"
     },
     {
       "path": "README.md",
-      "bytes": 49128,
-      "sha256": "fc10e2ba40ce0515a354c7a156ea01a027c9fb01b70e73557dd92075ac7d7577"
+      "bytes": 50334,
+      "sha256": "2f777ced73a37c4dacb10e2d0a64922974cab6a85cb9a0ebc08982b99c1dd347"
     },
     {
       "path": "scripts/audit-published-site.mjs",
